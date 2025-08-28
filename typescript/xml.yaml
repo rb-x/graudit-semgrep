@@ -1,0 +1,15 @@
+rules:
+- id: graudit-xml-xxe-2768
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/xml.db
+    original_line: 1
+    original_pattern: \.parseXmlString[[:space:]]*\(
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.parseXmlString[ \t\r\n\v\f]*\(

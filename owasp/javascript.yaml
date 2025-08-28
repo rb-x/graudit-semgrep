@@ -1,0 +1,421 @@
+rules:
+- id: graudit-javascript-security-2182
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 1
+    original_pattern: eval
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: eval
+- id: graudit-javascript-security-2183
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 2
+    original_pattern: document.cookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.cookie
+- id: graudit-javascript-security-2184
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 3
+    original_pattern: document.referrer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.referrer
+- id: graudit-javascript-security-2185
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 4
+    original_pattern: document.attachEvent
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.attachEvent
+- id: graudit-javascript-security-2186
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 5
+    original_pattern: document.body
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.body
+- id: graudit-javascript-security-2187
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 6
+    original_pattern: document.body.innerHtml
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.body.innerHtml
+- id: graudit-javascript-security-2188
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 7
+    original_pattern: document.body.innerText
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.body.innerText
+- id: graudit-javascript-security-2189
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 8
+    original_pattern: document.close
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.close
+- id: graudit-javascript-security-2190
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 9
+    original_pattern: document.create
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.create
+- id: graudit-javascript-security-2191
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 10
+    original_pattern: document.execCommand
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.execCommand
+- id: graudit-javascript-security-2192
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 11
+    original_pattern: document.forms[0].action
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.forms[0].action
+- id: graudit-javascript-security-2193
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 12
+    original_pattern: document.location
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.location
+- id: graudit-javascript-security-2194
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 13
+    original_pattern: document.open
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.open
+- id: graudit-javascript-security-2195
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 14
+    original_pattern: document.URL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.URL
+- id: graudit-javascript-security-2196
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 15
+    original_pattern: document.URLUnencoded
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.URLUnencoded
+- id: graudit-javascript-xss-2197
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 16
+    original_pattern: document.write
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.write
+- id: graudit-javascript-xss-2198
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 17
+    original_pattern: document.writeln
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.writeln
+- id: graudit-javascript-security-2199
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 18
+    original_pattern: location.hash
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: location.hash
+- id: graudit-javascript-security-2200
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 19
+    original_pattern: location.href
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: location.href
+- id: graudit-javascript-security-2201
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 20
+    original_pattern: location.search
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: location.search
+- id: graudit-javascript-security-2202
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 21
+    original_pattern: window.alert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.alert
+- id: graudit-javascript-security-2203
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 22
+    original_pattern: window.attachEvent
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.attachEvent
+- id: graudit-javascript-security-2204
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 23
+    original_pattern: window.createRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.createRequest
+- id: graudit-javascript-security-2205
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 24
+    original_pattern: window.execScript
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.execScript
+- id: graudit-javascript-security-2206
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 25
+    original_pattern: window.location
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.location
+- id: graudit-javascript-security-2207
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 26
+    original_pattern: window.open
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.open
+- id: graudit-javascript-security-2208
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 27
+    original_pattern: window.navigate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.navigate
+- id: graudit-javascript-security-2209
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 28
+    original_pattern: window.setInterval
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.setInterval
+- id: graudit-javascript-security-2210
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 29
+    original_pattern: window.setTimeout
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: window.setTimeout
+- id: graudit-javascript-security-2211
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/javascript.db
+    original_line: 30
+    original_pattern: XMLHTTP
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: XMLHTTP

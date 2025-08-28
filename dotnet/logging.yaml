@@ -1,0 +1,57 @@
+rules:
+- id: graudit-logging-security-3333
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/logging.db
+    original_line: 3
+    original_pattern: log4net
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: log4net
+- id: graudit-logging-security-3334
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/logging.db
+    original_line: 4
+    original_pattern: Console.WriteLine
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Console.WriteLine
+- id: graudit-logging-security-3335
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/logging.db
+    original_line: 5
+    original_pattern: System.Diagnostics.Debug
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Diagnostics.Debug
+- id: graudit-logging-security-3336
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/logging.db
+    original_line: 6
+    original_pattern: System.Diagnostics.Trace
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Diagnostics.Trace

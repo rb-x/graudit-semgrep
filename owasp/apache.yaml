@@ -1,0 +1,631 @@
+rules:
+- id: graudit-apache-security-2335
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 2
+    original_pattern: exec
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec
+- id: graudit-apache-xss-2336
+  message: Potential cross-site scripting vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 3
+    original_pattern: sprint
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: sprint
+- id: graudit-apache-security-2337
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 4
+    original_pattern: document.referrer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.referrer
+- id: graudit-apache-xss-2338
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 5
+    original_pattern: fprintf
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: fprintf
+- id: graudit-apache-xss-2339
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 6
+    original_pattern: printf
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: printf
+- id: graudit-apache-security-2340
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 7
+    original_pattern: Stdio
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Stdio
+- id: graudit-apache-security-2341
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 8
+    original_pattern: FILE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FILE
+- id: graudit-apache-security-2342
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 9
+    original_pattern: strcpy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strcpy
+- id: graudit-apache-security-2343
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 10
+    original_pattern: strncpy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strncpy
+- id: graudit-apache-security-2344
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 11
+    original_pattern: Strcat
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Strcat
+- id: graudit-apache-security-2345
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 12
+    original_pattern: cout
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: cout
+- id: graudit-apache-security-2346
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 13
+    original_pattern: cln
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: cln
+- id: graudit-apache-security-2347
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 14
+    original_pattern: cerr
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: cerr
+- id: graudit-apache-security-2348
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 15
+    original_pattern: System
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System
+- id: graudit-apache-security-2349
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 16
+    original_pattern: popen
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: popen
+- id: graudit-apache-security-2350
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 17
+    original_pattern: stringstream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: stringstream
+- id: graudit-apache-security-2351
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 18
+    original_pattern: fstringstream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fstringstream
+- id: graudit-apache-security-2352
+  message: Security issue detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 19
+    original_pattern: Malloc
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Malloc
+- id: graudit-apache-security-2353
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 20
+    original_pattern: free
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: free
+- id: graudit-apache-security-2354
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 22
+    original_pattern: headers_in
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: headers_in
+- id: graudit-apache-security-2355
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 23
+    original_pattern: ap_read_request
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_read_request
+- id: graudit-apache-security-2356
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 24
+    original_pattern: post_read_request
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: post_read_request
+- id: graudit-apache-security-2357
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 26
+    original_pattern: headers_out
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: headers_out
+- id: graudit-apache-xss-2358
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 27
+    original_pattern: ap_rprintf
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_rprintf
+- id: graudit-apache-security-2359
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 28
+    original_pattern: ap_send_error_response
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_send_error_response
+- id: graudit-apache-security-2360
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 29
+    original_pattern: ap_send_fd
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_send_fd
+- id: graudit-apache-xss-2361
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 30
+    original_pattern: ap_vprintf
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_vprintf
+- id: graudit-apache-security-2362
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 32
+    original_pattern: headers_in
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: headers_in
+- id: graudit-apache-security-2363
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 33
+    original_pattern: headers_out
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: headers_out
+- id: graudit-apache-security-2364
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 34
+    original_pattern: headers_out
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: headers_out
+- id: graudit-apache-security-2365
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 35
+    original_pattern: ap_cookie_write2
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_cookie_write2
+- id: graudit-apache-security-2366
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 36
+    original_pattern: ap_cookie_read
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_cookie_read
+- id: graudit-apache-security-2367
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 37
+    original_pattern: ap_cookie_check_string
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_cookie_check_string
+- id: graudit-apache-security-2368
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 39
+    original_pattern: cout
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: cout
+- id: graudit-apache-security-2369
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 40
+    original_pattern: cerr
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: cerr
+- id: graudit-apache-security-2370
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 41
+    original_pattern: ap_open_stderr_log
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_open_stderr_log
+- id: graudit-apache-security-2371
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 42
+    original_pattern: ap_error_log2stderr
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_error_log2stderr
+- id: graudit-apache-security-2372
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 43
+    original_pattern: ap_log_error
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_log_error
+- id: graudit-apache-security-2373
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 44
+    original_pattern: ap_log_perror
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_log_perror
+- id: graudit-apache-security-2374
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 45
+    original_pattern: ap_log_rerror
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_log_rerror
+- id: graudit-apache-security-2375
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 47
+    original_pattern: ap_unescape_all
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_unescape_all
+- id: graudit-apache-security-2376
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 48
+    original_pattern: ap_unescape_url
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_unescape_url
+- id: graudit-apache-security-2377
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 49
+    original_pattern: ap_unescape_url_keep2f
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_unescape_url_keep2f
+- id: graudit-apache-security-2378
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 50
+    original_pattern: ap_unescape_urlencoded
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_unescape_urlencoded
+- id: graudit-apache-security-2379
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/apache.db
+    original_line: 51
+    original_pattern: ap_escape_path_segment
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ap_escape_path_segment

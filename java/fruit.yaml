@@ -1,0 +1,183 @@
+rules:
+- id: graudit-fruit-security-2847
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 1
+    original_pattern: response.sendRedirect[[:space:]]*\(.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: response.sendRedirect[ \t\r\n\v\f]*\(.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram).*\)
+- id: graudit-fruit-xss-2848
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 2
+    original_pattern: out\.print(ln)?.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: out\.print(ln)?.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram)
+- id: graudit-fruit-security-2849
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 3
+    original_pattern: <%=([Rr]equest|\.[Gg]et[Pp]aram)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=([Rr]equest|\.[Gg]et[Pp]aram)
+- id: graudit-fruit-security-2850
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 4
+    original_pattern: \.exec[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.exec[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+.*
+- id: graudit-fruit-sqli-2851
+  message: Potential SQL injection vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 5
+    original_pattern: (execute|create|new)Query[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (execute|create|new)Query[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-sqli-2852
+  message: Potential SQL injection vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 6
+    original_pattern: queryforObject[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: queryforObject[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-security-2853
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 7
+    original_pattern: eval[[:space:]]*\([^\)\;\"]*([Rr]eq(uest)?[\.\)]|\.[Gg]et[Pp]aram[[:space:]]*[\[\(]).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\)\;\"]*([Rr]eq(uest)?[\.\)]|\.[Gg]et[Pp]aram[ \t\r\n\v\f]*[\[\(]).*\)
+- id: graudit-fruit-security-2854
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 8
+    original_pattern: \.getDocument[[:space:]]*\([^\)\;]+([Rr]eq(uest)?|\.g[Gg]et[Pp]aram).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getDocument[ \t\r\n\v\f]*\([^\)\;]+([Rr]eq(uest)?|\.g[Gg]et[Pp]aram).*\)
+- id: graudit-fruit-security-2855
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 9
+    original_pattern: (WHERE|where)[[:space:]]+[^;]+=[[:space:]]*[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+[^;]+=[ \t\r\n\v\f]*[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-security-2856
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 10
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=[[:space:]]*[\''\"][\''\"]?[[:space:]]*\+[[:space:]]*[^\"\'']'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*[\''\"][\''\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\'']'
+- id: graudit-fruit-security-2857
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 11
+    original_pattern: (LIKE|like)[[:space:]]+[\'\"A-Za-z0-9%]+[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[\'\"A-Za-z0-9%]+[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']
+- id: graudit-fruit-security-2858
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 12
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']
+- id: graudit-fruit-security-2859
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/fruit.db
+    original_line: 13
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9,]+)?[;:space:]]*[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9,]+)?[;:space:]]*[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']

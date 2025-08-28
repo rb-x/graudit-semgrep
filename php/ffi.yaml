@@ -1,0 +1,113 @@
+rules:
+- id: graudit-ffi-security-3073
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 1
+    original_pattern: FFI::cdef[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI::cdef[ \t\r\n\v\f]*\(
+- id: graudit-ffi-security-3074
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 2
+    original_pattern: \$ffi\-\>.*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ffi\-\>.*\(
+- id: graudit-ffi-security-3075
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 3
+    original_pattern: FFI::addr[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI::addr[ \t\r\n\v\f]*\(
+- id: graudit-ffi-security-3076
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 4
+    original_pattern: FFI::memcpy[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI::memcpy[ \t\r\n\v\f]*\(
+- id: graudit-ffi-security-3077
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 5
+    original_pattern: FFI::load[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI::load[ \t\r\n\v\f]*\(
+- id: graudit-ffi-security-3078
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 6
+    original_pattern: FFI::free[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI::free[ \t\r\n\v\f]*\(
+- id: graudit-ffi-security-3079
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 7
+    original_pattern: FFI::new[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI::new[ \t\r\n\v\f]*\(
+- id: graudit-ffi-security-3080
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ffi.db
+    original_line: 8
+    original_pattern: FFI:;string[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FFI:;string[ \t\r\n\v\f]*\(

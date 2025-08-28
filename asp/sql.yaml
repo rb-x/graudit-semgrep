@@ -1,0 +1,29 @@
+rules:
+- id: graudit-sql-sqli-2606
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/sql.db
+    original_line: 1
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*[[:space:]]+[Ff][Rr][Oo][Mm][[:space:]]+.*\&[^_][^_]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*[ \t\r\n\v\f]+[Ff][Rr][Oo][Mm][ \t\r\n\v\f]+.*\&[^_][^_]+'
+- id: graudit-sql-sqli-2607
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/sql.db
+    original_line: 2
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=.*\&[^_][^_]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=.*\&[^_][^_]+'

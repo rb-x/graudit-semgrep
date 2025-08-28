@@ -1,0 +1,43 @@
+rules:
+- id: graudit-crypto-crypto-2609
+  message: Weak cryptographic function usage detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/crypto.db
+    original_line: 1
+    original_pattern: '[Mm][Dd]5[[:space:]]*\('
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Mm][Dd]5[ \t\r\n\v\f]*\('
+- id: graudit-crypto-crypto-2610
+  message: Weak cryptographic function usage detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/crypto.db
+    original_line: 2
+    original_pattern: '[Ss][Hh][Aa]1[[:space:]]*\('
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Hh][Aa]1[ \t\r\n\v\f]*\('
+- id: graudit-crypto-crypto-2611
+  message: Weak cryptographic function usage detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/crypto.db
+    original_line: 3
+    original_pattern: createHash[[:space:]]*\([[:space:]]*['"]([Ss][Hh][Aa][1]?|[Mm][Dd][5])['"]
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: createHash[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"]([Ss][Hh][Aa][1]?|[Mm][Dd][5])['"]

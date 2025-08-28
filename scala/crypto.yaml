@@ -1,0 +1,29 @@
+rules:
+- id: graudit-crypto-crypto-3389
+  message: Weak cryptographic function usage detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/crypto.db
+    original_line: 1
+    original_pattern: scala.util.Random
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: scala.util.Random
+- id: graudit-crypto-crypto-3390
+  message: Weak cryptographic function usage detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/crypto.db
+    original_line: 2
+    original_pattern: Random\.nextInt
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: Random\.nextInt

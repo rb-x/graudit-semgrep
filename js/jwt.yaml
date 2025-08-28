@@ -1,0 +1,99 @@
+rules:
+- id: graudit-jwt-jwt-2612
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 1
+    original_pattern: '[Jj][Ww][Tt][[:space:]]*\([[:space:]]*\{.*,[[:space:]]*secret[[:space:]]*:[[:space:]]*"[^"]*"'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt][ \t\r\n\v\f]*\([ \t\r\n\v\f]*\{.*,[ \t\r\n\v\f]*secret[ \t\r\n\v\f]*:[ \t\r\n\v\f]*"[^"]*"'
+- id: graudit-jwt-jwt-2613
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 2
+    original_pattern: \.verify[[:space:]]*\(.*\{[[:space:]]*algorithms[[:space:]]*:[[:space:]]*\[[^]]*["']none["']
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.verify[ \t\r\n\v\f]*\(.*\{[ \t\r\n\v\f]*algorithms[ \t\r\n\v\f]*:[ \t\r\n\v\f]*\[[^]]*["']none["']
+- id: graudit-jwt-jwt-2614
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 3
+    original_pattern: \.verify[[:space:]]*\([^,]+,[^\.]+\.None[[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.verify[ \t\r\n\v\f]*\([^,]+,[^\.]+\.None[ \t\r\n\v\f]*\)
+- id: graudit-jwt-jwt-2615
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 4
+    original_pattern: \.(verify|sign)[[:space:]]*\([^,]+,[[:space:]]*['"][^'"]*['"][[:space:]]*,
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(verify|sign)[ \t\r\n\v\f]*\([^,]+,[ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*,
+- id: graudit-jwt-jwt-2616
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 5
+    original_pattern: \.asKey[[:space:]]*\([[:space:]]*['"][^'"]*['"][[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.asKey[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*\)
+- id: graudit-jwt-jwt-2617
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 6
+    original_pattern: '\.sign[[:space:]]*\([[:space:]]*\{[^\}]*password[[:space:]]*:'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.sign[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\{[^\}]*password[ \t\r\n\v\f]*:'
+- id: graudit-jwt-jwt-2618
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/jwt.db
+    original_line: 7
+    original_pattern: \.sign[[:space:]]*\([[:space:]]*['"][^'"]*['"][[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.sign[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*\)

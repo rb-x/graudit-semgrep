@@ -1,0 +1,267 @@
+rules:
+- id: graudit-sql-sqli-2620
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 2
+    original_pattern: \.connect\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...connect(...)'
+- id: graudit-sql-sqli-2621
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 3
+    original_pattern: \.createCollection\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...createCollection(...)'
+- id: graudit-sql-sqli-2622
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 4
+    original_pattern: \.aggregate\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...aggregate(...)'
+- id: graudit-sql-sqli-2623
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 5
+    original_pattern: \.find(One)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.find(One)?\(.*
+- id: graudit-sql-sqli-2624
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 6
+    original_pattern: \.insert(One|Many)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.insert(One|Many)?\(.*
+- id: graudit-sql-sqli-2625
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 7
+    original_pattern: \.delete(One|Many)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.delete(One|Many)?\(.*
+- id: graudit-sql-sqli-2626
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 8
+    original_pattern: \.update(One|Many)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.update(One|Many)?\(.*
+- id: graudit-sql-sqli-2627
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 9
+    original_pattern: \.drop\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...drop(...)'
+- id: graudit-sql-sqli-2628
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 11
+    original_pattern: \.createConnection\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...createConnection(...)'
+- id: graudit-sql-sqli-2629
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 12
+    original_pattern: \.query\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...query(...)'
+- id: graudit-sql-sqli-2630
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 13
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-2631
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 14
+    original_pattern: '[Ff][Rr][Oo][Mm][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ff][Rr][Oo][Mm][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-2632
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 15
+    original_pattern: '[Ii][Nn][Ss][Ee][Rr][Tt][[:space:]]+[Ii][Nn][Tt][Oo][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ii][Nn][Ss][Ee][Rr][Tt][ \t\r\n\v\f]+[Ii][Nn][Tt][Oo][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-2633
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 16
+    original_pattern: (UPDATE|update).+\${[^}]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (UPDATE|update).+\${[^}]+
+- id: graudit-sql-sqli-2634
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 17
+    original_pattern: '[Ll][Ii][Mm][Ii][Tt][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ll][Ii][Mm][Ii][Tt][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-2635
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 18
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*\${[^}]+'
+- id: graudit-sql-sqli-2636
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 19
+    original_pattern: '[Aa][Nn][Dd][[:space:]]+.*=[[:space:]]*\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa][Nn][Dd][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\${[^}]+'
+- id: graudit-sql-sqli-2637
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 20
+    original_pattern: '[Ll][Ii][Kk][Ee][[:space:]]+[''"]*\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ll][Ii][Kk][Ee][ \t\r\n\v\f]+[''"]*\${[^}]+'
+- id: graudit-sql-sqli-2638
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/sql.db
+    original_line: 21
+    original_pattern: (group|GROUP|order|ORDER)[[:space:]]+[Bb][Yy][[:space:]]+\${[^}]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (group|GROUP|order|ORDER)[ \t\r\n\v\f]+[Bb][Yy][ \t\r\n\v\f]+\${[^}]+

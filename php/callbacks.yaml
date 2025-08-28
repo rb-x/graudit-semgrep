@@ -1,0 +1,463 @@
+rules:
+- id: graudit-callbacks-security-2931
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 1
+    original_pattern: ob_start[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ob_start[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2932
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 2
+    original_pattern: array_diff_uassoc[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_diff_uassoc[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2933
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 3
+    original_pattern: array_diff_ukey[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_diff_ukey[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2934
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 4
+    original_pattern: array_filter[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_filter[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2935
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 5
+    original_pattern: array_intersect_uassoc[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_intersect_uassoc[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2936
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 6
+    original_pattern: array_intersect_ukey[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_intersect_ukey[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2937
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 7
+    original_pattern: array_map[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_map[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2938
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 8
+    original_pattern: array_reduce[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_reduce[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2939
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 9
+    original_pattern: array_udiff_assoc[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_udiff_assoc[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2940
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 10
+    original_pattern: array_udiff_uassoc[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_udiff_uassoc[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2941
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 11
+    original_pattern: array_udiff[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_udiff[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2942
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 12
+    original_pattern: array_uintersect_assoc[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_uintersect_assoc[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2943
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 13
+    original_pattern: array_uintersect_uassoc[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_uintersect_uassoc[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2944
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 14
+    original_pattern: array_uintersect[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_uintersect[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2945
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 15
+    original_pattern: array_walk_recursive[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_walk_recursive[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2946
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 16
+    original_pattern: array_walk[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: array_walk[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2947
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 17
+    original_pattern: assert_options[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: assert_options[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2948
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 18
+    original_pattern: uasort[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: uasort[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2949
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 19
+    original_pattern: uksort[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: uksort[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2950
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 20
+    original_pattern: usort[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: usort[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2951
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 21
+    original_pattern: preg_replace_callback[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preg_replace_callback[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2952
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 22
+    original_pattern: preg_replace_callback_array[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preg_replace_callback_array[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2953
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 23
+    original_pattern: spl_autoload_register[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: spl_autoload_register[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2954
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 24
+    original_pattern: iterator_apply[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: iterator_apply[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2955
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 25
+    original_pattern: call_user_func[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: call_user_func[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2956
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 26
+    original_pattern: call_user_func_array[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: call_user_func_array[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2957
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 27
+    original_pattern: register_shutdown_function[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: register_shutdown_function[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2958
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 28
+    original_pattern: register_tick_function[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: register_tick_function[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2959
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 29
+    original_pattern: set_error_handler[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set_error_handler[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2960
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 30
+    original_pattern: set_exception_handler[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set_exception_handler[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2961
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 31
+    original_pattern: session_set_save_handler[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: session_set_save_handler[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2962
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 32
+    original_pattern: sqlite_create_aggregate[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_create_aggregate[ \t\r\n\v\f]*\(
+- id: graudit-callbacks-security-2963
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/callbacks.db
+    original_line: 33
+    original_pattern: sqlite_create_function[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_create_function[ \t\r\n\v\f]*\(

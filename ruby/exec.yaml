@@ -1,0 +1,113 @@
+rules:
+- id: graudit-exec-rce-3793
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 1
+    original_pattern: \.instance_eval.*
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.instance_eval.*
+- id: graudit-exec-rce-3794
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 2
+    original_pattern: eval([[:space:]]*\(|[[:space:]]+[^\(])
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[^\(])
+- id: graudit-exec-rce-3795
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 3
+    original_pattern: spawn([[:space:]]*\(|[[:space:]]+[^\(])
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: spawn([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[^\(])
+- id: graudit-exec-rce-3796
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 4
+    original_pattern: system([[:space:]]*\(|[[:space:]]+").*\#\{[^\}]+\}
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: system([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+").*\#\{[^\}]+\}
+- id: graudit-exec-rce-3797
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 5
+    original_pattern: system[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-3798
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 6
+    original_pattern: \.open[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.open[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-3799
+  message: Potential remote code execution vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 7
+    original_pattern: \.(public_)?send[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(public_)?send[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-3800
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/exec.db
+    original_line: 8
+    original_pattern: '`.*#\{[^`]+`'
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*#\{[^`]+`'

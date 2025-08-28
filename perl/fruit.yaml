@@ -1,0 +1,197 @@
+rules:
+- id: graudit-fruit-security-2711
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 2
+    original_pattern: exec[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-fruit-security-2712
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 3
+    original_pattern: exec[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-fruit-security-2713
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 4
+    original_pattern: system[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-fruit-security-2714
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 5
+    original_pattern: system[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-fruit-security-2715
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 6
+    original_pattern: '`.*\$ARGV.*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$ARGV.*`'
+- id: graudit-fruit-security-2716
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 7
+    original_pattern: '`.*\$.*->param[[:space:]]*\(.*\).*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$.*->param[ \t\r\n\v\f]*\(.*\).*`'
+- id: graudit-fruit-security-2717
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 8
+    original_pattern: eval[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-fruit-security-2718
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 9
+    original_pattern: eval[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-fruit-security-2719
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 10
+    original_pattern: use[[:space:]]+.*\$ARGV.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: use[ \t\r\n\v\f]+.*\$ARGV.*
+- id: graudit-fruit-security-2720
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 11
+    original_pattern: use[[:space:]]+.*\$.*->param[[:space:]]*\(.*\).*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: use[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\).*
+- id: graudit-fruit-security-2721
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 12
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-2722
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 13
+    original_pattern: (LIKE|like)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-2723
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 14
+    original_pattern: (ORDER BY|order by)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER BY|order by)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-2724
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/fruit.db
+    original_line: 15
+    original_pattern: (LIMIT|limit)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)

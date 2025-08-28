@@ -1,0 +1,71 @@
+rules:
+- id: graudit-fruit-security-3451
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android/fruit.db
+    original_line: 1
+    original_pattern: intent\.setData[[:space:]]*\([[:space:]]*Uri\.parse[[:space:]]*\([^\]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: intent\\.setData\[\[:space:\]\]\*\\(\[\[:space:\]\]\*Uri\\.parse\[\[:space:\]\]\*\\(\[\^\\]\*\\)
+- id: graudit-fruit-security-3452
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android/fruit.db
+    original_line: 2
+    original_pattern: set(Intent|Result)[[:space:]]*\([^\,]+\,[[:space:]]*([_a-zA-Z0-9\.\(\)]+\.)?getIntent[[:space:]]*\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set(Intent|Result)[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*([_a-zA-Z0-9\.\(\)]+\.)?getIntent[ \t\r\n\v\f]*\(\)
+- id: graudit-fruit-security-3453
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android/fruit.db
+    original_line: 3
+    original_pattern: loadUrl[[:space:]]*\(.*getIntent\(\)\.getStringExtra
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: loadUrl[ \t\r\n\v\f]*\(.*getIntent\(\)\.getStringExtra
+- id: graudit-fruit-sqli-3454
+  message: Potential SQL injection vulnerability detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android/fruit.db
+    original_line: 4
+    original_pattern: \.rawQuery[[:space:]]*\([^\"\']+\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.rawQuery[ \t\r\n\v\f]*\([^\"\']+\)
+- id: graudit-fruit-sqli-3455
+  message: Potential SQL injection vulnerability detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android/fruit.db
+    original_line: 5
+    original_pattern: \.rawQuery[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.rawQuery[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+

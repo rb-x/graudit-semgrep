@@ -1,0 +1,15 @@
+rules:
+- id: graudit-ssl-ssl-2395
+  message: SSL/TLS security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/ssl.db
+    original_line: 1
+    original_pattern: InsecureSkipVerify.*[Ff][Aa][Ll][Ss][Ee]
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: InsecureSkipVerify.*[Ff][Aa][Ll][Ss][Ee]

@@ -1,0 +1,211 @@
+rules:
+- id: graudit-extensions-security-3029
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 2
+    original_pattern: expect_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: expect_
+- id: graudit-extensions-security-3030
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 3
+    original_pattern: pcntl_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: pcntl_
+- id: graudit-extensions-security-3031
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 4
+    original_pattern: posix_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: posix_
+- id: graudit-extensions-security-3032
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 6
+    original_pattern: ftok
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ftok
+- id: graudit-extensions-security-3033
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 7
+    original_pattern: msg_get_queue
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_get_queue
+- id: graudit-extensions-security-3034
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 8
+    original_pattern: msg_queue_exists
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_queue_exists
+- id: graudit-extensions-security-3035
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 9
+    original_pattern: msg_receive
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_receive
+- id: graudit-extensions-security-3036
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 10
+    original_pattern: msg_remove_queue
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_remove_queue
+- id: graudit-extensions-security-3037
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 11
+    original_pattern: msg_send
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_send
+- id: graudit-extensions-security-3038
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 12
+    original_pattern: msg_set_queue
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_set_queue
+- id: graudit-extensions-security-3039
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 13
+    original_pattern: msg_stat_queue
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: msg_stat_queue
+- id: graudit-extensions-security-3040
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 14
+    original_pattern: sem_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sem_
+- id: graudit-extensions-security-3041
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 15
+    original_pattern: shm_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shm_
+- id: graudit-extensions-security-3042
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 16
+    original_pattern: shmop_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shmop_
+- id: graudit-extensions-security-3043
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/extensions.db
+    original_line: 18
+    original_pattern: registerPhpFunctions
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: registerPhpFunctions

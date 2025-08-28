@@ -1,0 +1,1569 @@
+rules:
+- id: graudit-sql-sqli-942
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 1
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*[[:space:]]+[Ff][Rr][Oo][Mm][[:space:]]+.*\&[^_][^_]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*[ \t\r\n\v\f]+[Ff][Rr][Oo][Mm][ \t\r\n\v\f]+.*\&[^_][^_]+'
+- id: graudit-sql-sqli-943
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 2
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=.*\&[^_][^_]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=.*\&[^_][^_]+'
+- id: graudit-sql-sqli-944
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 4
+    original_pattern: exec[[:space:]]*sp_executesql
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*sp_executesql
+- id: graudit-sql-sqli-945
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 5
+    original_pattern: execute[[:space:]]*sp_executesql
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*sp_executesql
+- id: graudit-sql-sqli-946
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 6
+    original_pattern: exec[[:space:]]*sp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*sp_.*
+- id: graudit-sql-sqli-947
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 7
+    original_pattern: execute[[:space:]]*sp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*sp_.*
+- id: graudit-sql-sqli-948
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 8
+    original_pattern: exec[[:space:]]*xp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*xp_.*
+- id: graudit-sql-sqli-949
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 9
+    original_pattern: execute[[:space:]]*sp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*sp_.*
+- id: graudit-sql-sqli-950
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 10
+    original_pattern: exec[[:space:]]*@
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*@
+- id: graudit-sql-sqli-951
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 11
+    original_pattern: execute[[:space:]]*@
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*@
+- id: graudit-sql-sqli-952
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 12
+    original_pattern: executestatement[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executestatement[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-953
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 13
+    original_pattern: executeSQL[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeSQL[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-954
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 14
+    original_pattern: \.ExecuteSqlRaw[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ExecuteSqlRaw[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-955
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 16
+    original_pattern: executeQuery[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeQuery[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-956
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 17
+    original_pattern: GetQueryResultInXML[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: GetQueryResultInXML[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-957
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 22
+    original_pattern: Server\.CreateObject
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server\.CreateObject
+- id: graudit-sql-sqli-958
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 24
+    original_pattern: \.Open([[:space:]]*\(|[[:space:]]+[\"\']).*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\']).*
+- id: graudit-sql-sqli-959
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 26
+    original_pattern: New[[:space:]]+OleDbConnection
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: New[ \t\r\n\v\f]+OleDbConnection
+- id: graudit-sql-sqli-960
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 27
+    original_pattern: ExecuteReader[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ExecuteReader[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-961
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 29
+    original_pattern: SqlCo(mmand|nnection).*\=
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlCo(mmand|nnection).*\=
+- id: graudit-sql-sqli-962
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 36
+    original_pattern: StoredProcedure[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: StoredProcedure[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-963
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 38
+    original_pattern: '[Cc]onnection[Ss]tr(ing)?[[:space:]]*\=[[:space:]]*[\''\"].*'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Cc]onnection[Ss]tr(ing)?[ \t\r\n\v\f]*\=[ \t\r\n\v\f]*[\''\"].*'
+- id: graudit-sql-sqli-964
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 40
+    original_pattern: '[\''\"][Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*(\{[0-9]+\}|[\''\"][[:space:]]+\+)'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\"][Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*(\{[0-9]+\}|[\''\"][ \t\r\n\v\f]+\+)'
+- id: graudit-sql-sqli-965
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 41
+    original_pattern: (WHERE|where)[[:space:]]+[^\;]+=.*(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+[^\;]+=.*(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-966
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 42
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*(\{[0-9]+\}|[\''\"][[:space:]]+\+)'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*(\{[0-9]+\}|[\''\"][ \t\r\n\v\f]+\+)'
+- id: graudit-sql-sqli-967
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 43
+    original_pattern: (LIKE|like)[[:space:]]+[^\(\)\;]+(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[^\(\)\;]+(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-968
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 44
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-969
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 45
+    original_pattern: (LIMIT|limit)[[:space:]]+.*(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-970
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 46
+    original_pattern: \.Raw[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Raw[ \t\r\n\v\f]*\(.*\)
+- id: graudit-sql-sqli-971
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 47
+    original_pattern: \.Exec[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Exec[ \t\r\n\v\f]*\(.*\)
+- id: graudit-sql-sqli-972
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 48
+    original_pattern: \.ExecContext[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ExecContext[ \t\r\n\v\f]*\(.*\)
+- id: graudit-sql-sqli-973
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 49
+    original_pattern: \.Query(Row(Context)?)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Query(Row(Context)?)?[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-974
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 51
+    original_pattern: \.connect\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...connect(...)'
+- id: graudit-sql-sqli-975
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 52
+    original_pattern: \.createCollection\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...createCollection(...)'
+- id: graudit-sql-sqli-976
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 53
+    original_pattern: \.aggregate\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...aggregate(...)'
+- id: graudit-sql-sqli-977
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 54
+    original_pattern: \.find(One)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.find(One)?\(.*
+- id: graudit-sql-sqli-978
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 55
+    original_pattern: \.insert(One|Many)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.insert(One|Many)?\(.*
+- id: graudit-sql-sqli-979
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 56
+    original_pattern: \.delete(One|Many)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.delete(One|Many)?\(.*
+- id: graudit-sql-sqli-980
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 57
+    original_pattern: \.update(One|Many)?\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.update(One|Many)?\(.*
+- id: graudit-sql-sqli-981
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 58
+    original_pattern: \.drop\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...drop(...)'
+- id: graudit-sql-sqli-982
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 60
+    original_pattern: \.createConnection\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...createConnection(...)'
+- id: graudit-sql-sqli-983
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 61
+    original_pattern: \.query\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...query(...)'
+- id: graudit-sql-sqli-984
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 62
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-985
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 63
+    original_pattern: '[Ff][Rr][Oo][Mm][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ff][Rr][Oo][Mm][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-986
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 64
+    original_pattern: '[Ii][Nn][Ss][Ee][Rr][Tt][[:space:]]+[Ii][Nn][Tt][Oo][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ii][Nn][Ss][Ee][Rr][Tt][ \t\r\n\v\f]+[Ii][Nn][Tt][Oo][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-987
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 65
+    original_pattern: (UPDATE|update).+\${[^}]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (UPDATE|update).+\${[^}]+
+- id: graudit-sql-sqli-988
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 66
+    original_pattern: '[Ll][Ii][Mm][Ii][Tt][[:space:]]+\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ll][Ii][Mm][Ii][Tt][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-sql-sqli-989
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 67
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*\${[^}]+'
+- id: graudit-sql-sqli-990
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 68
+    original_pattern: '[Aa][Nn][Dd][[:space:]]+.*=[[:space:]]*\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa][Nn][Dd][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\${[^}]+'
+- id: graudit-sql-sqli-991
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 69
+    original_pattern: '[Ll][Ii][Kk][Ee][[:space:]]+[''"]*\${[^}]+'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ll][Ii][Kk][Ee][ \t\r\n\v\f]+[''"]*\${[^}]+'
+- id: graudit-sql-sqli-992
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 70
+    original_pattern: (group|GROUP|order|ORDER)[[:space:]]+[Bb][Yy][[:space:]]+\${[^}]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (group|GROUP|order|ORDER)[ \t\r\n\v\f]+[Bb][Yy][ \t\r\n\v\f]+\${[^}]+
+- id: graudit-sql-sqli-993
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 72
+    original_pattern: mysql_connect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_connect(...)
+- id: graudit-sql-sqli-994
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 73
+    original_pattern: mysql_pconnect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_pconnect(...)
+- id: graudit-sql-sqli-995
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 74
+    original_pattern: mysql_change_user[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_change_user(...)
+- id: graudit-sql-sqli-996
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 75
+    original_pattern: mysql_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_query(...)
+- id: graudit-sql-sqli-997
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 76
+    original_pattern: mysql_error[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_error(...)
+- id: graudit-sql-sqli-998
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 77
+    original_pattern: mysql_set_charset[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_set_charset(...)
+- id: graudit-sql-sqli-999
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 78
+    original_pattern: mysql_unbuffered_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_unbuffered_query(...)
+- id: graudit-sql-sqli-1000
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 79
+    original_pattern: mysqli_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mysqli_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1001
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 80
+    original_pattern: pg_connect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_connect(...)
+- id: graudit-sql-sqli-1002
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 81
+    original_pattern: pg_pconnect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_pconnect(...)
+- id: graudit-sql-sqli-1003
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 82
+    original_pattern: pg_execute[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_execute(...)
+- id: graudit-sql-sqli-1004
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 83
+    original_pattern: pg_insert[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_insert(...)
+- id: graudit-sql-sqli-1005
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 84
+    original_pattern: pg_put_line[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_put_line(...)
+- id: graudit-sql-sqli-1006
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 85
+    original_pattern: pg_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_query(...)
+- id: graudit-sql-sqli-1007
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 86
+    original_pattern: pg_select[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_select(...)
+- id: graudit-sql-sqli-1008
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 87
+    original_pattern: pg_send_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_send_query(...)
+- id: graudit-sql-sqli-1009
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 88
+    original_pattern: pg_set_client_encoding[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_set_client_encoding(...)
+- id: graudit-sql-sqli-1010
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 89
+    original_pattern: pg_update[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_update(...)
+- id: graudit-sql-sqli-1011
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 90
+    original_pattern: sqlite_open[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_open(...)
+- id: graudit-sql-sqli-1012
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 91
+    original_pattern: sqlite_poen[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_poen(...)
+- id: graudit-sql-sqli-1013
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 92
+    original_pattern: sqlite_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_query(...)
+- id: graudit-sql-sqli-1014
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 93
+    original_pattern: sqlite_array_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_array_query(...)
+- id: graudit-sql-sqli-1015
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 94
+    original_pattern: sqlite_create_function[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_create_function(...)
+- id: graudit-sql-sqli-1016
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 95
+    original_pattern: sqlite_create_aggregate[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_create_aggregate(...)
+- id: graudit-sql-sqli-1017
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 96
+    original_pattern: sqlite_exec[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_exec(...)
+- id: graudit-sql-sqli-1018
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 97
+    original_pattern: sqlite_fetch_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_fetch_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1019
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 98
+    original_pattern: msql_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: msql_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1020
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 99
+    original_pattern: mssql_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mssql_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1021
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 100
+    original_pattern: odbc_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: odbc_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1022
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 101
+    original_pattern: fbsql_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: fbsql_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1023
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 102
+    original_pattern: sybase_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sybase_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1024
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 103
+    original_pattern: ibase_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ibase_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1025
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 104
+    original_pattern: dbx_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: dbx_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1026
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 105
+    original_pattern: ingres_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ingres_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1027
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 106
+    original_pattern: ifx_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ifx_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1028
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 107
+    original_pattern: oci_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: oci_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1029
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 108
+    original_pattern: sqlsrv_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlsrv_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1030
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 109
+    original_pattern: px_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: px_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1031
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 110
+    original_pattern: ovrimos_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ovrimos_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1032
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 111
+    original_pattern: maxdb_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: maxdb_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1033
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 112
+    original_pattern: db2_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: db2_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-1034
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 113
+    original_pattern: ->sqliteCreate(Agregate|Collation|Function)[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ->sqliteCreate(Agregate|Collation|Function)[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1035
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 114
+    original_pattern: ->create(Aggregate|Collation|Function)[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ->create(Aggregate|Collation|Function)[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1036
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 115
+    original_pattern: querySingle[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: querySingle[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1037
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 116
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=[[:space:]]*\{\}'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\{\}'
+- id: graudit-sql-sqli-1038
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 117
+    original_pattern: '[Aa][Nn][Dd][[:space:]]+.*=[[:space:]]*\{\}'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa][Nn][Dd][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\{\}'
+- id: graudit-sql-sqli-1039
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 118
+    original_pattern: \.filter[[:space:]]*\([[:space:]]*text[[:space:]]*\([^\)]+%s
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.filter[ \t\r\n\v\f]*\([ \t\r\n\v\f]*text[ \t\r\n\v\f]*\([^\)]+%s
+- id: graudit-sql-sqli-1040
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 119
+    original_pattern: \.create_function[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_function[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1041
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 120
+    original_pattern: \.create_aggregate[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_aggregate[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1042
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 121
+    original_pattern: \.create_collation[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_collation[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1043
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 122
+    original_pattern: \.enable_load_extension[[:space:]]*\([[:space:]]*True
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.enable_load_extension[ \t\r\n\v\f]*\([ \t\r\n\v\f]*True
+- id: graudit-sql-sqli-1044
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 123
+    original_pattern: \.execute(many|script)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execute(many|script)?[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1045
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 124
+    original_pattern: \.iterdump[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.iterdump[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1046
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 125
+    original_pattern: \.load_extension[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.load_extension[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1047
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 126
+    original_pattern: \.set_authorizer[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.set_authorizer[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1048
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 127
+    original_pattern: \.set_progress_handler[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.set_progress_handler[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-1049
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 128
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*[\'\"][[:space:]]*\+.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*[\'\"][ \t\r\n\v\f]*\+.*
+- id: graudit-sql-sqli-1050
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 129
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*\+.*'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*\+.*'
+- id: graudit-sql-sqli-1051
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 130
+    original_pattern: (LIKE|like)[[:space:]]+[^\;]+\+.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[^\;]+\+.*
+- id: graudit-sql-sqli-1052
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 131
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\+.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\+.*
+- id: graudit-sql-sqli-1053
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/sql.db
+    original_line: 132
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9]+,[[:space:]]*.*)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9]+,[ \t\r\n\v\f]*.*)

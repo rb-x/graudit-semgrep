@@ -1,0 +1,268 @@
+rules:
+- id: graudit-jwt-jwt-913
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 1
+    original_pattern: ValidateLifetime[[:space:]]*=[[:space:]]*false
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: ValidateLifetime[ \t\r\n\v\f]*=[ \t\r\n\v\f]*false
+- id: graudit-jwt-jwt-914
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 2
+    original_pattern: \.ParseUnverified[[:space:]]*\(
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ParseUnverified[ \t\r\n\v\f]*\(
+- id: graudit-jwt-jwt-915
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 3
+    original_pattern: UnsafeAllowNoneSignatureType
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: UnsafeAllowNoneSignatureType
+- id: graudit-jwt-jwt-916
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 4
+    original_pattern: Algorithm\.HMAC256[[:space:]]*\([[:space:]]*"[^"]*"
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Algorithm\.HMAC256[ \t\r\n\v\f]*\([ \t\r\n\v\f]*"[^"]*"
+- id: graudit-jwt-jwt-917
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 5
+    original_pattern: Algorithm\.none[[:space:]]*\([[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Algorithm\.none[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\)
+- id: graudit-jwt-jwt-918
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 6
+    original_pattern: '[Jj][Ww][Tt][[:space:]]*\([[:space:]]*\{.*,[[:space:]]*secret[[:space:]]*:[[:space:]]*"[^"]*"'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt][ \t\r\n\v\f]*\([ \t\r\n\v\f]*\{.*,[ \t\r\n\v\f]*secret[ \t\r\n\v\f]*:[ \t\r\n\v\f]*"[^"]*"'
+- id: graudit-jwt-jwt-919
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 7
+    original_pattern: \.verify[[:space:]]*\(.*\{[[:space:]]*algorithms[[:space:]]*:[[:space:]]*\[[^]]*["']none["']
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.verify[ \t\r\n\v\f]*\(.*\{[ \t\r\n\v\f]*algorithms[ \t\r\n\v\f]*:[ \t\r\n\v\f]*\[[^]]*["']none["']
+- id: graudit-jwt-jwt-920
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 8
+    original_pattern: \.verify[[:space:]]*\([^,]+,[^\.]+\.None[[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.verify[ \t\r\n\v\f]*\([^,]+,[^\.]+\.None[ \t\r\n\v\f]*\)
+- id: graudit-jwt-jwt-921
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 9
+    original_pattern: \.(verify|sign)[[:space:]]*\([^,]+,[[:space:]]*['"][^'"]*['"][[:space:]]*,
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(verify|sign)[ \t\r\n\v\f]*\([^,]+,[ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*,
+- id: graudit-jwt-jwt-922
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 10
+    original_pattern: \.asKey[[:space:]]*\([[:space:]]*['"][^'"]*['"][[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.asKey[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*\)
+- id: graudit-jwt-jwt-923
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 11
+    original_pattern: '\.sign[[:space:]]*\([[:space:]]*\{[^\}]*password[[:space:]]*:'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.sign[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\{[^\}]*password[ \t\r\n\v\f]*:'
+- id: graudit-jwt-jwt-924
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 12
+    original_pattern: \.sign[[:space:]]*\([[:space:]]*['"][^'"]*['"][[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.sign[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*\)
+- id: graudit-jwt-jwt-925
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 13
+    original_pattern: '[Vv][Ee][Rr][Ii][Ff][Yy]_([Ee][Xx][Pp]|[Ss][Ii][Gg][Nn][Aa][Tt][Uu][Rr][Ee])[^:]*:.?False'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Vv][Ee][Rr][Ii][Ff][Yy]_([Ee][Xx][Pp]|[Ss][Ii][Gg][Nn][Aa][Tt][Uu][Rr][Ee])[^:]*:.?False'
+- id: graudit-jwt-jwt-926
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 14
+    original_pattern: '[Aa]lgorithms?[[:space:]]*=[[:space:]]*\[?[[:space:]]*["'']none["'']'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa]lgorithms?[ \t\r\n\v\f]*=[ \t\r\n\v\f]*\[?[ \t\r\n\v\f]*["'']none["'']'
+- id: graudit-jwt-jwt-927
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 15
+    original_pattern: '[Jj][Ww][Tt]\.decode[[:space:]]+.*,[[:space:]]*false[[:space:]]*,[[:space:]]*\{'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt]\.decode[ \t\r\n\v\f]+.*,[ \t\r\n\v\f]*false[ \t\r\n\v\f]*,[ \t\r\n\v\f]*\{'
+- id: graudit-jwt-jwt-928
+  message: Potential JWT security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 16
+    original_pattern: '[Jj][Ww][Tt]\.encode[[:space:]]+.*,[[:space:]]*nil[[:space:]]*,[[:space:]]*["'']none["'']'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt]\.encode[ \t\r\n\v\f]+.*,[ \t\r\n\v\f]*nil[ \t\r\n\v\f]*,[ \t\r\n\v\f]*["'']none["'']'
+- id: graudit-jwt-jwt-929
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 17
+    original_pattern: Jwt(Argonaut|Circe|Json(4s)?|Upickle)?\.((en|de)code(Raw|Json)?(All)?|validate|isValid)[[:space:]]*\([^,]+,[[:space:]]*["'][^'"]*["']
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Jwt(Argonaut|Circe|Json(4s)?|Upickle)?\.((en|de)code(Raw|Json)?(All)?|validate|isValid)[ \t\r\n\v\f]*\([^,]+,[
+      \t\r\n\v\f]*["'][^'"]*["']
+- id: graudit-jwt-jwt-930
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 18
+    original_pattern: Algorithm\.HMAC256[[:space:]]*\([[:space:]]*['"][^'"]*['"]
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Algorithm\.HMAC256[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"]
+- id: graudit-jwt-jwt-931
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/jwt.db
+    original_line: 19
+    original_pattern: algorithm[[:space:]]*:[[:space:]]*['"][Nn][Oo][Nn][Ee]['"]
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: algorithm[ \t\r\n\v\f]*:[ \t\r\n\v\f]*['"][Nn][Oo][Nn][Ee]['"]

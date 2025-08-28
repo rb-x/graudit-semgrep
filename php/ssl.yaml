@@ -1,0 +1,15 @@
+rules:
+- id: graudit-ssl-ssl-3156
+  message: SSL/TLS security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/ssl.db
+    original_line: 1
+    original_pattern: CURLOPT_SSL_VERIFY(HOST|PEER), *([Ff][Aa][Ll][Ss][Ee]|0)
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: CURLOPT_SSL_VERIFY(HOST|PEER), *([Ff][Aa][Ll][Ss][Ee]|0)

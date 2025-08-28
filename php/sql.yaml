@@ -1,0 +1,617 @@
+rules:
+- id: graudit-sql-sqli-3083
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 2
+    original_pattern: mysql_connect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_connect(...)
+- id: graudit-sql-sqli-3084
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 3
+    original_pattern: mysql_pconnect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_pconnect(...)
+- id: graudit-sql-sqli-3085
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 4
+    original_pattern: mysql_change_user[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_change_user(...)
+- id: graudit-sql-sqli-3086
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 5
+    original_pattern: mysql_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_query(...)
+- id: graudit-sql-sqli-3087
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 6
+    original_pattern: mysql_error[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_error(...)
+- id: graudit-sql-sqli-3088
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 7
+    original_pattern: mysql_set_charset[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_set_charset(...)
+- id: graudit-sql-sqli-3089
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 8
+    original_pattern: mysql_unbuffered_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: mysql_unbuffered_query(...)
+- id: graudit-sql-sqli-3090
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 9
+    original_pattern: mysqli_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mysqli_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3091
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 10
+    original_pattern: pg_connect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_connect(...)
+- id: graudit-sql-sqli-3092
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 11
+    original_pattern: pg_pconnect[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_pconnect(...)
+- id: graudit-sql-sqli-3093
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 12
+    original_pattern: pg_execute[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_execute(...)
+- id: graudit-sql-sqli-3094
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 13
+    original_pattern: pg_insert[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_insert(...)
+- id: graudit-sql-sqli-3095
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 14
+    original_pattern: pg_put_line[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_put_line(...)
+- id: graudit-sql-sqli-3096
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 15
+    original_pattern: pg_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_query(...)
+- id: graudit-sql-sqli-3097
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 16
+    original_pattern: pg_select[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_select(...)
+- id: graudit-sql-sqli-3098
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 17
+    original_pattern: pg_send_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_send_query(...)
+- id: graudit-sql-sqli-3099
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 18
+    original_pattern: pg_set_client_encoding[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_set_client_encoding(...)
+- id: graudit-sql-sqli-3100
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 19
+    original_pattern: pg_update[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: pg_update(...)
+- id: graudit-sql-sqli-3101
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 20
+    original_pattern: sqlite_open[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_open(...)
+- id: graudit-sql-sqli-3102
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 21
+    original_pattern: sqlite_poen[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_poen(...)
+- id: graudit-sql-sqli-3103
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 22
+    original_pattern: sqlite_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_query(...)
+- id: graudit-sql-sqli-3104
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 23
+    original_pattern: sqlite_array_query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_array_query(...)
+- id: graudit-sql-sqli-3105
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 24
+    original_pattern: sqlite_create_function[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_create_function(...)
+- id: graudit-sql-sqli-3106
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 25
+    original_pattern: sqlite_create_aggregate[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_create_aggregate(...)
+- id: graudit-sql-sqli-3107
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 26
+    original_pattern: sqlite_exec[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: sqlite_exec(...)
+- id: graudit-sql-sqli-3108
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 27
+    original_pattern: sqlite_fetch_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite_fetch_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3109
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 28
+    original_pattern: msql_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: msql_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3110
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 29
+    original_pattern: mssql_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mssql_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3111
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 30
+    original_pattern: odbc_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: odbc_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3112
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 31
+    original_pattern: fbsql_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: fbsql_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3113
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 32
+    original_pattern: sybase_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sybase_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3114
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 33
+    original_pattern: ibase_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ibase_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3115
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 34
+    original_pattern: dbx_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: dbx_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3116
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 35
+    original_pattern: ingres_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ingres_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3117
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 36
+    original_pattern: ifx_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ifx_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3118
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 37
+    original_pattern: oci_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: oci_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3119
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 38
+    original_pattern: sqlsrv_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlsrv_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3120
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 39
+    original_pattern: px_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: px_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3121
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 40
+    original_pattern: ovrimos_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ovrimos_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3122
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 41
+    original_pattern: maxdb_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: maxdb_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3123
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 42
+    original_pattern: db2_.*[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: db2_.*[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-sql-sqli-3124
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 43
+    original_pattern: ->sqliteCreate(Agregate|Collation|Function)[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ->sqliteCreate(Agregate|Collation|Function)[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3125
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 44
+    original_pattern: ->create(Aggregate|Collation|Function)[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ->create(Aggregate|Collation|Function)[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3126
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/sql.db
+    original_line: 45
+    original_pattern: querySingle[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: querySingle[ \t\r\n\v\f]*\(

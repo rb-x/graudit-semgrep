@@ -1,0 +1,43 @@
+rules:
+- id: graudit-file-lfi-2749
+  message: Potential local file inclusion vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/file.db
+    original_line: 1
+    original_pattern: \.readFileSync[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.readFileSync[ \t\r\n\v\f]*\(
+- id: graudit-file-lfi-2750
+  message: Potential local file inclusion vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/file.db
+    original_line: 2
+    original_pattern: dotfiles.?[[:space:]]*:[[:space:]]*['"][Aa][Ll][Ll][Oo][Ww]['"]
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: dotfiles.?[ \t\r\n\v\f]*:[ \t\r\n\v\f]*['"][Aa][Ll][Ll][Oo][Ww]['"]
+- id: graudit-file-lfi-2751
+  message: Potential local file inclusion vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/file.db
+    original_line: 3
+    original_pattern: \.chmod(Sync)?[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.chmod(Sync)?[ \t\r\n\v\f]*\(

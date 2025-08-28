@@ -1,0 +1,15 @@
+rules:
+- id: graudit-jwt-jwt-3272
+  message: Potential JWT security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/jwt.db
+    original_line: 1
+    original_pattern: ValidateLifetime[[:space:]]*=[[:space:]]*false
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: ValidateLifetime[ \t\r\n\v\f]*=[ \t\r\n\v\f]*false

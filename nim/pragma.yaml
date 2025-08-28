@@ -1,0 +1,127 @@
+rules:
+- id: graudit-pragma-security-2433
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 1
+    original_pattern: '\{\..*injectStmt\:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\{\..*injectStmt\:'
+- id: graudit-pragma-security-2434
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 2
+    original_pattern: '\{\..*import(c(pp)?|objc)\:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\{\..*import(c(pp)?|objc)\:'
+- id: graudit-pragma-security-2435
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 3
+    original_pattern: \{\.unchecked
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \{\.unchecked
+- id: graudit-pragma-security-2436
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 4
+    original_pattern: \{\.global
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \{\.global
+- id: graudit-pragma-security-2437
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 5
+    original_pattern: \{\..*boundC|overflowC|nilC|c)hecks\:[[:space:]]+off
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \\{\\.\.\*boundC\|overflowC\|nilC\|c\)hecks\:\[\[:space:\]\]\+off
+- id: graudit-pragma-security-2438
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 6
+    original_pattern: \{\..*deadCodeElim\:[[:space:]]+on
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \{\..*deadCodeElim\:[ \t\r\n\v\f]+on
+- id: graudit-pragma-security-2439
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 7
+    original_pattern: \{\..*pass(C|L)\:[[:space:]]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \{\..*pass(C|L)\:[ \t\r\n\v\f]+
+- id: graudit-pragma-security-2440
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 8
+    original_pattern: '\{\..*codegenDecl\:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\{\..*codegenDecl\:'
+- id: graudit-pragma-security-2441
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/pragma.db
+    original_line: 9
+    original_pattern: '\{\..*injectStmt\:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\{\..*injectStmt\:'

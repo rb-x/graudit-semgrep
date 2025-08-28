@@ -1,0 +1,15 @@
+rules:
+- id: graudit-files-lfi-2442
+  message: Potential local file inclusion vulnerability detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/files.db
+    original_line: 1
+    original_pattern: open(File)?[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: open(File)?[ \t\r\n\v\f]*\(

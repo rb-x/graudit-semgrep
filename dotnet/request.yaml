@@ -1,0 +1,351 @@
+rules:
+- id: graudit-request-security-3351
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 4
+    original_pattern: parameter white-list.
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: parameter white-list.
+- id: graudit-request-security-3352
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 5
+    original_pattern: request.accepttypes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.accepttypes
+- id: graudit-request-security-3353
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 6
+    original_pattern: request.browser
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.browser
+- id: graudit-request-security-3354
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 7
+    original_pattern: request.files
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.files
+- id: graudit-request-security-3355
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 8
+    original_pattern: request.headers
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.headers
+- id: graudit-request-security-3356
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 9
+    original_pattern: request.httpmethod
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.httpmethod
+- id: graudit-request-security-3357
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 10
+    original_pattern: request.item
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.item
+- id: graudit-request-sqli-3358
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 11
+    original_pattern: request.querystring
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.querystring
+- id: graudit-request-security-3359
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 12
+    original_pattern: request.form
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.form
+- id: graudit-request-security-3360
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 13
+    original_pattern: request.cookies
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.cookies
+- id: graudit-request-security-3361
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 14
+    original_pattern: request.certificate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.certificate
+- id: graudit-request-security-3362
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 15
+    original_pattern: request.rawurl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.rawurl
+- id: graudit-request-security-3363
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 16
+    original_pattern: request.servervariables
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.servervariables
+- id: graudit-request-security-3364
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 17
+    original_pattern: request.url
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.url
+- id: graudit-request-security-3365
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 18
+    original_pattern: request.urlreferrer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.urlreferrer
+- id: graudit-request-security-3366
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 19
+    original_pattern: request.useragent
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.useragent
+- id: graudit-request-security-3367
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 20
+    original_pattern: request.userlanguages
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.userlanguages
+- id: graudit-request-security-3368
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 21
+    original_pattern: request.IsSecureConnection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.IsSecureConnection
+- id: graudit-request-security-3369
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 22
+    original_pattern: request.TotalBytes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.TotalBytes
+- id: graudit-request-security-3370
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 23
+    original_pattern: request.BinaryRead
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.BinaryRead
+- id: graudit-request-security-3371
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 24
+    original_pattern: InputStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: InputStream
+- id: graudit-request-security-3372
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 25
+    original_pattern: HiddenField.Value
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HiddenField.Value
+- id: graudit-request-security-3373
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 26
+    original_pattern: TextBox.Text
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: TextBox.Text
+- id: graudit-request-security-3374
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 27
+    original_pattern: recordSet
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: recordSet
+- id: graudit-request-security-3375
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/request.db
+    original_line: 28
+    original_pattern: Server.Transfer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server.Transfer

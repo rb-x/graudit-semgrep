@@ -1,0 +1,57 @@
+rules:
+- id: graudit-xss-xss-3238
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/xss.db
+    original_line: 2
+    original_pattern: echo[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: echo[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-xss-xss-3239
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/xss.db
+    original_line: 3
+    original_pattern: print[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-xss-xss-3240
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/xss.db
+    original_line: 4
+    original_pattern: print_r([[:space:]]*\(|[[:space:]]+).*\)?\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print_r([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-xss-xss-3241
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/xss.db
+    original_line: 5
+    original_pattern: \<[\?\%]\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \<[\?\%]\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)

@@ -1,0 +1,29 @@
+rules:
+- id: graudit-jwt-jwt-2531
+  message: Potential JWT security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/jwt.db
+    original_line: 1
+    original_pattern: '[Vv][Ee][Rr][Ii][Ff][Yy]_([Ee][Xx][Pp]|[Ss][Ii][Gg][Nn][Aa][Tt][Uu][Rr][Ee])[^:]*:.?False'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Vv][Ee][Rr][Ii][Ff][Yy]_([Ee][Xx][Pp]|[Ss][Ii][Gg][Nn][Aa][Tt][Uu][Rr][Ee])[^:]*:.?False'
+- id: graudit-jwt-jwt-2532
+  message: Potential JWT security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/jwt.db
+    original_line: 2
+    original_pattern: '[Aa]lgorithms?[[:space:]]*=[[:space:]]*\[?[[:space:]]*["'']none["'']'
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa]lgorithms?[ \t\r\n\v\f]*=[ \t\r\n\v\f]*\[?[ \t\r\n\v\f]*["'']none["'']'

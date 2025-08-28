@@ -1,0 +1,127 @@
+rules:
+- id: graudit-javascript-security-2665
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 1
+    original_pattern: eval[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(
+- id: graudit-javascript-security-2666
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 2
+    original_pattern: dangerouslySetInnerHTML
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: dangerouslySetInnerHTML
+- id: graudit-javascript-security-2667
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 3
+    original_pattern: trustAsHtml
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: trustAsHtml
+- id: graudit-javascript-ssl-2668
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 4
+    original_pattern: NODE_TLS_REJECT_UNAUTHORIZED
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: NODE_TLS_REJECT_UNAUTHORIZED
+- id: graudit-javascript-security-2669
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 5
+    original_pattern: rejectUnauthorized
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: rejectUnauthorized
+- id: graudit-javascript-security-2670
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 6
+    original_pattern: insecure
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: insecure
+- id: graudit-javascript-ssl-2671
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 7
+    original_pattern: strictSSL
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: strictSSL
+- id: graudit-javascript-security-2672
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 8
+    original_pattern: clientPemCrtSignedBySelfSignedRootCaBuffer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: clientPemCrtSignedBySelfSignedRootCaBuffer
+- id: graudit-javascript-security-2673
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/javascript.db
+    original_line: 9
+    original_pattern: require[[:space:]]*\([^))+[Yy][Aa][Mm][Ll].?\)\.load\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require[ \t\r\n\v\f]*\([^))+[Yy][Aa][Mm][Ll].?\)\.load\(

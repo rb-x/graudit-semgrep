@@ -1,0 +1,29 @@
+rules:
+- id: graudit-template-xss-2380
+  message: Potential cross-site scripting vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/template.db
+    original_line: 1
+    original_pattern: template\.New\(.*\.Parse\([^\)]*fmt.Sprintf\(.*%s
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: template\.New\(.*\.Parse\([^\)]*fmt.Sprintf\(.*%s
+- id: graudit-template-security-2381
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/template.db
+    original_line: 2
+    original_pattern: \.ExecuteTemplate\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...ExecuteTemplate(...)'

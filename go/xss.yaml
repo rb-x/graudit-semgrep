@@ -1,0 +1,29 @@
+rules:
+- id: graudit-xss-xss-2424
+  message: Potential cross-site scripting vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/xss.db
+    original_line: 1
+    original_pattern: URL\.Query\(\).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: URL\.Query\(\).*
+- id: graudit-xss-xss-2425
+  message: Potential cross-site scripting vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/xss.db
+    original_line: 2
+    original_pattern: QueryUnescape\(.*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: QueryUnescape\(.*

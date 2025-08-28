@@ -1,0 +1,15 @@
+rules:
+- id: graudit-xss-xss-2730
+  message: Potential cross-site scripting vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/xss.db
+    original_line: 2
+    original_pattern: print[[:space:]]*.*\$.*->param\(?.*\)?
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]*.*\$.*->param\(?.*\)?

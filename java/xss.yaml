@@ -1,0 +1,43 @@
+rules:
+- id: graudit-xss-xss-2909
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xss.db
+    original_line: 2
+    original_pattern: <%=.*[Rr]equest\.
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=.*[Rr]equest\.
+- id: graudit-xss-xss-2910
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xss.db
+    original_line: 3
+    original_pattern: response.sendRedirect[[:space:]]*\(.*[Rr]equest.*\)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: response.sendRedirect[ \t\r\n\v\f]*\(.*[Rr]equest.*\)
+- id: graudit-xss-xss-2911
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xss.db
+    original_line: 4
+    original_pattern: <c:out.*\$\{param
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <c:out.*\$\{param

@@ -1,0 +1,239 @@
+rules:
+- id: graudit-jsp-sqli-2822
+  message: Potential SQL injection vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 1
+    original_pattern: request.getQueryString
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.getQueryString
+- id: graudit-jsp-security-2823
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 2
+    original_pattern: exec[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: exec(...)
+- id: graudit-jsp-security-2824
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 3
+    original_pattern: Runtime\.
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Runtime\.
+- id: graudit-jsp-security-2825
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 4
+    original_pattern: getRuntime[[:space:]]*\(.*\)(\.|\s*;)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getRuntime[ \t\r\n\v\f]*\(.*\)(\.|\s*;)
+- id: graudit-jsp-security-2826
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 5
+    original_pattern: getRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getRequest
+- id: graudit-jsp-security-2827
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 6
+    original_pattern: '[Rr]equest.getParameter'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Rr]equest.getParameter'
+- id: graudit-jsp-security-2828
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 7
+    original_pattern: getProperty[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getProperty[ \t\r\n\v\f]*\(
+- id: graudit-jsp-security-2829
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 8
+    original_pattern: java.security.acl.acl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: java.security.acl.acl
+- id: graudit-jsp-security-2830
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 9
+    original_pattern: response.sendRedirect[[:space:]]*\(.*(Request|request).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: response.sendRedirect[ \t\r\n\v\f]*\(.*(Request|request).*\)
+- id: graudit-jsp-xss-2831
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 10
+    original_pattern: print[Ss]tack[Tt]race
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[Ss]tack[Tt]race
+- id: graudit-jsp-xss-2832
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 11
+    original_pattern: out\.print(ln)?.*[Rr]equest\.
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: out\.print(ln)?.*[Rr]equest\.
+- id: graudit-jsp-security-2833
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 13
+    original_pattern: jdbc:.*;
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: jdbc:.*;
+- id: graudit-jsp-security-2834
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 14
+    original_pattern: createStatement[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: createStatement(...)
+- id: graudit-jsp-sqli-2835
+  message: Potential SQL injection vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 15
+    original_pattern: executeQuery[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: executeQuery(...)
+- id: graudit-jsp-security-2836
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 17
+    original_pattern: Socket[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Socket[ \t\r\n\v\f]*\(
+- id: graudit-jsp-security-2837
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 18
+    original_pattern: <jsp:include page=\".*\$\{.*\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <jsp:include page=\".*\$\{.*\}
+- id: graudit-jsp-security-2838
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jsp.db
+    original_line: 19
+    original_pattern: <spring:eval expression=\".*\$\{.*\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <spring:eval expression=\".*\$\{.*\}

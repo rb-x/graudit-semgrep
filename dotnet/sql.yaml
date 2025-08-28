@@ -1,0 +1,365 @@
+rules:
+- id: graudit-sql-sqli-3273
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 2
+    original_pattern: exec[[:space:]]*sp_executesql
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*sp_executesql
+- id: graudit-sql-sqli-3274
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 3
+    original_pattern: execute[[:space:]]*sp_executesql
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*sp_executesql
+- id: graudit-sql-sqli-3275
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 4
+    original_pattern: exec[[:space:]]*sp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*sp_.*
+- id: graudit-sql-sqli-3276
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 5
+    original_pattern: execute[[:space:]]*sp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*sp_.*
+- id: graudit-sql-sqli-3277
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 6
+    original_pattern: exec[[:space:]]*xp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*xp_.*
+- id: graudit-sql-sqli-3278
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 7
+    original_pattern: execute[[:space:]]*sp_.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*sp_.*
+- id: graudit-sql-sqli-3279
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 8
+    original_pattern: exec[[:space:]]*@
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*@
+- id: graudit-sql-sqli-3280
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 9
+    original_pattern: execute[[:space:]]*@
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute[ \t\r\n\v\f]*@
+- id: graudit-sql-sqli-3281
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 10
+    original_pattern: executestatement[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executestatement[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3282
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 11
+    original_pattern: executeSQL[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeSQL[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3283
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 12
+    original_pattern: \.ExecuteSqlRaw[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ExecuteSqlRaw[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3284
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 14
+    original_pattern: executeQuery[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeQuery[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3285
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 15
+    original_pattern: GetQueryResultInXML[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: GetQueryResultInXML[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3286
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 20
+    original_pattern: Server\.CreateObject
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server\.CreateObject
+- id: graudit-sql-sqli-3287
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 22
+    original_pattern: \.Open([[:space:]]*\(|[[:space:]]+[\"\']).*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\']).*
+- id: graudit-sql-sqli-3288
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 24
+    original_pattern: New[[:space:]]+OleDbConnection
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: New[ \t\r\n\v\f]+OleDbConnection
+- id: graudit-sql-sqli-3289
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 25
+    original_pattern: ExecuteReader[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: ExecuteReader[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3290
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 27
+    original_pattern: SqlCo(mmand|nnection).*\=
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlCo(mmand|nnection).*\=
+- id: graudit-sql-sqli-3291
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 34
+    original_pattern: StoredProcedure[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: StoredProcedure[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-3292
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 36
+    original_pattern: '[Cc]onnection[Ss]tr(ing)?[[:space:]]*\=[[:space:]]*[\''\"].*'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Cc]onnection[Ss]tr(ing)?[ \t\r\n\v\f]*\=[ \t\r\n\v\f]*[\''\"].*'
+- id: graudit-sql-sqli-3293
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 38
+    original_pattern: '[\''\"][Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*(\{[0-9]+\}|[\''\"][[:space:]]+\+)'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\"][Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*(\{[0-9]+\}|[\''\"][ \t\r\n\v\f]+\+)'
+- id: graudit-sql-sqli-3294
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 39
+    original_pattern: (WHERE|where)[[:space:]]+[^\;]+=.*(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+[^\;]+=.*(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-3295
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 40
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*(\{[0-9]+\}|[\''\"][[:space:]]+\+)'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*(\{[0-9]+\}|[\''\"][ \t\r\n\v\f]+\+)'
+- id: graudit-sql-sqli-3296
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 41
+    original_pattern: (LIKE|like)[[:space:]]+[^\(\)\;]+(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[^\(\)\;]+(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-3297
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 42
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)
+- id: graudit-sql-sqli-3298
+  message: Potential SQL injection vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/sql.db
+    original_line: 43
+    original_pattern: (LIMIT|limit)[[:space:]]+.*(\{[0-9]+\}|[\'\"][[:space:]]+\+)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*(\{[0-9]+\}|[\'\"][ \t\r\n\v\f]+\+)

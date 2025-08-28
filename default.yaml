@@ -1,0 +1,449 @@
+rules:
+- id: graudit-default-security-222
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 1
+    original_pattern: asm[[:space:]]+['"]['"]['"]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: asm[ \t\r\n\v\f]+['"]['"]['"]
+- id: graudit-default-security-223
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 2
+    original_pattern: unsafeAddr([[:space:]]+|[[:space:]]*\()
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unsafeAddr([ \t\r\n\v\f]+|[ \t\r\n\v\f]*\()
+- id: graudit-default-security-224
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 3
+    original_pattern: addr[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: addr[ \t\r\n\v\f]*\(
+- id: graudit-default-security-225
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 4
+    original_pattern: fmt[[:space:]]*\([[:space:]]*['"][Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*\{[a-zA-Z0-9]+\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fmt[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*\{[a-zA-Z0-9]+\]
+- id: graudit-default-security-226
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 6
+    original_pattern: exec[[:space:]]*\([^;\)]*\$[\(\{]?[_a-zA-Z0-9][^\)]*\)[[:space:]]*[\);]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\([^;\)]*\$[\(\{]?[_a-zA-Z0-9][^\)]*\)[ \t\r\n\v\f]*[\);]
+- id: graudit-default-security-227
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 7
+    original_pattern: passthru[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: passthru(...)
+- id: graudit-default-security-228
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 8
+    original_pattern: popen[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: popen(...)
+- id: graudit-default-security-229
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 9
+    original_pattern: shell_exec[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shell_exec(...)
+- id: graudit-default-security-230
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 10
+    original_pattern: system[[:space:]]*\([^;]*\$[^\)]+\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\([^;]*\$[^\)]+\)
+- id: graudit-default-security-231
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 11
+    original_pattern: call_user_func[[:space:]]*\(.?.?\$.*,.?\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: call_user_func[ \t\r\n\v\f]*\(.?.?\$.*,.?\$.*
+- id: graudit-default-security-232
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 12
+    original_pattern: '[= (]`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[= (]`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`'
+- id: graudit-default-security-233
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 13
+    original_pattern: ^`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`
+- id: graudit-default-xss-234
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 16
+    original_pattern: echo.*\$_.*\[.*\]
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: echo.*\$_.*\[.*\]
+- id: graudit-default-security-235
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 17
+    original_pattern: eval[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval(...)
+- id: graudit-default-sqli-236
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 19
+    original_pattern: (mysql.?_|pg_|sqlsrv_|::)query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (mysql.?_|pg_|sqlsrv_|::)query[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-default-security-237
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 20
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=.*\$[^; ]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=.*\$[^; ]+'
+- id: graudit-default-security-238
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 21
+    original_pattern: ([Ww][Hh][Ee][Rr][Ee]|[Aa][Nn][Dd]|[Oo][Rr])[[:space:]]+.*[[:space:]]+[Ll][Ii][Kk][Ee][[:space:]]+.*\$
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ([Ww][Hh][Ee][Rr][Ee]|[Aa][Nn][Dd]|[Oo][Rr])[ \t\r\n\v\f]+.*[ \t\r\n\v\f]+[Ll][Ii][Kk][Ee][ \t\r\n\v\f]+.*\$
+- id: graudit-default-security-239
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 22
+    original_pattern: VALUES[[:space:]]*\([^\)]*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: VALUES[ \t\r\n\v\f]*\([^\)]*\$.*\)
+- id: graudit-default-security-240
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 23
+    original_pattern: ^[[:space:]]*(include|include_once|require|require_once)[[:space:]]*\([^\;\}\{]*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*(include|include_once|require|require_once)[ \t\r\n\v\f]*\([^\;\}\{]*\$.*\)
+- id: graudit-default-xss-241
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 24
+    original_pattern: print.*param[[:space:]]*\(.*\);
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print.*param[ \t\r\n\v\f]*\(.*\);
+- id: graudit-default-security-242
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 25
+    original_pattern: extract[[:space:]]*\(\$_(GET|POST|REQUEST|COOKIE|SERVER)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: extract[ \t\r\n\v\f]*\(\$_(GET|POST|REQUEST|COOKIE|SERVER)
+- id: graudit-default-security-243
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 26
+    original_pattern: new[[:space:]]+\$_(GET|REQUEST|POST|COOKIE).*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]+\$_(GET|REQUEST|POST|COOKIE).*\(
+- id: graudit-default-sqli-244
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 27
+    original_pattern: \.cookie[[:space:]]*\(.*\.(query|param)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.cookie[ \t\r\n\v\f]*\(.*\.(query|param)
+- id: graudit-default-security-245
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 28
+    original_pattern: \.location\.hash\.slice[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.location\.hash\.slice[ \t\r\n\v\f]*\(
+- id: graudit-default-sqli-246
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 29
+    original_pattern: .innerHTML[[:space:]]*=[^;]*\.(location\.hash|query|param)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .innerHTML[ \t\r\n\v\f]*=[^;]*\.(location\.hash|query|param)
+- id: graudit-default-security-247
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 30
+    original_pattern: require\(['"]adm-zip['"]\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require\(['"]adm-zip['"]\)
+- id: graudit-default-security-248
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 31
+    original_pattern: \.createWriteStream[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.createWriteStream[ \t\r\n\v\f]*\(
+- id: graudit-default-security-249
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 32
+    original_pattern: \.runIn(New|This)?Context[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.runIn(New|This)?Context[ \t\r\n\v\f]*\(
+- id: graudit-default-security-250
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 33
+    original_pattern: \.compileFunction[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.compileFunction[ \t\r\n\v\f]*\(
+- id: graudit-default-security-251
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 34
+    original_pattern: \._compile[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \._compile[ \t\r\n\v\f]*\(
+- id: graudit-default-security-252
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 35
+    original_pattern: eval[[:space:]]*\([^\'\"\)]+\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\'\"\)]+\)
+- id: graudit-default-security-253
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/default.db
+    original_line: 36
+    original_pattern: eval[[:space:]]*\([[:space:]]*\`.*\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\`.*\$\{[^\}]+\}

@@ -1,0 +1,71 @@
+rules:
+- id: graudit-xss-xss-3384
+  message: Potential cross-site scripting vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/xss.db
+    original_line: 2
+    original_pattern: '[Rr]esponse.[Ww]rite[[:space:]]*\('
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Rr]esponse.[Ww]rite[ \t\r\n\v\f]*\('
+- id: graudit-xss-xss-3385
+  message: Potential cross-site scripting vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/xss.db
+    original_line: 3
+    original_pattern: <%[[:space:]]*=[[:space:]]*[\_a-zA-Z0-9][^\%]+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%[ \t\r\n\v\f]*=[ \t\r\n\v\f]*[\_a-zA-Z0-9][^\%]+
+- id: graudit-xss-xss-3386
+  message: Potential cross-site scripting vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/xss.db
+    original_line: 4
+    original_pattern: innerText[[:space:]]*=[^\;]+\+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: innerText[ \t\r\n\v\f]*=[^\;]+\+
+- id: graudit-xss-xss-3387
+  message: Potential cross-site scripting vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/xss.db
+    original_line: 5
+    original_pattern: innerHTML[[:space:]]*=[^\;]+\+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: innerHTML[ \t\r\n\v\f]*=[^\;]+\+
+- id: graudit-xss-xss-3388
+  message: Potential cross-site scripting vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/xss.db
+    original_line: 6
+    original_pattern: '[Vv]alidate[Rr]equest=[\''\"]?false[\''\"]?'
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Vv]alidate[Rr]equest=[\''\"]?false[\''\"]?'

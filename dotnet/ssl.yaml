@@ -1,0 +1,43 @@
+rules:
+- id: graudit-ssl-ssl-3299
+  message: SSL/TLS security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/ssl.db
+    original_line: 1
+    original_pattern: ServerCertificateValidationCallback.*[Tt][Rr][Uu][Ee]
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: ServerCertificateValidationCallback.*[Tt][Rr][Uu][Ee]
+- id: graudit-ssl-ssl-3300
+  message: SSL/TLS security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/ssl.db
+    original_line: 2
+    original_pattern: checkCertificateName
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: checkCertificateName
+- id: graudit-ssl-ssl-3301
+  message: SSL/TLS security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/ssl.db
+    original_line: 3
+    original_pattern: checkCertificateRevocationList
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: checkCertificateRevocationList

@@ -1,0 +1,15 @@
+rules:
+- id: graudit-dom-security-2619
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/dom.db
+    original_line: 1
+    original_pattern: \.write[[:space:]]*\([^;]+\.location\.href
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.write[ \t\r\n\v\f]*\([^;]+\.location\.href

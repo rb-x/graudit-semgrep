@@ -1,0 +1,617 @@
+rules:
+- id: graudit-ios-security-1649
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 1
+    original_pattern: allowsAny
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: allowsAny
+- id: graudit-ios-security-1650
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 2
+    original_pattern: CFStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CFStream
+- id: graudit-ios-security-1651
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 3
+    original_pattern: CLLocation
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CLLocation
+- id: graudit-ios-security-1652
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 4
+    original_pattern: continueWithoutCredential
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: continueWithoutCredential
+- id: graudit-ios-security-1653
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 5
+    original_pattern: didFinishLaunchingWithOptions
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: didFinishLaunchingWithOptions
+- id: graudit-ios-security-1654
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 6
+    original_pattern: didReceiveRemoteNotification
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: didReceiveRemoteNotification
+- id: graudit-ios-security-1655
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 7
+    original_pattern: FMStatement
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FMStatement
+- id: graudit-ios-security-1656
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 8
+    original_pattern: handleOpenURL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: handleOpenURL
+- id: graudit-ios-security-1657
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 9
+    original_pattern: kCFStreamProperty
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: kCFStreamProperty
+- id: graudit-ios-security-1658
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 10
+    original_pattern: kCFStreamSocketSecurityLevel
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: kCFStreamSocketSecurityLevel
+- id: graudit-ios-ssl-1659
+  message: SSL/TLS security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 11
+    original_pattern: kCFStreamSSL
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: kCFStreamSSL
+- id: graudit-ios-security-1660
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 12
+    original_pattern: kSec
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: kSec
+- id: graudit-ios-security-1661
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 13
+    original_pattern: NSPersistentStore
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSPersistentStore
+- id: graudit-ios-security-1662
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 14
+    original_pattern: NSStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSStream
+- id: graudit-ios-security-1663
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 15
+    original_pattern: NSURLConnection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSURLConnection
+- id: graudit-ios-security-1664
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 16
+    original_pattern: NSURLErrorServerCertificate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSURLErrorServerCertificate
+- id: graudit-ios-security-1665
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 17
+    original_pattern: NSUserDefaults
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSUserDefaults
+- id: graudit-ios-security-1666
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 18
+    original_pattern: openURL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: openURL
+- id: graudit-ios-security-1667
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 19
+    original_pattern: '@property'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '@property'
+- id: graudit-ios-security-1668
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 20
+    original_pattern: registerForRemoteNotificationTypes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: registerForRemoteNotificationTypes
+- id: graudit-ios-security-1669
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 21
+    original_pattern: secItem
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: secItem
+- id: graudit-ios-security-1670
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 22
+    original_pattern: secKeychain
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: secKeychain
+- id: graudit-ios-security-1671
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 23
+    original_pattern: setAllowsAny
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setAllowsAny
+- id: graudit-ios-security-1672
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 24
+    original_pattern: sqlite3
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqlite3
+- id: graudit-ios-security-1673
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 25
+    original_pattern: UIPasteBoard
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: UIPasteBoard
+- id: graudit-ios-security-1674
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 26
+    original_pattern: uniqueIdentifier
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: uniqueIdentifier
+- id: graudit-ios-security-1675
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 27
+    original_pattern: setAllowsAnyHTTPSCertificate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setAllowsAnyHTTPSCertificate
+- id: graudit-ios-security-1676
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 28
+    original_pattern: validatesSecureCertificate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: validatesSecureCertificate
+- id: graudit-ios-security-1677
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 29
+    original_pattern: allowInvalidCertificates
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: allowInvalidCertificates
+- id: graudit-ios-ssl-1678
+  message: SSL/TLS security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 30
+    original_pattern: kCFStreamSSLValidatesCertificateChain
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: kCFStreamSSLValidatesCertificateChain
+- id: graudit-ios-security-1679
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 31
+    original_pattern: CCCrypt
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CCCrypt
+- id: graudit-ios-security-1680
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 32
+    original_pattern: NSExceptionDomains
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSExceptionDomains
+- id: graudit-ios-security-1681
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 33
+    original_pattern: NSAllowsArbitraryLoads
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSAllowsArbitraryLoads
+- id: graudit-ios-security-1682
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 34
+    original_pattern: NSExceptionAllowsInsecureHTTPLoads
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSExceptionAllowsInsecureHTTPLoads
+- id: graudit-ios-ssl-1683
+  message: SSL/TLS security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 35
+    original_pattern: kSSLProtocol3
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: kSSLProtocol3
+- id: graudit-ios-ssl-1684
+  message: SSL/TLS security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 36
+    original_pattern: kSSLProtocol2
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: kSSLProtocol2
+- id: graudit-ios-ssl-1685
+  message: SSL/TLS security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 37
+    original_pattern: kSSLProtocolAll
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: kSSLProtocolAll
+- id: graudit-ios-ssl-1686
+  message: SSL/TLS security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 38
+    original_pattern: NSExceptionMinimumTLSVersion
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSExceptionMinimumTLSVersion
+- id: graudit-ios-security-1687
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 39
+    original_pattern: kSecAttrAccessibleAlways
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: kSecAttrAccessibleAlways
+- id: graudit-ios-security-1688
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 40
+    original_pattern: 'SUSStoreController handleApplicationURL[[:space:]]*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: 'SUSStoreController handleApplicationURL[ \t\r\n\v\f]*:'
+- id: graudit-ios-security-1689
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 41
+    original_pattern: NSURL storeURLType
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NSURL storeURLType
+- id: graudit-ios-security-1690
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 42
+    original_pattern: 'SUStoreController _handleAccountURL[[:space:]]*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: 'SUStoreController _handleAccountURL[ \t\r\n\v\f]*:'
+- id: graudit-ios-security-1691
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 43
+    original_pattern: 'SKUIURL initWithURL[[:space:]]*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: 'SKUIURL initWithURL[ \t\r\n\v\f]*:'
+- id: graudit-ios-security-1692
+  message: Security issue detected in ios code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ios.db
+    original_line: 44
+    original_pattern: 'UIWebView[[:space:]]*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: 'UIWebView[ \t\r\n\v\f]*:'

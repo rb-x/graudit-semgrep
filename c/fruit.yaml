@@ -1,0 +1,169 @@
+rules:
+- id: graudit-fruit-xss-3746
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 1
+    original_pattern: printf[[:space:]]*\([[:space:]]*[^\,\'\"]+[[:space:]]*\)[[:space:]]*\;
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: printf[ \t\r\n\v\f]*\([ \t\r\n\v\f]*[^\,\'\"]+[ \t\r\n\v\f]*\)[ \t\r\n\v\f]*\;
+- id: graudit-fruit-xss-3747
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 2
+    original_pattern: sprintf[[:space:]]*\([^\,]+,[^\,]+\%s
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: sprintf[ \t\r\n\v\f]*\([^\,]+,[^\,]+\%s
+- id: graudit-fruit-security-3748
+  message: Security issue detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 3
+    original_pattern: .?scanf[[:space:]]*\([^\,]+\%s[^\,]+\,[^\,]+\)\;
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .?scanf[ \t\r\n\v\f]*\([^\,]+\%s[^\,]+\,[^\,]+\)\;
+- id: graudit-fruit-security-3749
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 4
+    original_pattern: strnc(py|at)[[:space:]]*\([^\,]+\,[[:space:]]*[^\,]+\,[[:space:]]*sizeof\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strnc(py|at)[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*[^\,]+\,[ \t\r\n\v\f]*sizeof\(
+- id: graudit-fruit-security-3750
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 5
+    original_pattern: memcpy[[:space:]]*\([^\,]+\,[^\,]+\,[[:space:]]*sizeof\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: memcpy[ \t\r\n\v\f]*\([^\,]+\,[^\,]+\,[ \t\r\n\v\f]*sizeof\(
+- id: graudit-fruit-security-3751
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 6
+    original_pattern: '[[:space:]]gets[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]gets[ \t\r\n\v\f]*\('
+- id: graudit-fruit-security-3752
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 7
+    original_pattern: ^[[:space:]]*gets[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*gets[ \t\r\n\v\f]*\(
+- id: graudit-fruit-security-3753
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 8
+    original_pattern: exec(ve|l|lp|le|v)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec(ve|l|lp|le|v)[ \t\r\n\v\f]*\(
+- id: graudit-fruit-security-3754
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 9
+    original_pattern: system[[:space:]]*\(.+\)\;
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(.+\)\;
+- id: graudit-fruit-security-3755
+  message: Security issue detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 10
+    original_pattern: malloc[[:space:]]*\(.*strlen[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: malloc[ \t\r\n\v\f]*\(.*strlen[ \t\r\n\v\f]*\(
+- id: graudit-fruit-xss-3756
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 11
+    original_pattern: (strn?c(at|py)|memcpy|sn?printf|scanf)[[:space:]]*\(.*(arg|getenv)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: (strn?c(at|py)|memcpy|sn?printf|scanf)[ \t\r\n\v\f]*\(.*(arg|getenv)
+- id: graudit-fruit-security-3757
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/fruit.db
+    original_line: 12
+    original_pattern: strnc(at|py)[[:space:]]*\([^,]+,[^,]+,[[:space:]]*strlen[[:space:]]*\([^\)]+\)[[:space:]]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strnc(at|py)[ \t\r\n\v\f]*\([^,]+,[^,]+,[ \t\r\n\v\f]*strlen[ \t\r\n\v\f]*\([^\)]+\)[ \t\r\n\v\f]*\)

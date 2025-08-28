@@ -1,0 +1,43 @@
+rules:
+- id: graudit-cookies-security-3348
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/cookies.db
+    original_line: 4
+    original_pattern: System.Net.Cookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Net.Cookie
+- id: graudit-cookies-security-3349
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/cookies.db
+    original_line: 5
+    original_pattern: HTTPOnly
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HTTPOnly
+- id: graudit-cookies-security-3350
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/cookies.db
+    original_line: 6
+    original_pattern: document.cookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.cookie

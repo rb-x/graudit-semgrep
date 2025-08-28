@@ -1,0 +1,71 @@
+rules:
+- id: graudit-crypto-crypto-2798
+  message: Weak cryptographic function usage detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/crypto.db
+    original_line: 1
+    original_pattern: java.util.Random
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: java.util.Random
+- id: graudit-crypto-crypto-2799
+  message: Weak cryptographic function usage detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/crypto.db
+    original_line: 2
+    original_pattern: new[[:space:]]*(Secure)?Random[[:space:]]*\(
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]*(Secure)?Random[ \t\r\n\v\f]*\(
+- id: graudit-crypto-crypto-2800
+  message: Weak cryptographic function usage detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/crypto.db
+    original_line: 3
+    original_pattern: MessageDigest\.getInstance[[:space:]]*\([\"\']([Mm][Dd]5|[Ss][Hh][Aa]-?(1|256)|[Rr][Ss][Aa]\/[Nn][Oo][Nn][Ee]|DES.*|AES\/(CBC|ECB)\/.*)[\"\']\)
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: MessageDigest\.getInstance[ \t\r\n\v\f]*\([\"\']([Mm][Dd]5|[Ss][Hh][Aa]-?(1|256)|[Rr][Ss][Aa]\/[Nn][Oo][Nn][Ee]|DES.*|AES\/(CBC|ECB)\/.*)[\"\']\)
+- id: graudit-crypto-crypto-2801
+  message: Weak cryptographic function usage detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/crypto.db
+    original_line: 4
+    original_pattern: \.digest[[:space:]]*\(
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.digest[ \t\r\n\v\f]*\(
+- id: graudit-crypto-crypto-2802
+  message: Weak cryptographic function usage detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/crypto.db
+    original_line: 5
+    original_pattern: extends[[:space:]]*MessageDigest
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: extends[ \t\r\n\v\f]*MessageDigest

@@ -1,0 +1,29 @@
+rules:
+- id: graudit-legacy-xss-3307
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/legacy.db
+    original_line: 2
+    original_pattern: printf
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: printf
+- id: graudit-legacy-security-3308
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/legacy.db
+    original_line: 3
+    original_pattern: strcpy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strcpy

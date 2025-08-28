@@ -1,0 +1,57 @@
+rules:
+- id: graudit-exec-rce-2420
+  message: Potential remote code execution vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/exec.db
+    original_line: 1
+    original_pattern: exec\.Command[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec\.Command[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-2421
+  message: Potential remote code execution vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/exec.db
+    original_line: 2
+    original_pattern: syscall\.Exec[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: syscall\.Exec[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-2422
+  message: Potential remote code execution vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/exec.db
+    original_line: 3
+    original_pattern: os\.StartProcess[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: os\.StartProcess[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-2423
+  message: Potential remote code execution vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/exec.db
+    original_line: 4
+    original_pattern: session\.Run[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: session\.Run[ \t\r\n\v\f]*\(

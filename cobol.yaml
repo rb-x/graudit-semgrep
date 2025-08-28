@@ -1,0 +1,113 @@
+rules:
+- id: graudit-cobol-security-1365
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 2
+    original_pattern: open[[:space:]]input[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: open[ \t\r\n\v\f]input[ \t\r\n\v\f]
+- id: graudit-cobol-security-1366
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 3
+    original_pattern: open[[:space:]]output[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: open[ \t\r\n\v\f]output[ \t\r\n\v\f]
+- id: graudit-cobol-security-1367
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 4
+    original_pattern: read[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: read[ \t\r\n\v\f]
+- id: graudit-cobol-security-1368
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 5
+    original_pattern: write[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: write[ \t\r\n\v\f]
+- id: graudit-cobol-security-1369
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 6
+    original_pattern: delete[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: delete[ \t\r\n\v\f]
+- id: graudit-cobol-security-1370
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 8
+    original_pattern: call[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: call[ \t\r\n\v\f]
+- id: graudit-cobol-security-1371
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 10
+    original_pattern: with[[:space:]]debugging[[:space:]]mode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: with[ \t\r\n\v\f]debugging[ \t\r\n\v\f]mode
+- id: graudit-cobol-security-1372
+  message: Security issue detected in cobol code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/cobol.db
+    original_line: 12
+    original_pattern: accept[[:space:]]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: accept[ \t\r\n\v\f]

@@ -1,0 +1,323 @@
+rules:
+- id: graudit-xss-xss-1948
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 2
+    original_pattern: '[Rr]esponse.[Ww]rite[[:space:]]*\('
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Rr]esponse.[Ww]rite[ \t\r\n\v\f]*\('
+- id: graudit-xss-xss-1949
+  message: Potential cross-site scripting vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 3
+    original_pattern: <%[[:space:]]*=[[:space:]]*[\_a-zA-Z0-9][^\%]+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%[ \t\r\n\v\f]*=[ \t\r\n\v\f]*[\_a-zA-Z0-9][^\%]+
+- id: graudit-xss-xss-1950
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 4
+    original_pattern: innerText[[:space:]]*=[^\;]+\+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: innerText[ \t\r\n\v\f]*=[^\;]+\+
+- id: graudit-xss-xss-1951
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 5
+    original_pattern: innerHTML[[:space:]]*=[^\;]+\+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: innerHTML[ \t\r\n\v\f]*=[^\;]+\+
+- id: graudit-xss-xss-1952
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 6
+    original_pattern: '[Vv]alidate[Rr]equest=[\''\"]?false[\''\"]?'
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Vv]alidate[Rr]equest=[\''\"]?false[\''\"]?'
+- id: graudit-xss-xss-1953
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 7
+    original_pattern: URL\.Query\(\).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: URL\.Query\(\).*
+- id: graudit-xss-xss-1954
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 8
+    original_pattern: QueryUnescape\(.*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: QueryUnescape\(.*
+- id: graudit-xss-xss-1955
+  message: Potential cross-site scripting vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 10
+    original_pattern: <%=.*[Rr]equest\.
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=.*[Rr]equest\.
+- id: graudit-xss-xss-1956
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 11
+    original_pattern: response.sendRedirect[[:space:]]*\(.*[Rr]equest.*\)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: response.sendRedirect[ \t\r\n\v\f]*\(.*[Rr]equest.*\)
+- id: graudit-xss-xss-1957
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 12
+    original_pattern: <c:out.*\$\{param
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <c:out.*\$\{param
+- id: graudit-xss-xss-1958
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 13
+    original_pattern: renderToString[[:space:]]*\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: renderToString[ \t\r\n\v\f]*\(
+- id: graudit-xss-xss-1959
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 14
+    original_pattern: to_html[[:space:]]*\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: to_html[ \t\r\n\v\f]*\(
+- id: graudit-xss-xss-1960
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 15
+    original_pattern: \.render[[:space:]]*\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.render[ \t\r\n\v\f]*\(
+- id: graudit-xss-xss-1961
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 17
+    original_pattern: print[[:space:]]*.*\$.*->param\(?.*\)?
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]*.*\$.*->param\(?.*\)?
+- id: graudit-xss-xss-1962
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 19
+    original_pattern: echo[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: echo[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-xss-xss-1963
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 20
+    original_pattern: print[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-xss-xss-1964
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 21
+    original_pattern: print_r([[:space:]]*\(|[[:space:]]+).*\)?\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print_r([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-xss-xss-1965
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 22
+    original_pattern: \<[\?\%]\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \<[\?\%]\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-xss-xss-1966
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 23
+    original_pattern: I18n.t[[:space:]]*\(['"][^'"]+['"][[:space:]]*,[[:space:]]*query:[[:space:]]*@.*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: I18n.t[ \t\r\n\v\f]*\(['"][^'"]+['"][ \t\r\n\v\f]*,[ \t\r\n\v\f]*query:[ \t\r\n\v\f]*@.*
+- id: graudit-xss-xss-1967
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 24
+    original_pattern: render[[:space:]]+:?(text|plain):?.*#\{[^\}]+\}
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+:?(text|plain):?.*#\{[^\}]+\}
+- id: graudit-xss-xss-1968
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 25
+    original_pattern: render[[:space:]]+[^:]+:.*\#\{[^\}]+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+[^:]+:.*\#\{[^\}]+
+- id: graudit-xss-xss-1969
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 26
+    original_pattern: render.*params?\[
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: render.*params?\[
+- id: graudit-xss-xss-1970
+  message: Potential cross-site scripting vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/xss.db
+    original_line: 27
+    original_pattern: <%=[[:space:]]*[Pp][Aa][Rr][Aa][Mm]
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=[ \t\r\n\v\f]*[Pp][Aa][Rr][Aa][Mm]

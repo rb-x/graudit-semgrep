@@ -1,0 +1,15 @@
+rules:
+- id: graudit-text-security-2528
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/text.db
+    original_line: 1
+    original_pattern: \.startswith\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...startswith(...)'

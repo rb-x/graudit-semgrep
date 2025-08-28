@@ -1,0 +1,71 @@
+rules:
+- id: graudit-memleak-security-3740
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/memleak.db
+    original_line: 1
+    original_pattern: \[[0-9][0-9]+\].*=.*\\0
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \[[0-9][0-9]+\].*=.*\\0
+- id: graudit-memleak-security-3741
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/memleak.db
+    original_line: 2
+    original_pattern: \[[^\]]+\+[^\]]*\].*=.*\\0
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \[[^\]]+\+[^\]]*\].*=.*\\0
+- id: graudit-memleak-xss-3742
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/memleak.db
+    original_line: 3
+    original_pattern: snprintf[[:space:]]*\([^\,]+\,[[:space:]]*sizeof\(.*\%s
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: snprintf[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*sizeof\(.*\%s
+- id: graudit-memleak-security-3743
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/memleak.db
+    original_line: 4
+    original_pattern: strncpy[[:space:]]*\([^\,]+\,[[:space:]]*sizeof\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strncpy[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*sizeof\(
+- id: graudit-memleak-security-3744
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/memleak.db
+    original_line: 5
+    original_pattern: memcpy[[:space:]]*\([^\,]+\,[^\,]+\,[[:space:]]*sizeof\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: memcpy[ \t\r\n\v\f]*\([^\,]+\,[^\,]+\,[ \t\r\n\v\f]*sizeof\(

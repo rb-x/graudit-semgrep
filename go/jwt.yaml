@@ -1,0 +1,29 @@
+rules:
+- id: graudit-jwt-jwt-2389
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/jwt.db
+    original_line: 1
+    original_pattern: \.ParseUnverified[[:space:]]*\(
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ParseUnverified[ \t\r\n\v\f]*\(
+- id: graudit-jwt-jwt-2390
+  message: Potential JWT security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/jwt.db
+    original_line: 2
+    original_pattern: UnsafeAllowNoneSignatureType
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: UnsafeAllowNoneSignatureType

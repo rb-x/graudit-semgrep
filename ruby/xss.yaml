@@ -1,0 +1,71 @@
+rules:
+- id: graudit-xss-xss-3801
+  message: Potential cross-site scripting vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/xss.db
+    original_line: 1
+    original_pattern: I18n.t[[:space:]]*\(['"][^'"]+['"][[:space:]]*,[[:space:]]*query:[[:space:]]*@.*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: I18n.t[ \t\r\n\v\f]*\(['"][^'"]+['"][ \t\r\n\v\f]*,[ \t\r\n\v\f]*query:[ \t\r\n\v\f]*@.*
+- id: graudit-xss-xss-3802
+  message: Potential cross-site scripting vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/xss.db
+    original_line: 2
+    original_pattern: render[[:space:]]+:?(text|plain):?.*#\{[^\}]+\}
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+:?(text|plain):?.*#\{[^\}]+\}
+- id: graudit-xss-xss-3803
+  message: Potential cross-site scripting vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/xss.db
+    original_line: 3
+    original_pattern: render[[:space:]]+[^:]+:.*\#\{[^\}]+
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+[^:]+:.*\#\{[^\}]+
+- id: graudit-xss-xss-3804
+  message: Potential cross-site scripting vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/xss.db
+    original_line: 4
+    original_pattern: render.*params?\[
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: render.*params?\[
+- id: graudit-xss-xss-3805
+  message: Potential cross-site scripting vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/xss.db
+    original_line: 5
+    original_pattern: <%=[[:space:]]*[Pp][Aa][Rr][Aa][Mm]
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=[ \t\r\n\v\f]*[Pp][Aa][Rr][Aa][Mm]

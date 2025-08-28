@@ -1,0 +1,43 @@
+rules:
+- id: graudit-hash-crypto-3008
+  message: Weak cryptographic function usage detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/hash.db
+    original_line: 2
+    original_pattern: hash[[:space:]]*\(.*\)
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern: hash(...)
+- id: graudit-hash-crypto-3009
+  message: Weak cryptographic function usage detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/hash.db
+    original_line: 3
+    original_pattern: hash_init[[:space:]]*\(.*\)
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern: hash_init(...)
+- id: graudit-hash-crypto-3010
+  message: Weak cryptographic function usage detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/hash.db
+    original_line: 4
+    original_pattern: hash_update[[:space:]]*\(.*\)
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern: hash_update(...)

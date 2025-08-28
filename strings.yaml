@@ -1,0 +1,897 @@
+rules:
+- id: graudit-strings-security-849
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 1
+    original_pattern: '[Bb][Aa][Cc][Kk][Dd][Oo][Oo][Rr]'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Bb][Aa][Cc][Kk][Dd][Oo][Oo][Rr]'
+- id: graudit-strings-security-850
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 2
+    original_pattern: '[Bb][Uu][Gg]'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Bb][Uu][Gg]'
+- id: graudit-strings-security-851
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 3
+    original_pattern: '[Dd][Ee][Cc][Oo][Yy]'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Dd][Ee][Cc][Oo][Yy]'
+- id: graudit-strings-security-852
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 4
+    original_pattern: '[Hh][Aa][Cc][Kk]'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Hh][Aa][Cc][Kk]'
+- id: graudit-strings-security-853
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 5
+    original_pattern: '[Ff][Ii][Xx][Mm][Ee]'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ff][Ii][Xx][Mm][Ee]'
+- id: graudit-strings-security-854
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 6
+    original_pattern: '[Tt][Oo][Dd][Oo]'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Tt][Oo][Dd][Oo]'
+- id: graudit-strings-security-855
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 7
+    original_pattern: XXX
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: XXX
+- id: graudit-strings-security-856
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 8
+    original_pattern: .*select\s+.*\s+from .*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*select\s+.*\s+from .*
+- id: graudit-strings-security-857
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 9
+    original_pattern: .*update\s+.*\s+where
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*update\s+.*\s+where
+- id: graudit-strings-security-858
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 10
+    original_pattern: .*insert\s+.*\s+into
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*insert\s+.*\s+into
+- id: graudit-strings-security-859
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 11
+    original_pattern: .*delete\s*.*\s+from
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*delete\s*.*\s+from
+- id: graudit-strings-security-860
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 12
+    original_pattern: .*exec.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*exec.*
+- id: graudit-strings-sqli-861
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 13
+    original_pattern: .*executeQuery.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*executeQuery.*
+- id: graudit-strings-security-862
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 14
+    original_pattern: .*sp_executesql.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*sp_executesql.*
+- id: graudit-strings-security-863
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 15
+    original_pattern: .*sqlcommand.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*sqlcommand.*
+- id: graudit-strings-security-864
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 16
+    original_pattern: .*executeScalar.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*executeScalar.*
+- id: graudit-strings-security-865
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 17
+    original_pattern: .*executeSql.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*executeSql.*
+- id: graudit-strings-sqli-866
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 18
+    original_pattern: .*executeQuery.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*executeQuery.*
+- id: graudit-strings-security-867
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 19
+    original_pattern: .*executeStatement.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*executeStatement.*
+- id: graudit-strings-sqli-868
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 20
+    original_pattern: .*mysql_query.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*mysql_query.*
+- id: graudit-strings-sqli-869
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 21
+    original_pattern: .*executeQuery.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*executeQuery.*
+- id: graudit-strings-security-870
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 22
+    original_pattern: .*createStatement.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*createStatement.*
+- id: graudit-strings-sqli-871
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 23
+    original_pattern: .*exec\s+(@Query).*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*exec\s+(@Query).*
+- id: graudit-strings-sqli-872
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 24
+    original_pattern: .*exec\s+@Query.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*exec\s+@Query.*
+- id: graudit-strings-security-873
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 25
+    original_pattern: .*concat.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*concat.*
+- id: graudit-strings-security-874
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 26
+    original_pattern: .*concatenate.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*concatenate.*
+- id: graudit-strings-sqli-875
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 27
+    original_pattern: .*GetQueryResultInXML.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*GetQueryResultInXML.*
+- id: graudit-strings-security-876
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 28
+    original_pattern: .*setfilter.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*setfilter.*
+- id: graudit-strings-security-877
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 29
+    original_pattern: .*sqloledb.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*sqloledb.*
+- id: graudit-strings-security-878
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 30
+    original_pattern: .*sql\s+server.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*sql\s+server.*
+- id: graudit-strings-security-879
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 31
+    original_pattern: .*driver.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*driver.*
+- id: graudit-strings-security-880
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 32
+    original_pattern: .*sqlconnection.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*sqlconnection.*
+- id: graudit-strings-security-881
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 33
+    original_pattern: .*dsn.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*dsn.*
+- id: graudit-strings-security-882
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 34
+    original_pattern: .*adodb.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*adodb.*
+- id: graudit-strings-security-883
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 35
+    original_pattern: .*jdbc.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*jdbc.*
+- id: graudit-strings-security-884
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 36
+    original_pattern: .*java.sql.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*java.sql.*
+- id: graudit-strings-security-885
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 37
+    original_pattern: .*sqlclient.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*sqlclient.*
+- id: graudit-strings-security-886
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 38
+    original_pattern: .*oracleclient.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*oracleclient.*
+- id: graudit-strings-sqli-887
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 39
+    original_pattern: .*mysql_connect.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*mysql_connect.*
+- id: graudit-strings-security-888
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 40
+    original_pattern: .*driver.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*driver.*
+- id: graudit-strings-security-889
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 41
+    original_pattern: .*pass.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*pass.*
+- id: graudit-strings-security-890
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 42
+    original_pattern: .*pwd.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*pwd.*
+- id: graudit-strings-security-891
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 43
+    original_pattern: .*usr.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*usr.*
+- id: graudit-strings-security-892
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 44
+    original_pattern: .*user.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*user.*
+- id: graudit-strings-security-893
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 45
+    original_pattern: .*public.*class.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*public.*class.*
+- id: graudit-strings-security-894
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 46
+    original_pattern: .*session.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*session.*
+- id: graudit-strings-security-895
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 47
+    original_pattern: .*(chmod|chown).*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*(chmod|chown).*
+- id: graudit-strings-security-896
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 48
+    original_pattern: .*base64.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*base64.*
+- id: graudit-strings-security-897
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 49
+    original_pattern: .*urlencode.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*urlencode.*
+- id: graudit-strings-security-898
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 50
+    original_pattern: .*htmlencode.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*htmlencode.*
+- id: graudit-strings-security-899
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 51
+    original_pattern: .*UTF8Encoding.UTF8.GetBytes.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*UTF8Encoding.UTF8.GetBytes.*
+- id: graudit-strings-security-900
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 52
+    original_pattern: .*UTF8Encoding.UTF8.GetString.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*UTF8Encoding.UTF8.GetString.*
+- id: graudit-strings-security-901
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 53
+    original_pattern: .*ToBase64String.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*ToBase64String.*
+- id: graudit-strings-security-902
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 54
+    original_pattern: .*FromBase64String.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*FromBase64String.*
+- id: graudit-strings-security-903
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 55
+    original_pattern: .*Math.random.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*Math.random.*
+- id: graudit-strings-security-904
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 56
+    original_pattern: .*rnd.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*rnd.*
+- id: graudit-strings-security-905
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 57
+    original_pattern: .*(rand|srand).*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*(rand|srand).*
+- id: graudit-strings-security-906
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 58
+    original_pattern: .*Wscript.shell.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*Wscript.shell.*
+- id: graudit-strings-security-907
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 59
+    original_pattern: .*system.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*system.*
+- id: graudit-strings-security-908
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 60
+    original_pattern: .*execfile.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*execfile.*
+- id: graudit-strings-security-909
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 61
+    original_pattern: .*Input.*Type.*Hidden.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*Input.*Type.*Hidden.*
+- id: graudit-strings-security-910
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 62
+    original_pattern: .*(E|e)xception.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*(E|e)xception.*
+- id: graudit-strings-security-911
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 63
+    original_pattern: 'http:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: 'http:'
+- id: graudit-strings-security-912
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/strings.db
+    original_line: 64
+    original_pattern: 'ftp:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: 'ftp:'

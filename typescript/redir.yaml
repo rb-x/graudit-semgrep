@@ -1,0 +1,15 @@
+rules:
+- id: graudit-redir-security-2731
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/redir.db
+    original_line: 1
+    original_pattern: \.redirect[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.redirect[ \t\r\n\v\f]*\(

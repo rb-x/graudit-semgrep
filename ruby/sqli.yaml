@@ -1,0 +1,71 @@
+rules:
+- id: graudit-sqli-sqli-3777
+  message: Potential SQL injection vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/sqli.db
+    original_line: 1
+    original_pattern: \.((destroy|delete|update|find)_(all|by)(_name|_sql)?|(re)?where|having|not)[[:space:]]*\([[:space:]]*["'].*\#\{
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.((destroy|delete|update|find)_(all|by)(_name|_sql)?|(re)?where|having|not)[ \t\r\n\v\f]*\([ \t\r\n\v\f]*["'].*\#\{
+- id: graudit-sqli-sqli-3778
+  message: Potential SQL injection vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/sqli.db
+    original_line: 2
+    original_pattern: '\.(from|group)[[:space:]]*\([^:\)]+:'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.(from|group)[ \t\r\n\v\f]*\([^:\)]+:'
+- id: graudit-sqli-sqli-3779
+  message: Potential SQL injection vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/sqli.db
+    original_line: 3
+    original_pattern: '\.(calculate|average|count|maximum|minimum|sum|join|lock|(re)?select)[[:space:]]*\(.*\[:'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.(calculate|average|count|maximum|minimum|sum|join|lock|(re)?select)[ \t\r\n\v\f]*\(.*\[:'
+- id: graudit-sqli-sqli-3780
+  message: Potential SQL injection vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/sqli.db
+    original_line: 4
+    original_pattern: '\.exists\?.*:'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.exists\?.*:'
+- id: graudit-sqli-sqli-3781
+  message: Potential SQL injection vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/sqli.db
+    original_line: 5
+    original_pattern: '\.find_(or_(create|initialize)_)?by!?.*:'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.find_(or_(create|initialize)_)?by!?.*:'

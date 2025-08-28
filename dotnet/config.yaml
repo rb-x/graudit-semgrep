@@ -1,0 +1,15 @@
+rules:
+- id: graudit-config-security-3309
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/config.db
+    original_line: 1
+    original_pattern: aspnet:AllowInsecureDeserialization.*true
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: aspnet:AllowInsecureDeserialization.*true

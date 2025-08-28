@@ -1,0 +1,113 @@
+rules:
+- id: graudit-fruit-sqli-2396
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 1
+    original_pattern: \.Write(String)?[[:space:]]*\(.*URL\.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Write(String)?[ \t\r\n\v\f]*\(.*URL\.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-xss-2397
+  message: Potential cross-site scripting vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 2
+    original_pattern: \.Println[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Println[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-2398
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 3
+    original_pattern: \.Raw[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Raw[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-2399
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 4
+    original_pattern: \.Query(Row)?(Context)?[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Query(Row)?(Context)?[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-2400
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 5
+    original_pattern: \.Exec(Context)?[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Exec(Context)?[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-2401
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 6
+    original_pattern: \.Open[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-2402
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 7
+    original_pattern: SELECT[[:space:]]+.*%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SELECT[ \t\r\n\v\f]+.*%s
+- id: graudit-fruit-security-2403
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/fruit.db
+    original_line: 8
+    original_pattern: \.Where[[:space:]]*\(.*%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Where[ \t\r\n\v\f]*\(.*%s

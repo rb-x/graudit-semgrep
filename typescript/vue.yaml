@@ -1,0 +1,29 @@
+rules:
+- id: graudit-vue-security-2753
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/vue.db
+    original_line: 1
+    original_pattern: v-html[[:space:]]*=
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: v-html[ \t\r\n\v\f]*=
+- id: graudit-vue-security-2754
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/vue.db
+    original_line: 2
+    original_pattern: domPropsInnerHTML[[:space:]]*=
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: domPropsInnerHTML[ \t\r\n\v\f]*=

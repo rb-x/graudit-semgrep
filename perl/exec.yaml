@@ -1,0 +1,71 @@
+rules:
+- id: graudit-exec-rce-2725
+  message: Potential remote code execution vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/exec.db
+    original_line: 2
+    original_pattern: exec(\s*\(|\s+).*\$.*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec(\s*\(|\s+).*\$.*\)?
+- id: graudit-exec-rce-2726
+  message: Potential remote code execution vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/exec.db
+    original_line: 3
+    original_pattern: fork(\s*\(|\s+).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: fork(\s*\(|\s+).*\)?
+- id: graudit-exec-rce-2727
+  message: Potential remote code execution vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/exec.db
+    original_line: 4
+    original_pattern: '`.*\$.*`'
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$.*`'
+- id: graudit-exec-rce-2728
+  message: Potential remote code execution vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/exec.db
+    original_line: 5
+    original_pattern: system(\s*\(?|\s+)*\$.*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: system(\s*\(?|\s+)*\$.*\)?
+- id: graudit-exec-rce-2729
+  message: Potential remote code execution vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/exec.db
+    original_line: 6
+    original_pattern: open(\s*\(?|\s+)*\$.*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: open(\s*\(?|\s+)*\$.*\)?

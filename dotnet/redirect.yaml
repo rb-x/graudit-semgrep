@@ -1,0 +1,15 @@
+rules:
+- id: graudit-redirect-security-3376
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/redirect.db
+    original_line: 1
+    original_pattern: '[Rr]edirect[[:space:]]*\(,*\,[[:space:]]*[Ff][Aa][Ll][Ss][Ee][[:space:]]*\)'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Rr]edirect[ \t\r\n\v\f]*\(,*\,[ \t\r\n\v\f]*[Ff][Aa][Ll][Ss][Ee][ \t\r\n\v\f]*\)'

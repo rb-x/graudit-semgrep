@@ -1,0 +1,2325 @@
+rules:
+- id: graudit-dotnet-security-2016
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 2
+    original_pattern: request.accesstypes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.accesstypes
+- id: graudit-dotnet-security-2017
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 3
+    original_pattern: request.browser
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.browser
+- id: graudit-dotnet-security-2018
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 4
+    original_pattern: request.files
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.files
+- id: graudit-dotnet-security-2019
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 5
+    original_pattern: request.headers
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.headers
+- id: graudit-dotnet-security-2020
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 6
+    original_pattern: request.TotalBytes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.TotalBytes
+- id: graudit-dotnet-security-2021
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 7
+    original_pattern: request.httpmethod
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.httpmethod
+- id: graudit-dotnet-sqli-2022
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 8
+    original_pattern: request.querystring
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.querystring
+- id: graudit-dotnet-security-2023
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 9
+    original_pattern: request.item
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.item
+- id: graudit-dotnet-security-2024
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 10
+    original_pattern: request.form
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.form
+- id: graudit-dotnet-security-2025
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 11
+    original_pattern: request.BinaryRead
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.BinaryRead
+- id: graudit-dotnet-security-2026
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 12
+    original_pattern: request.cookies
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.cookies
+- id: graudit-dotnet-security-2027
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 13
+    original_pattern: request.certificate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.certificate
+- id: graudit-dotnet-security-2028
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 14
+    original_pattern: request.rawurl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.rawurl
+- id: graudit-dotnet-security-2029
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 15
+    original_pattern: request.servervariables
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.servervariables
+- id: graudit-dotnet-security-2030
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 16
+    original_pattern: request.url
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.url
+- id: graudit-dotnet-security-2031
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 17
+    original_pattern: request.urlreferrer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.urlreferrer
+- id: graudit-dotnet-security-2032
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 18
+    original_pattern: request.useragent
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.useragent
+- id: graudit-dotnet-security-2033
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 19
+    original_pattern: request.userlanguages
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: request.userlanguages
+- id: graudit-dotnet-security-2034
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 21
+    original_pattern: response.write
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: response.write
+- id: graudit-dotnet-security-2035
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 22
+    original_pattern: innerText
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: innerText
+- id: graudit-dotnet-security-2036
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 23
+    original_pattern: HttpUtility
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HttpUtility
+- id: graudit-dotnet-security-2037
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 24
+    original_pattern: InnerHTML
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: InnerHTML
+- id: graudit-dotnet-security-2038
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 25
+    original_pattern: HtmlEncode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HtmlEncode
+- id: graudit-dotnet-security-2039
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 26
+    original_pattern: <%=
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=
+- id: graudit-dotnet-security-2040
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 27
+    original_pattern: UrlEncode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: UrlEncode
+- id: graudit-dotnet-security-2041
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 29
+    original_pattern: exec sp_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec sp_
+- id: graudit-dotnet-security-2042
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 30
+    original_pattern: delete from where
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: delete from where
+- id: graudit-dotnet-security-2043
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 31
+    original_pattern: exec @
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec @
+- id: graudit-dotnet-security-2044
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 32
+    original_pattern: setfilter
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setfilter
+- id: graudit-dotnet-security-2045
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 33
+    original_pattern: sqloledb
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sqloledb
+- id: graudit-dotnet-security-2046
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 34
+    original_pattern: .Provider
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .Provider
+- id: graudit-dotnet-security-2047
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 35
+    original_pattern: ExecuteReader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ExecuteReader
+- id: graudit-dotnet-security-2048
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 36
+    original_pattern: SqlDataReader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlDataReader
+- id: graudit-dotnet-security-2049
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 37
+    original_pattern: select from
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: select from
+- id: graudit-dotnet-security-2050
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 38
+    original_pattern: delete
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: delete
+- id: graudit-dotnet-security-2051
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 39
+    original_pattern: execute @
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute @
+- id: graudit-dotnet-sqli-2052
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 40
+    original_pattern: executeQuery
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeQuery
+- id: graudit-dotnet-security-2053
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 41
+    original_pattern: sql server
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sql server
+- id: graudit-dotnet-security-2054
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 42
+    original_pattern: System.Data.sql
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Data.sql
+- id: graudit-dotnet-security-2055
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 43
+    original_pattern: DataSource
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: DataSource
+- id: graudit-dotnet-security-2056
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 44
+    original_pattern: ExecuteReader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ExecuteReader
+- id: graudit-dotnet-security-2057
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 45
+    original_pattern: insert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: insert
+- id: graudit-dotnet-security-2058
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 46
+    original_pattern: execute sp_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execute sp_
+- id: graudit-dotnet-security-2059
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 47
+    original_pattern: executestatement
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: executestatement
+- id: graudit-dotnet-sqli-2060
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 48
+    original_pattern: GetQueryResultInXML
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: GetQueryResultInXML
+- id: graudit-dotnet-security-2061
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 49
+    original_pattern: driver
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: driver
+- id: graudit-dotnet-security-2062
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 50
+    original_pattern: ADODB.recordset
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ADODB.recordset
+- id: graudit-dotnet-security-2063
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 51
+    original_pattern: SqlCommand
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlCommand
+- id: graudit-dotnet-security-2064
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 52
+    original_pattern: SqlDataAdapter
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlDataAdapter
+- id: graudit-dotnet-security-2065
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 53
+    original_pattern: update
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: update
+- id: graudit-dotnet-security-2066
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 54
+    original_pattern: exec xp_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec xp_
+- id: graudit-dotnet-security-2067
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 55
+    original_pattern: executeSQL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeSQL
+- id: graudit-dotnet-security-2068
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 56
+    original_pattern: adodb
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: adodb
+- id: graudit-dotnet-security-2069
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 57
+    original_pattern: Server.CreateObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server.CreateObject
+- id: graudit-dotnet-security-2070
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 58
+    original_pattern: New OleDbConnection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: New OleDbConnection
+- id: graudit-dotnet-security-2071
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 59
+    original_pattern: Microsoft.Jet
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Microsoft.Jet
+- id: graudit-dotnet-security-2072
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 60
+    original_pattern: StoredProcedure
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: StoredProcedure
+- id: graudit-dotnet-security-2073
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 62
+    original_pattern: System.Net.Cookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Net.Cookie
+- id: graudit-dotnet-security-2074
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 63
+    original_pattern: HTTPOnly
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HTTPOnly
+- id: graudit-dotnet-security-2075
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 64
+    original_pattern: document.cookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: document.cookie
+- id: graudit-dotnet-security-2076
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 66
+    original_pattern: HTMLEncode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HTMLEncode
+- id: graudit-dotnet-security-2077
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 67
+    original_pattern: <embed>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <embed>
+- id: graudit-dotnet-security-2078
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 68
+    original_pattern: <img>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <img>
+- id: graudit-dotnet-security-2079
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 69
+    original_pattern: <meta>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <meta>
+- id: graudit-dotnet-security-2080
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 70
+    original_pattern: URLEncode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: URLEncode
+- id: graudit-dotnet-security-2081
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 71
+    original_pattern: <frame>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <frame>
+- id: graudit-dotnet-security-2082
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 72
+    original_pattern: <style>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <style>
+- id: graudit-dotnet-security-2083
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 73
+    original_pattern: <object>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <object>
+- id: graudit-dotnet-security-2084
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 74
+    original_pattern: <applet>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <applet>
+- id: graudit-dotnet-security-2085
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 75
+    original_pattern: <html>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <html>
+- id: graudit-dotnet-security-2086
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 76
+    original_pattern: <layer>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <layer>
+- id: graudit-dotnet-security-2087
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 77
+    original_pattern: <frame security
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <frame security
+- id: graudit-dotnet-security-2088
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 78
+    original_pattern: <frameset>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <frameset>
+- id: graudit-dotnet-security-2089
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 79
+    original_pattern: <iframe>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <iframe>
+- id: graudit-dotnet-security-2090
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 80
+    original_pattern: <ilayer>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <ilayer>
+- id: graudit-dotnet-security-2091
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 81
+    original_pattern: <iframe security
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <iframe security
+- id: graudit-dotnet-security-2092
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 83
+    original_pattern: htmlcontrols.htmlinputhidden
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: htmlcontrols.htmlinputhidden
+- id: graudit-dotnet-security-2093
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 84
+    original_pattern: webcontrols.label
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.label
+- id: graudit-dotnet-security-2094
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 85
+    original_pattern: webcontrols.dropdownlist
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.dropdownlist
+- id: graudit-dotnet-security-2095
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 86
+    original_pattern: webcontrols.hiddenfield
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.hiddenfield
+- id: graudit-dotnet-security-2096
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 87
+    original_pattern: webcontrols.linkbutton
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.linkbutton
+- id: graudit-dotnet-security-2097
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 88
+    original_pattern: webcontrols.hyperlink
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.hyperlink
+- id: graudit-dotnet-security-2098
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 89
+    original_pattern: webcontrols.listbox
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.listbox
+- id: graudit-dotnet-security-2099
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 90
+    original_pattern: webcontrols.textbox
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.textbox
+- id: graudit-dotnet-security-2100
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 91
+    original_pattern: webcontrols.checkboxlist
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.checkboxlist
+- id: graudit-dotnet-security-2101
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 93
+    original_pattern: requestEncoding
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: requestEncoding
+- id: graudit-dotnet-security-2102
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 94
+    original_pattern: compilation
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: compilation
+- id: graudit-dotnet-security-2103
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 95
+    original_pattern: webcontrols.dropdownlist
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.dropdownlist
+- id: graudit-dotnet-security-2104
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 96
+    original_pattern: httpRuntime
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: httpRuntime
+- id: graudit-dotnet-security-2105
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 97
+    original_pattern: forms protection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: forms protection
+- id: graudit-dotnet-security-2106
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 98
+    original_pattern: connectionStrings
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: connectionStrings
+- id: graudit-dotnet-security-2107
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 99
+    original_pattern: Credentials
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Credentials
+- id: graudit-dotnet-security-2108
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 100
+    original_pattern: responseEncoding
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: responseEncoding
+- id: graudit-dotnet-security-2109
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 101
+    original_pattern: webcontrols.linkbutton
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.linkbutton
+- id: graudit-dotnet-security-2110
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 102
+    original_pattern: CustomErrors
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CustomErrors
+- id: graudit-dotnet-security-2111
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 103
+    original_pattern: sessionState
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sessionState
+- id: graudit-dotnet-security-2112
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 104
+    original_pattern: appSettings
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: appSettings
+- id: graudit-dotnet-security-2113
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 105
+    original_pattern: authentication mode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: authentication mode
+- id: graudit-dotnet-security-2114
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 106
+    original_pattern: identity impersonate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: identity impersonate
+- id: graudit-dotnet-security-2115
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 107
+    original_pattern: Trace
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Trace
+- id: graudit-dotnet-security-2116
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 108
+    original_pattern: webcontrols.listbox
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.listbox
+- id: graudit-dotnet-security-2117
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 109
+    original_pattern: httpCookies
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: httpCookies
+- id: graudit-dotnet-security-2118
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 110
+    original_pattern: maxRequestLength
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: maxRequestLength
+- id: graudit-dotnet-security-2119
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 111
+    original_pattern: ConfigurationSettings
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ConfigurationSettings
+- id: graudit-dotnet-security-2120
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 112
+    original_pattern: Allow
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Allow
+- id: graudit-dotnet-security-2121
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 113
+    original_pattern: timeout
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: timeout
+- id: graudit-dotnet-security-2122
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 114
+    original_pattern: authorization
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: authorization
+- id: graudit-dotnet-security-2123
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 115
+    original_pattern: webcontrols.checkboxlist
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webcontrols.checkboxlist
+- id: graudit-dotnet-security-2124
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 116
+    original_pattern: httpHandlers
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: httpHandlers
+- id: graudit-dotnet-security-2125
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 117
+    original_pattern: Debug
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Debug
+- id: graudit-dotnet-security-2126
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 118
+    original_pattern: appSettings
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: appSettings
+- id: graudit-dotnet-security-2127
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 119
+    original_pattern: Deny
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Deny
+- id: graudit-dotnet-security-2128
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 120
+    original_pattern: remote
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: remote
+- id: graudit-dotnet-security-2129
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 122
+    original_pattern: Application_OnAuthenticateRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Application_OnAuthenticateRequest
+- id: graudit-dotnet-security-2130
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 123
+    original_pattern: Application_OnAUthorizeRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Application_OnAUthorizeRequest
+- id: graudit-dotnet-security-2131
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 124
+    original_pattern: Session_OnStart
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Session_OnStart
+- id: graudit-dotnet-security-2132
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 125
+    original_pattern: Session_OnEnd
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Session_OnEnd
+- id: graudit-dotnet-security-2133
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 127
+    original_pattern: log4net
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: log4net
+- id: graudit-dotnet-security-2134
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 128
+    original_pattern: Console.WriteLine
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Console.WriteLine
+- id: graudit-dotnet-security-2135
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 129
+    original_pattern: System.Diagnostics.Debug
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Diagnostics.Debug
+- id: graudit-dotnet-security-2136
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 130
+    original_pattern: System.Diagnostics.Trace
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Diagnostics.Trace
+- id: graudit-dotnet-security-2137
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 132
+    original_pattern: validateRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: validateRequest
+- id: graudit-dotnet-security-2138
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 133
+    original_pattern: enableViewState
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: enableViewState
+- id: graudit-dotnet-security-2139
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 134
+    original_pattern: enableViewStateMac
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: enableViewStateMac
+- id: graudit-dotnet-security-2140
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 136
+    original_pattern: Thread
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Thread
+- id: graudit-dotnet-security-2141
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 137
+    original_pattern: Dispose
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Dispose
+- id: graudit-dotnet-security-2142
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 139
+    original_pattern: Public
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Public
+- id: graudit-dotnet-security-2143
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 140
+    original_pattern: Sealed
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Sealed
+- id: graudit-dotnet-security-2144
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 142
+    original_pattern: Serializable
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Serializable
+- id: graudit-dotnet-security-2145
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 143
+    original_pattern: StrongNameIdentity
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: StrongNameIdentity
+- id: graudit-dotnet-security-2146
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 144
+    original_pattern: AllowPartiallyTrustedCallersAttribute
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: AllowPartiallyTrustedCallersAttribute
+- id: graudit-dotnet-security-2147
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 145
+    original_pattern: StrongNameIdentityPermission
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: StrongNameIdentityPermission
+- id: graudit-dotnet-security-2148
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 146
+    original_pattern: GetObjectData
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: GetObjectData
+- id: graudit-dotnet-security-2149
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 147
+    original_pattern: System.Reflection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Reflection
+- id: graudit-dotnet-security-2150
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 149
+    original_pattern: catch
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: catch
+- id: graudit-dotnet-security-2151
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 150
+    original_pattern: finally
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: finally
+- id: graudit-dotnet-security-2152
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 151
+    original_pattern: trace enabled
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: trace enabled
+- id: graudit-dotnet-security-2153
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 152
+    original_pattern: customErrors mode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: customErrors mode
+- id: graudit-dotnet-security-2154
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 154
+    original_pattern: RNGCryptoServiceProvider
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: RNGCryptoServiceProvider
+- id: graudit-dotnet-security-2155
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 155
+    original_pattern: DES
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: DES
+- id: graudit-dotnet-security-2156
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 156
+    original_pattern: xor
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: xor
+- id: graudit-dotnet-security-2157
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 157
+    original_pattern: SHA
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SHA
+- id: graudit-dotnet-security-2158
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 158
+    original_pattern: RC2
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: RC2
+- id: graudit-dotnet-security-2159
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 159
+    original_pattern: System.Security.Cryptography
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Security.Cryptography
+- id: graudit-dotnet-security-2160
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 160
+    original_pattern: MD5
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MD5
+- id: graudit-dotnet-security-2161
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 161
+    original_pattern: System.Random
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Random
+- id: graudit-dotnet-security-2162
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 162
+    original_pattern: base64
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: base64
+- id: graudit-dotnet-security-2163
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 163
+    original_pattern: Random
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Random
+- id: graudit-dotnet-security-2164
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 165
+    original_pattern: SecureString
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecureString
+- id: graudit-dotnet-security-2165
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 166
+    original_pattern: ProtectedMemory
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ProtectedMemory
+- id: graudit-dotnet-security-2166
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 168
+    original_pattern: RequestMinimum
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: RequestMinimum
+- id: graudit-dotnet-security-2167
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 169
+    original_pattern: CodeAccessPermission
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CodeAccessPermission
+- id: graudit-dotnet-security-2168
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 170
+    original_pattern: SkipVerification
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SkipVerification
+- id: graudit-dotnet-security-2169
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 171
+    original_pattern: ControlDomainPolicy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ControlDomainPolicy
+- id: graudit-dotnet-security-2170
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 172
+    original_pattern: RequestOptional
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: RequestOptional
+- id: graudit-dotnet-security-2171
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 173
+    original_pattern: MemberAccess
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MemberAccess
+- id: graudit-dotnet-security-2172
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 174
+    original_pattern: ControlEvidence
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ControlEvidence
+- id: graudit-dotnet-security-2173
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 175
+    original_pattern: ControlPolicy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ControlPolicy
+- id: graudit-dotnet-security-2174
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 176
+    original_pattern: Assert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Assert
+- id: graudit-dotnet-security-2175
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 177
+    original_pattern: ControlAppDomain
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ControlAppDomain
+- id: graudit-dotnet-security-2176
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 178
+    original_pattern: SerializationFormatter
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SerializationFormatter
+- id: graudit-dotnet-security-2177
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 179
+    original_pattern: Debug.Assert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Debug.Assert
+- id: graudit-dotnet-security-2178
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 180
+    original_pattern: UnmanagedCode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: UnmanagedCode
+- id: graudit-dotnet-security-2179
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 181
+    original_pattern: ControlPrincipal
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ControlPrincipal
+- id: graudit-dotnet-xss-2180
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 183
+    original_pattern: printf
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: printf
+- id: graudit-dotnet-security-2181
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/owasp/dotnet.db
+    original_line: 184
+    original_pattern: strcpy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strcpy

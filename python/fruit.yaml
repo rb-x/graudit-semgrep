@@ -1,0 +1,15 @@
+rules:
+- id: graudit-fruit-security-2552
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/fruit.db
+    original_line: 1
+    original_pattern: \.execute[[:space:]]*\([\"\'].*%.*[\"\'][[:space:]]*%.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execute[ \t\r\n\v\f]*\([\"\'].*%.*[\"\'][ \t\r\n\v\f]*%.*\)

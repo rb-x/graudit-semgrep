@@ -1,0 +1,99 @@
+rules:
+- id: graudit-crypto-crypto-2742
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 1
+    original_pattern: \.createCipheriv[[:space:]]*\([[:space:]]*['"](DES(-EDE3?)|RC[24]|BF|AES-128-(ECB|CBC))
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.createCipheriv[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"](DES(-EDE3?)|RC[24]|BF|AES-128-(ECB|CBC))
+- id: graudit-crypto-crypto-2743
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 2
+    original_pattern: checkServerIdentity[[:space:]]*:.*
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: checkServerIdentity[ \t\r\n\v\f]*:.*
+- id: graudit-crypto-crypto-2744
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 3
+    original_pattern: rejectUnauthorized[[:space:]]*:[[:space:]]*[Ff][Aa][Ll][Ss][Ee]
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: rejectUnauthorized[ \t\r\n\v\f]*:[ \t\r\n\v\f]*[Ff][Aa][Ll][Ss][Ee]
+- id: graudit-crypto-crypto-2745
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 4
+    original_pattern: modulusLength[[:space:]]*:[[:space:]]*(256|512|1024)
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: modulusLength[ \t\r\n\v\f]*:[ \t\r\n\v\f]*(256|512|1024)
+- id: graudit-crypto-crypto-2746
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 5
+    original_pattern: namedCurve.*secp112r2
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: namedCurve.*secp112r2
+- id: graudit-crypto-crypto-2747
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 6
+    original_pattern: secureProtocol.*TLSv1_method
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: secureProtocol.*TLSv1_method
+- id: graudit-crypto-crypto-2748
+  message: Weak cryptographic function usage detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/crypto.db
+    original_line: 7
+    original_pattern: (min|max)Version.*TLSv1.1
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: (min|max)Version.*TLSv1.1

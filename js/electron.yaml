@@ -1,0 +1,197 @@
+rules:
+- id: graudit-electron-security-2639
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 1
+    original_pattern: nodeIntegration
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: nodeIntegration
+- id: graudit-electron-security-2640
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 2
+    original_pattern: nodeIntegrationInWorker
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: nodeIntegrationInWorker
+- id: graudit-electron-security-2641
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 3
+    original_pattern: nodeIntegrationInSubFrames
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: nodeIntegrationInSubFrames
+- id: graudit-electron-security-2642
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 4
+    original_pattern: preload
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preload
+- id: graudit-electron-security-2643
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 5
+    original_pattern: devTools
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: devTools
+- id: graudit-electron-security-2644
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 6
+    original_pattern: BrowserWindow.webContents.openDevTools[[:space:]]*\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: BrowserWindow.webContents.openDevTools[ \t\r\n\v\f]*\(\)
+- id: graudit-electron-security-2645
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 7
+    original_pattern: webSecurity
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webSecurity
+- id: graudit-electron-security-2646
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 8
+    original_pattern: allowRunningInsecureContent
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: allowRunningInsecureContent
+- id: graudit-electron-security-2647
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 9
+    original_pattern: contextIsolation
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: contextIsolation
+- id: graudit-electron-security-2648
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 10
+    original_pattern: worldSafeExecuteJavaScript
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: worldSafeExecuteJavaScript
+- id: graudit-electron-security-2649
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 11
+    original_pattern: additionalArguments
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: additionalArguments
+- id: graudit-electron-security-2650
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 12
+    original_pattern: enableWebSQL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: enableWebSQL
+- id: graudit-electron-security-2651
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 13
+    original_pattern: openExternal[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: openExternal[ \t\r\n\v\f]*\(
+- id: graudit-electron-security-2652
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/electron.db
+    original_line: 14
+    original_pattern: ELECTRON_RUN_AS_NODE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ELECTRON_RUN_AS_NODE

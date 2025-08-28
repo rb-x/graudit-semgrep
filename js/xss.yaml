@@ -1,0 +1,43 @@
+rules:
+- id: graudit-xss-xss-2681
+  message: Potential cross-site scripting vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/xss.db
+    original_line: 1
+    original_pattern: renderToString[[:space:]]*\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: renderToString[ \t\r\n\v\f]*\(
+- id: graudit-xss-xss-2682
+  message: Potential cross-site scripting vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/xss.db
+    original_line: 2
+    original_pattern: to_html[[:space:]]*\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: to_html[ \t\r\n\v\f]*\(
+- id: graudit-xss-xss-2683
+  message: Potential cross-site scripting vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/xss.db
+    original_line: 3
+    original_pattern: \.render[[:space:]]*\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.render[ \t\r\n\v\f]*\(

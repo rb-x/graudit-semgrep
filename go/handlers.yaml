@@ -1,0 +1,141 @@
+rules:
+- id: graudit-handlers-security-2404
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 1
+    original_pattern: http:RedirectHandler\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: http:RedirectHandler\(.*\)
+- id: graudit-handlers-security-2405
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 2
+    original_pattern: \.ListenAndServe\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...ListenAndServe(...)'
+- id: graudit-handlers-ssl-2406
+  message: SSL/TLS security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 3
+    original_pattern: \.ListenAndServeTLS\(.*\)
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern: '...ListenAndServeTLS(...)'
+- id: graudit-handlers-security-2407
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 4
+    original_pattern: \.Handle\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Handle(...)'
+- id: graudit-handlers-security-2408
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 5
+    original_pattern: \.Handler\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Handler(...)'
+- id: graudit-handlers-security-2409
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 6
+    original_pattern: \.HandleFunc\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...HandleFunc(...)'
+- id: graudit-handlers-security-2410
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 7
+    original_pattern: \.Server\{.*\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Server\{.*\}
+- id: graudit-handlers-security-2411
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 8
+    original_pattern: \.Serve\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Serve(...)'
+- id: graudit-handlers-security-2412
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 9
+    original_pattern: \.NewListener\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NewListener(...)'
+- id: graudit-handlers-security-2413
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/handlers.db
+    original_line: 10
+    original_pattern: \.NewRequest\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NewRequest(...)'

@@ -1,0 +1,71 @@
+rules:
+- id: graudit-eiffel-security-289
+  message: Security issue detected in eiffel code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/eiffel.db
+    original_line: 2
+    original_pattern: \.process_launcher_with_command_line[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.process_launcher_with_command_line[ \t\r\n\v\f]*\(
+- id: graudit-eiffel-security-290
+  message: Security issue detected in eiffel code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/eiffel.db
+    original_line: 3
+    original_pattern: \.process_launcher[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.process_launcher[ \t\r\n\v\f]*\(
+- id: graudit-eiffel-security-291
+  message: Security issue detected in eiffel code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/eiffel.db
+    original_line: 5
+    original_pattern: \.make_open_read[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.make_open_read[ \t\r\n\v\f]*\(
+- id: graudit-eiffel-security-292
+  message: Security issue detected in eiffel code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/eiffel.db
+    original_line: 6
+    original_pattern: \.make_open_write[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.make_open_write[ \t\r\n\v\f]*\(
+- id: graudit-eiffel-security-293
+  message: Security issue detected in eiffel code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/eiffel.db
+    original_line: 7
+    original_pattern: \.make_create_read_write[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.make_create_read_write[ \t\r\n\v\f]*\(

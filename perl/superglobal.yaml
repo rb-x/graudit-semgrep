@@ -1,0 +1,43 @@
+rules:
+- id: graudit-superglobal-security-2684
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/superglobal.db
+    original_line: 2
+    original_pattern: \$ARGV\[[^\]]+\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ARGV\[[^\]]+\]
+- id: graudit-superglobal-security-2685
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/superglobal.db
+    original_line: 3
+    original_pattern: \$ARGC
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ARGC
+- id: graudit-superglobal-security-2686
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/superglobal.db
+    original_line: 4
+    original_pattern: \$ENV
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ENV

@@ -1,0 +1,71 @@
+rules:
+- id: graudit-mq-security-2964
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/mq.db
+    original_line: 1
+    original_pattern: mqseries_connx?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mqseries_connx?[ \t\r\n\v\f]*\(
+- id: graudit-mq-security-2965
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/mq.db
+    original_line: 2
+    original_pattern: mqseries_open[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mqseries_open[ \t\r\n\v\f]*\(
+- id: graudit-mq-security-2966
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/mq.db
+    original_line: 3
+    original_pattern: AMQPStreamConnection[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: AMQPStreamConnection[ \t\r\n\v\f]*\(
+- id: graudit-mq-security-2967
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/mq.db
+    original_line: 4
+    original_pattern: \-\>basic_publish[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \-\>basic_publish[ \t\r\n\v\f]*\(
+- id: graudit-mq-security-2968
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/mq.db
+    original_line: 5
+    original_pattern: \-\>queue_declare[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \-\>queue_declare[ \t\r\n\v\f]*\(

@@ -1,0 +1,29 @@
+rules:
+- id: graudit-file-lfi-3773
+  message: Potential local file inclusion vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/file.db
+    original_line: 1
+    original_pattern: File\.(read|new|open|delete)[[:space:]]*\([^\)]+\)
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: File\.(read|new|open|delete)[ \t\r\n\v\f]*\([^\)]+\)
+- id: graudit-file-lfi-3774
+  message: Potential local file inclusion vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/file.db
+    original_line: 2
+    original_pattern: send_file([[:space:]]*\(|[[:space:]]+[^\(])
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: send_file([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[^\(])

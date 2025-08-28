@@ -1,0 +1,337 @@
+rules:
+- id: graudit-todo-security-2687
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 2
+    original_pattern: getc
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getc
+- id: graudit-todo-security-2688
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 3
+    original_pattern: readdir(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: readdir(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2689
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 4
+    original_pattern: read(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: read(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2690
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 5
+    original_pattern: sysread
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sysread
+- id: graudit-todo-security-2691
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 6
+    original_pattern: eval.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval.*\$.*
+- id: graudit-todo-security-2692
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 7
+    original_pattern: fctnl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fctnl
+- id: graudit-todo-security-2693
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 8
+    original_pattern: ioctl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ioctl
+- id: graudit-todo-security-2694
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 9
+    original_pattern: bind
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: bind
+- id: graudit-todo-security-2695
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 10
+    original_pattern: setpgrp
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setpgrp
+- id: graudit-todo-security-2696
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 11
+    original_pattern: syscall
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: syscall
+- id: graudit-todo-security-2697
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 12
+    original_pattern: connect.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: connect.*\$.*
+- id: graudit-todo-security-2698
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 13
+    original_pattern: glob(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: glob(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2699
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 14
+    original_pattern: mkdir(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mkdir(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2700
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 15
+    original_pattern: rmdir(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: rmdir(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2701
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 16
+    original_pattern: link(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: link(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2702
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 17
+    original_pattern: unlink(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unlink(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2703
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 18
+    original_pattern: chmod(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chmod(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2704
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 19
+    original_pattern: chown(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chown(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2705
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 20
+    original_pattern: chroot
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chroot
+- id: graudit-todo-security-2706
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 21
+    original_pattern: symlink
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: symlink
+- id: graudit-todo-security-2707
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 22
+    original_pattern: truncate(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: truncate(\s+|\s*\().*\$.*
+- id: graudit-todo-security-2708
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 23
+    original_pattern: kill.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: kill.*\$.*
+- id: graudit-todo-security-2709
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 24
+    original_pattern: umask
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: umask
+- id: graudit-todo-security-2710
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl/todo.db
+    original_line: 25
+    original_pattern: ->param\s*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ->param\s*\(.*\)

@@ -1,0 +1,43 @@
+rules:
+- id: graudit-exec-rce-2769
+  message: Potential remote code execution vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/exec.db
+    original_line: 1
+    original_pattern: \.execSync[[:space:]]*\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execSync[ \t\r\n\v\f]*\(
+- id: graudit-exec-rce-2770
+  message: Potential remote code execution vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/exec.db
+    original_line: 2
+    original_pattern: require[[:space:]]*\([[:space:]]*.(child_process|execa).
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: require[ \t\r\n\v\f]*\([ \t\r\n\v\f]*.(child_process|execa).
+- id: graudit-exec-rce-2771
+  message: Potential remote code execution vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/exec.db
+    original_line: 3
+    original_pattern: (spawn|execFile)(Sync)?[[:space:]]\(
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: (spawn|execFile)(Sync)?[ \t\r\n\v\f]\(

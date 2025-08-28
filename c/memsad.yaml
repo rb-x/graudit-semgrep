@@ -1,0 +1,15 @@
+rules:
+- id: graudit-memsad-security-3739
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/memsad.db
+    original_line: 1
+    original_pattern: memset[[:space:]]*\([^,]+,[^,]+,[[:space:]]*0[[:space:]]*\);
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: memset[ \t\r\n\v\f]*\([^,]+,[^,]+,[ \t\r\n\v\f]*0[ \t\r\n\v\f]*\);

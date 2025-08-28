@@ -1,0 +1,85 @@
+rules:
+- id: graudit-fruit-security-2762
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/fruit.db
+    original_line: 1
+    original_pattern: (WHERE|where)[[:space:]]+[^\;:\)]+(=|[Ii][[Nn][[:space:]]+[\+\"\(]).*\$\{
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+[^\;:\)]+(=|[Ii][[Nn][ \t\r\n\v\f]+[\+\"\(]).*\$\{
+- id: graudit-fruit-security-2763
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/fruit.db
+    original_line: 2
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=[[:space:]]?\$\{[^\}]+\}'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=[ \t\r\n\v\f]?\$\{[^\}]+\}'
+- id: graudit-fruit-security-2764
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/fruit.db
+    original_line: 3
+    original_pattern: (LIKE|like)[[:space:]]+(['"][^\'\"]*)?\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+(['"][^\'\"]*)?\$\{[^\}]+\}
+- id: graudit-fruit-security-2765
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/fruit.db
+    original_line: 4
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\$\{[^\}]+\}
+- id: graudit-fruit-security-2766
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/fruit.db
+    original_line: 5
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9 ]+,? ?)?\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9 ]+,? ?)?\$\{[^\}]+\}
+- id: graudit-fruit-sqli-2767
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/fruit.db
+    original_line: 6
+    original_pattern: (spawn|execFile|\.exec)(Sync)?[[:space:]]\(.*(\$\{[^\}]+\}|\.query|\.param)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (spawn|execFile|\.exec)(Sync)?[ \t\r\n\v\f]\(.*(\$\{[^\}]+\}|\.query|\.param)

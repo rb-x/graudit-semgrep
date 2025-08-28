@@ -1,0 +1,197 @@
+rules:
+- id: graudit-permission-security-3319
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 3
+    original_pattern: .RequestMinimum
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .RequestMinimum
+- id: graudit-permission-security-3320
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 4
+    original_pattern: .RequestOptional
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .RequestOptional
+- id: graudit-permission-security-3321
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 5
+    original_pattern: Assert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Assert
+- id: graudit-permission-security-3322
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 6
+    original_pattern: Debug.Assert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Debug.Assert
+- id: graudit-permission-security-3323
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 7
+    original_pattern: CodeAccessPermission
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CodeAccessPermission
+- id: graudit-permission-security-3324
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 8
+    original_pattern: ReflectionPermission.MemberAccess
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ReflectionPermission.MemberAccess
+- id: graudit-permission-security-3325
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 9
+    original_pattern: SecurityPermission.ControlAppDomain
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.ControlAppDomain
+- id: graudit-permission-security-3326
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 10
+    original_pattern: SecurityPermission.UnmanagedCode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.UnmanagedCode
+- id: graudit-permission-security-3327
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 11
+    original_pattern: SecurityPermission.SkipVerification
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.SkipVerification
+- id: graudit-permission-security-3328
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 12
+    original_pattern: SecurityPermission.ControlEvidence
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.ControlEvidence
+- id: graudit-permission-security-3329
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 13
+    original_pattern: SecurityPermission.SerializationFormatter
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.SerializationFormatter
+- id: graudit-permission-security-3330
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 14
+    original_pattern: SecurityPermission.ControlPrincipal
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.ControlPrincipal
+- id: graudit-permission-security-3331
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 15
+    original_pattern: SecurityPermission.ControlDomainPolicy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.ControlDomainPolicy
+- id: graudit-permission-security-3332
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/permission.db
+    original_line: 16
+    original_pattern: SecurityPermission.ControlPolicy
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityPermission.ControlPolicy

@@ -1,0 +1,71 @@
+rules:
+- id: graudit-spsqli-sqli-697
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/spsqli.db
+    original_line: 1
+    original_pattern: (WHERE|[Ww]here)[[:space:]]+.*=.*\@.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|[Ww]here)[ \t\r\n\v\f]+.*=.*\@.*
+- id: graudit-spsqli-sqli-698
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/spsqli.db
+    original_line: 2
+    original_pattern: (LIKE|[Ll]ike)[[:space:]]+.*\@.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|[Ll]ike)[ \t\r\n\v\f]+.*\@.*
+- id: graudit-spsqli-sqli-699
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/spsqli.db
+    original_line: 3
+    original_pattern: (ORDER[[:space:]]+BY|[Oo]rder[[:space:]]+by)[[:space:]]+.*\@.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|[Oo]rder[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\@.*
+- id: graudit-spsqli-sqli-700
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/spsqli.db
+    original_line: 4
+    original_pattern: (LIMIT|[Ll]imit)[[:space:]]+.*\@.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|[Ll]imit)[ \t\r\n\v\f]+.*\@.*
+- id: graudit-spsqli-sqli-701
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/spsqli.db
+    original_line: 5
+    original_pattern: (PREPARE|[Pp]repare)[[:space:]]+.*[[:space:]]+(FROM|[Ff]rom)[[:space:]]+.*\@.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (PREPARE|[Pp]repare)[ \t\r\n\v\f]+.*[ \t\r\n\v\f]+(FROM|[Ff]rom)[ \t\r\n\v\f]+.*\@.*

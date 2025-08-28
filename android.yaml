@@ -1,0 +1,799 @@
+rules:
+- id: graudit-android-security-640
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 1
+    original_pattern: ANDROID_ID
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ANDROID_ID
+- id: graudit-android-security-641
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 2
+    original_pattern: bindService
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: bindService
+- id: graudit-android-security-642
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 3
+    original_pattern: checkPermission
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: checkPermission
+- id: graudit-android-security-643
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 4
+    original_pattern: commit
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: commit
+- id: graudit-android-security-644
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 5
+    original_pattern: Cursor
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Cursor
+- id: graudit-android-security-645
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 6
+    original_pattern: debuggable
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: debuggable
+- id: graudit-android-security-646
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 7
+    original_pattern: deleteFile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: deleteFile
+- id: graudit-android-security-647
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 8
+    original_pattern: execSQL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execSQL
+- id: graudit-android-security-648
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 9
+    original_pattern: fileList
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fileList
+- id: graudit-android-security-649
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 10
+    original_pattern: FileOutputStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FileOutputStream
+- id: graudit-android-security-650
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 11
+    original_pattern: getCacheDir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getCacheDir
+- id: graudit-android-security-651
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 12
+    original_pattern: getContentResolver
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getContentResolver
+- id: graudit-android-security-652
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 13
+    original_pattern: getDir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getDir
+- id: graudit-android-security-653
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 14
+    original_pattern: getExternalCacheDir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getExternalCacheDir
+- id: graudit-android-security-654
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 15
+    original_pattern: getExternalFilesDir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getExternalFilesDir
+- id: graudit-android-security-655
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 16
+    original_pattern: getExternalStorageState
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getExternalStorageState
+- id: graudit-android-security-656
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 17
+    original_pattern: getFilesDir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getFilesDir
+- id: graudit-android-security-657
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 18
+    original_pattern: getFileStreamPath
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getFileStreamPath
+- id: graudit-android-security-658
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 19
+    original_pattern: getIntent\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getIntent\(\)
+- id: graudit-android-security-659
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 20
+    original_pattern: getPreferences
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getPreferences
+- id: graudit-android-security-660
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 21
+    original_pattern: getReadableDatabase
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getReadableDatabase
+- id: graudit-android-security-661
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 22
+    original_pattern: getSharedPreferences
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getSharedPreferences
+- id: graudit-android-security-662
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 23
+    original_pattern: getWritableDatabase
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getWritableDatabase
+- id: graudit-android-security-663
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 24
+    original_pattern: insert
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: insert
+- id: graudit-android-security-664
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 25
+    original_pattern: LocationListener
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: LocationListener
+- id: graudit-android-security-665
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 26
+    original_pattern: LocationManager
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: LocationManager
+- id: graudit-android-security-666
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 27
+    original_pattern: LocationProvider
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: LocationProvider
+- id: graudit-android-sqli-667
+  message: Potential SQL injection vulnerability detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 28
+    original_pattern: managedQuery
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: managedQuery
+- id: graudit-android-security-668
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 29
+    original_pattern: MODE_APPEND
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MODE_APPEND
+- id: graudit-android-security-669
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 30
+    original_pattern: MODE_PRIVATE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MODE_PRIVATE
+- id: graudit-android-security-670
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 31
+    original_pattern: MODE_WORLD_READABLE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MODE_WORLD_READABLE
+- id: graudit-android-security-671
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 32
+    original_pattern: MODE_WORLD_WRITEABLE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MODE_WORLD_WRITEABLE
+- id: graudit-android-security-672
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 33
+    original_pattern: onCreate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: onCreate
+- id: graudit-android-security-673
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 34
+    original_pattern: openFileInput
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: openFileInput
+- id: graudit-android-security-674
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 35
+    original_pattern: openFileOutput
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: openFileOutput
+- id: graudit-android-sqli-675
+  message: Potential SQL injection vulnerability detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 36
+    original_pattern: query
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: query
+- id: graudit-android-security-676
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 37
+    original_pattern: registerReceiver
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: registerReceiver
+- id: graudit-android-security-677
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 38
+    original_pattern: sendBroadcast
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sendBroadcast
+- id: graudit-android-security-678
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 39
+    original_pattern: sendOrderedBroadcast
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sendOrderedBroadcast
+- id: graudit-android-security-679
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 40
+    original_pattern: sendStickyBroadcast
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sendStickyBroadcast
+- id: graudit-android-security-680
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 41
+    original_pattern: SharedPreferences
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SharedPreferences
+- id: graudit-android-security-681
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 42
+    original_pattern: SharedPreferences.Editor
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SharedPreferences.Editor
+- id: graudit-android-security-682
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 43
+    original_pattern: SQLiteDatabase
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SQLiteDatabase
+- id: graudit-android-security-683
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 44
+    original_pattern: startActivity
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: startActivity
+- id: graudit-android-security-684
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 45
+    original_pattern: startService
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: startService
+- id: graudit-android-security-685
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 46
+    original_pattern: stopService
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: stopService
+- id: graudit-android-security-686
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 47
+    original_pattern: WRITE_EXTERNAL_STORAGE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: WRITE_EXTERNAL_STORAGE
+- id: graudit-android-security-687
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 48
+    original_pattern: sdcard
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sdcard
+- id: graudit-android-security-688
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 49
+    original_pattern: getExternalStorageDirectory
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getExternalStorageDirectory
+- id: graudit-android-security-689
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 50
+    original_pattern: isExternalStorageWritable
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: isExternalStorageWritable
+- id: graudit-android-security-690
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 51
+    original_pattern: \.setJavaScriptEnabled[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.setJavaScriptEnabled[ \t\r\n\v\f]*\(.*\)
+- id: graudit-android-security-691
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 52
+    original_pattern: '[Ff][Ii][Ll][Ee].*\.getLastPathSegment[[:space:]]*\(\)'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ff][Ii][Ll][Ee].*\.getLastPathSegment[ \t\r\n\v\f]*\(\)'
+- id: graudit-android-security-692
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 53
+    original_pattern: intent\.setData[[:space:]]*\([[:space:]]*Uri\.parse[[:space:]]*\([^\]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: intent\\.setData\[\[:space:\]\]\*\\(\[\[:space:\]\]\*Uri\\.parse\[\[:space:\]\]\*\\(\[\^\\]\*\\)
+- id: graudit-android-security-693
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 54
+    original_pattern: set(Intent|Result)[[:space:]]*\([^\,]+\,[[:space:]]*([_a-zA-Z0-9\.\(\)]+\.)?getIntent[[:space:]]*\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set(Intent|Result)[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*([_a-zA-Z0-9\.\(\)]+\.)?getIntent[ \t\r\n\v\f]*\(\)
+- id: graudit-android-security-694
+  message: Security issue detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 55
+    original_pattern: loadUrl[[:space:]]*\(.*getIntent\(\)\.getStringExtra
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: loadUrl[ \t\r\n\v\f]*\(.*getIntent\(\)\.getStringExtra
+- id: graudit-android-sqli-695
+  message: Potential SQL injection vulnerability detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 56
+    original_pattern: \.rawQuery[[:space:]]*\([^\"\']+\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.rawQuery[ \t\r\n\v\f]*\([^\"\']+\)
+- id: graudit-android-sqli-696
+  message: Potential SQL injection vulnerability detected in android code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/android.db
+    original_line: 57
+    original_pattern: \.rawQuery[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.rawQuery[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+

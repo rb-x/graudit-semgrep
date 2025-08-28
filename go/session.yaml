@@ -1,0 +1,85 @@
+rules:
+- id: graudit-session-security-2414
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/session.db
+    original_line: 1
+    original_pattern: \.NewWithClaims\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NewWithClaims(...)'
+- id: graudit-session-security-2415
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/session.db
+    original_line: 2
+    original_pattern: \.SignedString\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...SignedString(...)'
+- id: graudit-session-security-2416
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/session.db
+    original_line: 3
+    original_pattern: http\.SetCookie\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: http\.SetCookie\(.*\)
+- id: graudit-session-security-2417
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/session.db
+    original_line: 4
+    original_pattern: \.Cookie\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Cookie(...)'
+- id: graudit-session-security-2418
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/session.db
+    original_line: 5
+    original_pattern: \.Header.Set\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Header.Set\(.*\)
+- id: graudit-session-security-2419
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/session.db
+    original_line: 6
+    original_pattern: \.Header.Add\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Header.Add\(.*\)

@@ -1,0 +1,603 @@
+rules:
+- id: graudit-fruit-security-3180
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 1
+    original_pattern: escapeshellcmd[[:space:]]*\([^\)]*escapeshellarg[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: escapeshellcmd[ \t\r\n\v\f]*\([^\)]*escapeshellarg[ \t\r\n\v\f]*\(.*
+- id: graudit-fruit-security-3181
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 2
+    original_pattern: escapeshellarg[[:space:]]*\([^\)]*escapeshellcmd[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: escapeshellarg[ \t\r\n\v\f]*\([^\)]*escapeshellcmd[ \t\r\n\v\f]*\(.*
+- id: graudit-fruit-security-3182
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 3
+    original_pattern: '[\''\"][[:space:]]*\.[[:space:]]*escapeshellcmd[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\"][ \t\r\n\v\f]*\.[ \t\r\n\v\f]*escapeshellcmd[ \t\r\n\v\f]*\('
+- id: graudit-fruit-xss-3183
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 4
+    original_pattern: echo[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: echo[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-fruit-xss-3184
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 5
+    original_pattern: print[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-fruit-xss-3185
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 6
+    original_pattern: print_r([[:space:]]+|[[:space:]]*\().*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print_r([ \t\r\n\v\f]+|[ \t\r\n\v\f]*\().*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-fruit-security-3186
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 7
+    original_pattern: \<\?\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \<\?\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-3187
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 8
+    original_pattern: \<\%\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \<\%\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-3188
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 9
+    original_pattern: exec[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3189
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 10
+    original_pattern: system[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3190
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 11
+    original_pattern: popen[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: popen[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3191
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 12
+    original_pattern: proc_open[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_open[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3192
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 13
+    original_pattern: pcntl_exec[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: pcntl_exec[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3193
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 14
+    original_pattern: shell_exec[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shell_exec[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3194
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 15
+    original_pattern: passthru[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: passthru[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3195
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 16
+    original_pattern: '`[^`]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^`]*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`[^`]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^`]*`'
+- id: graudit-fruit-security-3196
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 17
+    original_pattern: eval[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3197
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 18
+    original_pattern: header[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: header[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3198
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 19
+    original_pattern: include[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: include[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3199
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 20
+    original_pattern: include_once[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: include_once[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3200
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 21
+    original_pattern: require[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3201
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 22
+    original_pattern: require_once[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require_once[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3202
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 23
+    original_pattern: fopen[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fopen[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3203
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 24
+    original_pattern: readfile[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: readfile[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3204
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 25
+    original_pattern: file_(get|put)_contents[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file_(get|put)_contents[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3205
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 26
+    original_pattern: (is_dir|file_exists|unlink)[[:space:]]*\(\"?\$(_ENV|_GET|_POST|_COOKE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (is_dir|file_exists|unlink)[ \t\r\n\v\f]*\(\"?\$(_ENV|_GET|_POST|_COOKE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3206
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 27
+    original_pattern: show_source[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: show_source[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3207
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 28
+    original_pattern: preg_replace[[:space:]]*\([\'"](.).*\1[igsu]*e
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preg_replace[ \t\r\n\v\f]*\([\'"](.).*\1[igsu]*e
+- id: graudit-fruit-security-3208
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 29
+    original_pattern: highlight_file[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: highlight_file[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3209
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 30
+    original_pattern: file[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3210
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 31
+    original_pattern: unserialize[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unserialize[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-3211
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 32
+    original_pattern: mysql_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mysql_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-3212
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 33
+    original_pattern: mysqli_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mysqli_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-3213
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 34
+    original_pattern: mssql_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mssql_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-3214
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 35
+    original_pattern: oci_parse[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: oci_parse[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-3215
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 36
+    original_pattern: pg_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-3216
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 37
+    original_pattern: \->query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \->query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-3217
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 38
+    original_pattern: \->query[[:space:]]*\(.*['"][[:space:]]*\.[[:space:]]*\$.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \->query[ \t\r\n\v\f]*\(.*['"][ \t\r\n\v\f]*\.[ \t\r\n\v\f]*\$.*
+- id: graudit-fruit-security-3218
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 39
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^; ]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^; ]+
+- id: graudit-fruit-security-3219
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 40
+    original_pattern: (LIKE|like)[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-3220
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 41
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-3221
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 42
+    original_pattern: (LIMIT|limit)[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-3222
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/fruit.db
+    original_line: 43
+    original_pattern: VALUES[[:space:]]*\([^\)]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: VALUES[ \t\r\n\v\f]*\([^\)]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)

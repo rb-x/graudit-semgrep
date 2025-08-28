@@ -1,0 +1,645 @@
+rules:
+- id: graudit-go-security-064
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 1
+    original_pattern: exec\.Command[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec\.Command[ \t\r\n\v\f]*\(
+- id: graudit-go-security-065
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 2
+    original_pattern: syscall\.Exec[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: syscall\.Exec[ \t\r\n\v\f]*\(
+- id: graudit-go-security-066
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 3
+    original_pattern: os\.StartProcess[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: os\.StartProcess[ \t\r\n\v\f]*\(
+- id: graudit-go-security-067
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 4
+    original_pattern: session\.Run[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: session\.Run[ \t\r\n\v\f]*\(
+- id: graudit-go-security-068
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 5
+    original_pattern: \.Clean[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Clean[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-069
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 6
+    original_pattern: \.Open[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-070
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 7
+    original_pattern: \.Read[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Read[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-071
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 8
+    original_pattern: \.TempFile[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.TempFile[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-072
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 9
+    original_pattern: os\.Remove[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: os\.Remove[ \t\r\n\v\f]*\(
+- id: graudit-go-security-073
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 10
+    original_pattern: io\.Copy[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: io\.Copy[ \t\r\n\v\f]*\(
+- id: graudit-go-security-074
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 11
+    original_pattern: \.Chmod[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Chmod[ \t\r\n\v\f]*\(
+- id: graudit-go-sqli-075
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 12
+    original_pattern: \.Write(String)?[[:space:]]*\(.*URL\.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Write(String)?[ \t\r\n\v\f]*\(.*URL\.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-xss-076
+  message: Potential cross-site scripting vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 13
+    original_pattern: \.Println[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Println[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-sqli-077
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 14
+    original_pattern: \.Raw[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Raw[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-sqli-078
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 15
+    original_pattern: \.Query(Row)?(Context)?[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Query(Row)?(Context)?[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-sqli-079
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 16
+    original_pattern: \.Exec(Context)?[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Exec(Context)?[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-sqli-080
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 17
+    original_pattern: \.Open[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-081
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 18
+    original_pattern: SELECT[[:space:]]+.*%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SELECT[ \t\r\n\v\f]+.*%s
+- id: graudit-go-security-082
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 19
+    original_pattern: \.Where[[:space:]]*\(.*%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Where[ \t\r\n\v\f]*\(.*%s
+- id: graudit-go-security-083
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 20
+    original_pattern: http:RedirectHandler\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: http:RedirectHandler\(.*\)
+- id: graudit-go-security-084
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 21
+    original_pattern: \.ListenAndServe\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...ListenAndServe(...)'
+- id: graudit-go-ssl-085
+  message: SSL/TLS security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 22
+    original_pattern: \.ListenAndServeTLS\(.*\)
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern: '...ListenAndServeTLS(...)'
+- id: graudit-go-security-086
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 23
+    original_pattern: \.Handle\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Handle(...)'
+- id: graudit-go-security-087
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 24
+    original_pattern: \.Handler\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Handler(...)'
+- id: graudit-go-security-088
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 25
+    original_pattern: \.HandleFunc\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...HandleFunc(...)'
+- id: graudit-go-security-089
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 26
+    original_pattern: \.Server\{.*\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Server\{.*\}
+- id: graudit-go-security-090
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 27
+    original_pattern: \.Serve\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Serve(...)'
+- id: graudit-go-security-091
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 28
+    original_pattern: \.NewListener\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NewListener(...)'
+- id: graudit-go-security-092
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 29
+    original_pattern: \.NewRequest\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NewRequest(...)'
+- id: graudit-go-security-093
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 30
+    original_pattern: \.ParseUnverified[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ParseUnverified[ \t\r\n\v\f]*\(
+- id: graudit-go-security-094
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 31
+    original_pattern: UnsafeAllowNoneSignatureType
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: UnsafeAllowNoneSignatureType
+- id: graudit-go-security-095
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 32
+    original_pattern: \.NewWithClaims\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NewWithClaims(...)'
+- id: graudit-go-security-096
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 33
+    original_pattern: \.SignedString\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...SignedString(...)'
+- id: graudit-go-security-097
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 34
+    original_pattern: http\.SetCookie\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: http\.SetCookie\(.*\)
+- id: graudit-go-security-098
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 35
+    original_pattern: \.Cookie\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...Cookie(...)'
+- id: graudit-go-security-099
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 36
+    original_pattern: \.Header.Set\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Header.Set\(.*\)
+- id: graudit-go-security-100
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 37
+    original_pattern: \.Header.Add\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Header.Add\(.*\)
+- id: graudit-go-security-101
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 38
+    original_pattern: \.Raw[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Raw[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-102
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 39
+    original_pattern: \.Exec[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Exec[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-security-103
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 40
+    original_pattern: \.ExecContext[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ExecContext[ \t\r\n\v\f]*\(.*\)
+- id: graudit-go-sqli-104
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 41
+    original_pattern: \.Query(Row(Context)?)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Query(Row(Context)?)?[ \t\r\n\v\f]*\(
+- id: graudit-go-ssl-105
+  message: SSL/TLS security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 42
+    original_pattern: InsecureSkipVerify.*[Ff][Aa][Ll][Ss][Ee]
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: InsecureSkipVerify.*[Ff][Aa][Ll][Ss][Ee]
+- id: graudit-go-xss-106
+  message: Potential cross-site scripting vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 43
+    original_pattern: template\.New\(.*\.Parse\([^\)]*fmt.Sprintf\(.*%s
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: template\.New\(.*\.Parse\([^\)]*fmt.Sprintf\(.*%s
+- id: graudit-go-security-107
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 44
+    original_pattern: \.ExecuteTemplate\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...ExecuteTemplate(...)'
+- id: graudit-go-sqli-108
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 45
+    original_pattern: URL\.Query\(\).*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: URL\.Query\(\).*
+- id: graudit-go-sqli-109
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go.db
+    original_line: 46
+    original_pattern: QueryUnescape\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: QueryUnescape\(.*

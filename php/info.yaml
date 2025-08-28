@@ -1,0 +1,113 @@
+rules:
+- id: graudit-info-security-3127
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 2
+    original_pattern: phpinfo[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: phpinfo(...)
+- id: graudit-info-security-3128
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 3
+    original_pattern: phpcredits[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: phpcredits(...)
+- id: graudit-info-security-3129
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 4
+    original_pattern: php_logo_guid[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: php_logo_guid(...)
+- id: graudit-info-security-3130
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 5
+    original_pattern: php_uname[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: php_uname(...)
+- id: graudit-info-security-3131
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 6
+    original_pattern: phpversion[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: phpversion(...)
+- id: graudit-info-security-3132
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 7
+    original_pattern: zend_logo_guid[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: zend_logo_guid(...)
+- id: graudit-info-security-3133
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 8
+    original_pattern: zend_version[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: zend_version(...)
+- id: graudit-info-security-3134
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/info.db
+    original_line: 9
+    original_pattern: get_loaded_extensions[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: get_loaded_extensions(...)

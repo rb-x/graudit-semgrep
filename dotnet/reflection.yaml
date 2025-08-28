@@ -1,0 +1,15 @@
+rules:
+- id: graudit-reflection-security-3377
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/reflection.db
+    original_line: 3
+    original_pattern: Reflection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Reflection

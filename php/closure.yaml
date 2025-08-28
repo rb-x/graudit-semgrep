@@ -1,0 +1,29 @@
+rules:
+- id: graudit-closure-security-3081
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/closure.db
+    original_line: 1
+    original_pattern: Closure::bind(To)?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Closure::bind(To)?[ \t\r\n\v\f]*\(
+- id: graudit-closure-security-3082
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/closure.db
+    original_line: 2
+    original_pattern: Closure::call[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Closure::call[ \t\r\n\v\f]*\(

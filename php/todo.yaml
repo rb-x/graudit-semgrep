@@ -1,0 +1,295 @@
+rules:
+- id: graudit-todo-security-3135
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 2
+    original_pattern: header[[:space:]]*\(.*\$_(GET|POST|REQUEST|COOKIE).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: header[ \t\r\n\v\f]*\(.*\$_(GET|POST|REQUEST|COOKIE).*\)
+- id: graudit-todo-security-3136
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 3
+    original_pattern: eval[[:space:]]*\([[:space:]]*.\$.*[[:space:]]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([ \t\r\n\v\f]*.\$.*[ \t\r\n\v\f]*\)
+- id: graudit-todo-security-3137
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 4
+    original_pattern: file[[:space:]]*\(.\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file[ \t\r\n\v\f]*\(.\$.*\)
+- id: graudit-todo-security-3138
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 5
+    original_pattern: file_get_contents[[:space:]]*\(.\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file_get_contents[ \t\r\n\v\f]*\(.\$.*\)
+- id: graudit-todo-security-3139
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 6
+    original_pattern: fopen[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: fopen(...)
+- id: graudit-todo-security-3140
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 7
+    original_pattern: p?fsockopen[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: p?fsockopen[ \t\r\n\v\f]*\(.*\)
+- id: graudit-todo-security-3141
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 8
+    original_pattern: stream_context_create[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: stream_context_create(...)
+- id: graudit-todo-security-3142
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 9
+    original_pattern: fwrite
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fwrite
+- id: graudit-todo-security-3143
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 10
+    original_pattern: move_uploaded_file[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: move_uploaded_file(...)
+- id: graudit-todo-security-3144
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 11
+    original_pattern: stream_
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: stream_
+- id: graudit-todo-security-3145
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 12
+    original_pattern: create_function[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: create_function(...)
+- id: graudit-todo-security-3146
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 13
+    original_pattern: mail[[:space:]]*\(.\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mail[ \t\r\n\v\f]*\(.\$.*\)
+- id: graudit-todo-security-3147
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 14
+    original_pattern: include[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: include(...)
+- id: graudit-todo-security-3148
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 15
+    original_pattern: include_once[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: include_once(...)
+- id: graudit-todo-security-3149
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 16
+    original_pattern: preg_replace[[:space:]]*\(.\$*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preg_replace[ \t\r\n\v\f]*\(.\$*\)
+- id: graudit-todo-security-3150
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 17
+    original_pattern: preg_match[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preg_match[ \t\r\n\v\f]*\(.*
+- id: graudit-todo-security-3151
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 18
+    original_pattern: readfile[[:space:]]*\(.\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: readfile[ \t\r\n\v\f]*\(.\$.*\)
+- id: graudit-todo-security-3152
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 19
+    original_pattern: require[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: require(...)
+- id: graudit-todo-security-3153
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 20
+    original_pattern: require_once[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: require_once(...)
+- id: graudit-todo-security-3154
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 22
+    original_pattern: unserialize[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: unserialize(...)
+- id: graudit-todo-security-3155
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/todo.db
+    original_line: 23
+    original_pattern: unserialize_callback_func
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unserialize_callback_func

@@ -1,0 +1,15 @@
+rules:
+- id: graudit-ssti-security-2805
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssti.db
+    original_line: 2
+    original_pattern: <spr(ing)?:(message|theme|transform|eval|hasBindErrors|bind|nestedpath)[^\>]+\$\{param
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <spr(ing)?:(message|theme|transform|eval|hasBindErrors|bind|nestedpath)[^\>]+\$\{param

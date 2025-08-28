@@ -1,0 +1,659 @@
+rules:
+- id: graudit-perl-security-1785
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 2
+    original_pattern: exec(\s*\(|\s+).*\$.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec(\s*\(|\s+).*\$.*\)?
+- id: graudit-perl-security-1786
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 3
+    original_pattern: fork(\s*\(|\s+).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fork(\s*\(|\s+).*\)?
+- id: graudit-perl-security-1787
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 4
+    original_pattern: '`.*\$.*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$.*`'
+- id: graudit-perl-rce-1788
+  message: Potential remote code execution vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 5
+    original_pattern: system(\s*\(?|\s+)*\$.*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: system(\s*\(?|\s+)*\$.*\)?
+- id: graudit-perl-security-1789
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 6
+    original_pattern: open(\s*\(?|\s+)*\$.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: open(\s*\(?|\s+)*\$.*\)?
+- id: graudit-perl-security-1790
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 8
+    original_pattern: exec[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-perl-security-1791
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 9
+    original_pattern: exec[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-perl-security-1792
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 10
+    original_pattern: system[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-perl-security-1793
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 11
+    original_pattern: system[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-perl-security-1794
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 12
+    original_pattern: '`.*\$ARGV.*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$ARGV.*`'
+- id: graudit-perl-security-1795
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 13
+    original_pattern: '`.*\$.*->param[[:space:]]*\(.*\).*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$.*->param[ \t\r\n\v\f]*\(.*\).*`'
+- id: graudit-perl-security-1796
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 14
+    original_pattern: eval[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-perl-security-1797
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 15
+    original_pattern: eval[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-perl-security-1798
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 16
+    original_pattern: use[[:space:]]+.*\$ARGV.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: use[ \t\r\n\v\f]+.*\$ARGV.*
+- id: graudit-perl-security-1799
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 17
+    original_pattern: use[[:space:]]+.*\$.*->param[[:space:]]*\(.*\).*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: use[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\).*
+- id: graudit-perl-security-1800
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 18
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-perl-security-1801
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 19
+    original_pattern: (LIKE|like)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-perl-security-1802
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 20
+    original_pattern: (ORDER BY|order by)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER BY|order by)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-perl-security-1803
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 21
+    original_pattern: (LIMIT|limit)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-perl-security-1804
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 23
+    original_pattern: \$ARGV\[[^\]]+\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ARGV\[[^\]]+\]
+- id: graudit-perl-security-1805
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 24
+    original_pattern: \$ARGC
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ARGC
+- id: graudit-perl-security-1806
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 25
+    original_pattern: \$ENV
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$ENV
+- id: graudit-perl-security-1807
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 27
+    original_pattern: getc
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getc
+- id: graudit-perl-security-1808
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 28
+    original_pattern: readdir(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: readdir(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1809
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 29
+    original_pattern: read(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: read(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1810
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 30
+    original_pattern: sysread
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sysread
+- id: graudit-perl-security-1811
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 31
+    original_pattern: eval.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval.*\$.*
+- id: graudit-perl-security-1812
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 32
+    original_pattern: fctnl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fctnl
+- id: graudit-perl-security-1813
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 33
+    original_pattern: ioctl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ioctl
+- id: graudit-perl-security-1814
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 34
+    original_pattern: bind
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: bind
+- id: graudit-perl-security-1815
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 35
+    original_pattern: setpgrp
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setpgrp
+- id: graudit-perl-security-1816
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 36
+    original_pattern: syscall
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: syscall
+- id: graudit-perl-security-1817
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 37
+    original_pattern: connect.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: connect.*\$.*
+- id: graudit-perl-security-1818
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 38
+    original_pattern: glob(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: glob(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1819
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 39
+    original_pattern: mkdir(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mkdir(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1820
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 40
+    original_pattern: rmdir(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: rmdir(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1821
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 41
+    original_pattern: link(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: link(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1822
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 42
+    original_pattern: unlink(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unlink(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1823
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 43
+    original_pattern: chmod(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chmod(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1824
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 44
+    original_pattern: chown(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chown(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1825
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 45
+    original_pattern: chroot
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chroot
+- id: graudit-perl-security-1826
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 46
+    original_pattern: symlink
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: symlink
+- id: graudit-perl-security-1827
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 47
+    original_pattern: truncate(\s+|\s*\().*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: truncate(\s+|\s*\().*\$.*
+- id: graudit-perl-security-1828
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 48
+    original_pattern: kill.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: kill.*\$.*
+- id: graudit-perl-security-1829
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 49
+    original_pattern: umask
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: umask
+- id: graudit-perl-security-1830
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 50
+    original_pattern: ->param\s*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ->param\s*\(.*\)
+- id: graudit-perl-xss-1831
+  message: Potential cross-site scripting vulnerability detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/perl.db
+    original_line: 52
+    original_pattern: print[[:space:]]*.*\$.*->param\(?.*\)?
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]*.*\$.*->param\(?.*\)?

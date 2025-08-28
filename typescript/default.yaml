@@ -1,0 +1,141 @@
+rules:
+- id: graudit-default-sqli-2732
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 1
+    original_pattern: \.cookie[[:space:]]*\(.*\.(query|param)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.cookie[ \t\r\n\v\f]*\(.*\.(query|param)
+- id: graudit-default-security-2733
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 2
+    original_pattern: \.location\.hash\.slice[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.location\.hash\.slice[ \t\r\n\v\f]*\(
+- id: graudit-default-sqli-2734
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 3
+    original_pattern: .innerHTML[[:space:]]*=[^;]*\.(location\.hash|query|param)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: .innerHTML[ \t\r\n\v\f]*=[^;]*\.(location\.hash|query|param)
+- id: graudit-default-security-2735
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 4
+    original_pattern: require\(['"]adm-zip['"]\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require\(['"]adm-zip['"]\)
+- id: graudit-default-security-2736
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 5
+    original_pattern: \.createWriteStream[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.createWriteStream[ \t\r\n\v\f]*\(
+- id: graudit-default-security-2737
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 6
+    original_pattern: \.runIn(New|This)?Context[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.runIn(New|This)?Context[ \t\r\n\v\f]*\(
+- id: graudit-default-security-2738
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 7
+    original_pattern: \.compileFunction[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.compileFunction[ \t\r\n\v\f]*\(
+- id: graudit-default-security-2739
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 8
+    original_pattern: \._compile[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \._compile[ \t\r\n\v\f]*\(
+- id: graudit-default-security-2740
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 9
+    original_pattern: eval[[:space:]]*\([^\'\"\)]+\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\'\"\)]+\)
+- id: graudit-default-security-2741
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/default.db
+    original_line: 10
+    original_pattern: eval[[:space:]]*\([[:space:]]*\`.*\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\`.*\$\{[^\}]+\}

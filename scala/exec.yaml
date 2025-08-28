@@ -1,0 +1,29 @@
+rules:
+- id: graudit-exec-rce-3397
+  message: Potential remote code execution vulnerability detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/exec.db
+    original_line: 1
+    original_pattern: .*\=.*\!\!
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*\=.*\!\!
+- id: graudit-exec-rce-3398
+  message: Potential remote code execution vulnerability detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/exec.db
+    original_line: 2
+    original_pattern: '[a-z0-9A-Z]\.\!'
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[a-z0-9A-Z]\.\!'

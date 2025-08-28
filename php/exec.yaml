@@ -1,0 +1,169 @@
+rules:
+- id: graudit-exec-rce-3226
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 2
+    original_pattern: assert([[:space:]]*\(|[[:space:]]+[\"\'])[^\)]+\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: assert([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\'])[^\)]+\)?
+- id: graudit-exec-rce-3227
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 3
+    original_pattern: exec([[:space:]]*\(|[[:space:]]+[\"\'])[^\)]+\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\'])[^\)]+\)?
+- id: graudit-exec-rce-3228
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 4
+    original_pattern: '`[^`]*\$[^`]+`'
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`[^`]*\$[^`]+`'
+- id: graudit-exec-rce-3229
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 5
+    original_pattern: passthru([[:space:]]*\(|[[:space:]]+[\"\'])[^\)]+\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: passthru([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\'])[^\)]+\)?
+- id: graudit-exec-rce-3230
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 6
+    original_pattern: popen([[:space:]]*\(|[[:space:]]+[\"\'])[^\)]+\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: popen([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\'])[^\)]+\)?
+- id: graudit-exec-rce-3231
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 7
+    original_pattern: proc_close([[:space:]]*\(|[[:space:]]+[\"\'])[^\)]+\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_close([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\'])[^\)]+\)?
+- id: graudit-exec-rce-3232
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 8
+    original_pattern: proc_open([[:space:]]*\(|[[:space:]]+).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_open([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?
+- id: graudit-exec-rce-3233
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 9
+    original_pattern: proc_get_status([[:space:]]*\(|[[:space:]]+).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_get_status([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?
+- id: graudit-exec-rce-3234
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 10
+    original_pattern: proc_nice([[:space:]]*\(|[[:space:]]+).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_nice([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?
+- id: graudit-exec-rce-3235
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 11
+    original_pattern: proc_terminate([[:space:]]*\(|[[:space:]]+).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_terminate([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?
+- id: graudit-exec-rce-3236
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 12
+    original_pattern: shell_exec([[:space:]]*\(|[[:space:]]+).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: shell_exec([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+).*\)?
+- id: graudit-exec-rce-3237
+  message: Potential remote code execution vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/exec.db
+    original_line: 13
+    original_pattern: system([[:space:]]*\(|[[:space:]]+[\"\']).*\)?
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: system([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[\"\']).*\)?

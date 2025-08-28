@@ -1,0 +1,43 @@
+rules:
+- id: graudit-docker-security-1741
+  message: Security issue detected in docker code
+  severity: ERROR
+  languages:
+  - dockerfile
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/docker.db
+    original_line: 1
+    original_pattern: ^[[:space:]]*RUN[[:space:]]+sudo[[:space:]]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*RUN[ \t\r\n\v\f]+sudo[ \t\r\n\v\f]+
+- id: graudit-docker-security-1742
+  message: Security issue detected in docker code
+  severity: ERROR
+  languages:
+  - dockerfile
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/docker.db
+    original_line: 2
+    original_pattern: ^[[:space:]]*USER[[:space:]]+root$
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*USER[ \t\r\n\v\f]+root$
+- id: graudit-docker-security-1743
+  message: Security issue detected in docker code
+  severity: ERROR
+  languages:
+  - dockerfile
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/docker.db
+    original_line: 3
+    original_pattern: '^[[:space:]]*VOLUME[[:space:]]+/var/run/docker\.sock:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '^[ \t\r\n\v\f]*VOLUME[ \t\r\n\v\f]+/var/run/docker\.sock:'

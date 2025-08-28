@@ -1,0 +1,156 @@
+rules:
+- id: graudit-fruit-security-3337
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 1
+    original_pattern: <%=[[:space:]]*[Rr]equest\.[Qq]uery[Ss]tring\[.*%>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=[ \t\r\n\v\f]*[Rr]equest\.[Qq]uery[Ss]tring\[.*%>
+- id: graudit-fruit-security-3338
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 3
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*[\''\"][[:space:]]*\+[[:space:]]*[Rr]equest\..*'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*[\''\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[Rr]equest\..*'
+- id: graudit-fruit-security-3339
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 4
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*[\'\"][[:space:]]*\+[[:space:]]*[Rr]equest\..*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[Rr]equest\..*
+- id: graudit-fruit-security-3340
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 5
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*\+[[:space:]]*[Rr]equest\..*'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*\+[ \t\r\n\v\f]*[Rr]equest\..*'
+- id: graudit-fruit-security-3341
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 6
+    original_pattern: (LIKE|like)[[:space:]]+[^\;]+\+[[:space:]]*[Rr]equest\..*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[^\;]+\+[ \t\r\n\v\f]*[Rr]equest\..*
+- id: graudit-fruit-security-3342
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 7
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\+[[:space:]]*[Rr]equest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\+[ \t\r\n\v\f]*[Rr]equest
+- id: graudit-fruit-security-3343
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 8
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9]+,[[:space:]]*[Rr]equest\..*|[Rr]request\..*)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9]+,[ \t\r\n\v\f]*[Rr]equest\..*|[Rr]request\..*)
+- id: graudit-fruit-security-3344
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 9
+    original_pattern: Process.Start[[:space:]]*\(.*\+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Process.Start[ \t\r\n\v\f]*\(.*\+
+- id: graudit-fruit-security-3345
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 10
+    original_pattern: \.Arguments[[:space:]]*=([^;\)]*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+|[^;\)]*[^\'\"]+[[:space:]]*\+[[:space:]]*[\'\"])
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Arguments[ \t\r\n\v\f]*=([^;\)]*[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+|[^;\)]*[^\'\"]+[ \t\r\n\v\f]*\+[
+      \t\r\n\v\f]*[\'\"])
+- id: graudit-fruit-security-3346
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 11
+    original_pattern: \.SelectNodes[[:space:]]*\(.*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.SelectNodes[ \t\r\n\v\f]*\(.*[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-security-3347
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/fruit.db
+    original_line: 12
+    original_pattern: ReadAllBytes[[:space:]]*\(.*[Rr]equest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ReadAllBytes[ \t\r\n\v\f]*\(.*[Rr]equest

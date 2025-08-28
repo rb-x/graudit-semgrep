@@ -1,0 +1,253 @@
+rules:
+- id: graudit-os-security-2443
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 1
+    original_pattern: (put|del|get)Env[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (put|del|get)Env[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2444
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 2
+    original_pattern: getConfigDir[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getConfigDir[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2445
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 3
+    original_pattern: getTempDir[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getTempDir[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2446
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 4
+    original_pattern: quoteShell(Windows|Posix|Command)?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: quoteShell(Windows|Posix|Command)?[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2447
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 5
+    original_pattern: (fileExists|existsFile)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (fileExists|existsFile)[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2448
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 6
+    original_pattern: (dirExists|existsDir)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (dirExists|existsDir)[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2449
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 7
+    original_pattern: findExe[[:space:]]\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: findExe[ \t\r\n\v\f]\(
+- id: graudit-os-security-2450
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 8
+    original_pattern: getCurrentCompilerExe[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getCurrentCompilerExe[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2451
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 9
+    original_pattern: copy(File|Dir)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: copy(File|Dir)[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2452
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 10
+    original_pattern: (tryRe|re)?move(File|Dir)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (tryRe|re)?move(File|Dir)[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2453
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 11
+    original_pattern: (existsOr)?createDir[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (existsOr)?createDir[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2454
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 12
+    original_pattern: create(Sym|Hard)link[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: create(Sym|Hard)link[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2455
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 13
+    original_pattern: execShellCmd[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execShellCmd[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2456
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 14
+    original_pattern: parseCmdLine[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: parseCmdLine[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2457
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 15
+    original_pattern: param(Count|Str)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: param(Count|Str)[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2458
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 16
+    original_pattern: commandLineParams[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: commandLineParams[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2459
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 17
+    original_pattern: getAppFilename[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getAppFilename[ \t\r\n\v\f]*\(
+- id: graudit-os-security-2460
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/os.db
+    original_line: 18
+    original_pattern: walk(Pattern|Files|Dir|Dirs|DirRec)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: walk(Pattern|Files|Dir|Dirs|DirRec)

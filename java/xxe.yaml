@@ -1,0 +1,225 @@
+rules:
+- id: graudit-xxe-xxe-2806
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 1
+    original_pattern: SAXParserFactory
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: SAXParserFactory
+- id: graudit-xxe-xxe-2807
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 2
+    original_pattern: DOM4J
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: DOM4J
+- id: graudit-xxe-xxe-2808
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 3
+    original_pattern: DocumentBuilderFactory
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: DocumentBuilderFactory
+- id: graudit-xxe-xxe-2809
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 4
+    original_pattern: XMLInputFactory
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: XMLInputFactory
+- id: graudit-xxe-xxe-2810
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 5
+    original_pattern: TransformerFactory
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: TransformerFactory
+- id: graudit-xxe-xxe-2811
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 6
+    original_pattern: javax.xml.validation.Validator
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: javax.xml.validation.Validator
+- id: graudit-xxe-xxe-2812
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 7
+    original_pattern: SchemaFactory
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: SchemaFactory
+- id: graudit-xxe-xxe-2813
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 8
+    original_pattern: SAXTransformerFactory
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: SAXTransformerFactory
+- id: graudit-xxe-xxe-2814
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 9
+    original_pattern: XMLReader
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: XMLReader
+- id: graudit-xxe-xxe-2815
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 10
+    original_pattern: SAXBuilder
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: SAXBuilder
+- id: graudit-xxe-xxe-2816
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 11
+    original_pattern: SAXReader
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: SAXReader
+- id: graudit-xxe-xxe-2817
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 12
+    original_pattern: javax.xml.bind.Unmarshaller
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: javax.xml.bind.Unmarshaller
+- id: graudit-xxe-xxe-2818
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 13
+    original_pattern: XPathExpression
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: XPathExpression
+- id: graudit-xxe-xxe-2819
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 14
+    original_pattern: DOMSource
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: DOMSource
+- id: graudit-xxe-xxe-2820
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 15
+    original_pattern: StAXSource
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: StAXSource
+- id: graudit-xxe-xxe-2821
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/xxe.db
+    original_line: 16
+    original_pattern: \.getDocument[[:space:]]*\(
+    vulnerability_type: xxe
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getDocument[ \t\r\n\v\f]*\(

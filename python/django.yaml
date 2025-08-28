@@ -1,0 +1,15 @@
+rules:
+- id: graudit-django-security-2551
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/django.db
+    original_line: 1
+    original_pattern: csrf[\._]exempt
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: csrf[\._]exempt

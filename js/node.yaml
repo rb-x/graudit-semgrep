@@ -1,0 +1,169 @@
+rules:
+- id: graudit-node-security-2653
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 1
+    original_pattern: \.IncomingForm\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...IncomingForm(...)'
+- id: graudit-node-security-2654
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 2
+    original_pattern: \.parse\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...parse(...)'
+- id: graudit-node-security-2655
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 3
+    original_pattern: \.readFile\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...readFile(...)'
+- id: graudit-node-security-2656
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 4
+    original_pattern: \.appendFile\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...appendFile(...)'
+- id: graudit-node-security-2657
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 5
+    original_pattern: \.writeFile\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...writeFile(...)'
+- id: graudit-node-security-2658
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 6
+    original_pattern: \.open\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...open(...)'
+- id: graudit-node-security-2659
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 7
+    original_pattern: \.unlink\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...unlink(...)'
+- id: graudit-node-security-2660
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 8
+    original_pattern: \.rename\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...rename(...)'
+- id: graudit-node-security-2661
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 9
+    original_pattern: \.createReadStream\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createReadStream(...)'
+- id: graudit-node-security-2662
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 10
+    original_pattern: \.createServer\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createServer(...)'
+- id: graudit-node-security-2663
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 11
+    original_pattern: \.createTransport\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createTransport(...)'
+- id: graudit-node-security-2664
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/node.db
+    original_line: 12
+    original_pattern: \.sendMail\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...sendMail(...)'

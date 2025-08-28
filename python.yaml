@@ -1,0 +1,1303 @@
+rules:
+- id: graudit-python-security-110
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 1
+    original_pattern: csrf[\._]exempt
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: csrf[\._]exempt
+- id: graudit-python-security-111
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 2
+    original_pattern: \.NamedTemporaryFile\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...NamedTemporaryFile(...)'
+- id: graudit-python-security-112
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 3
+    original_pattern: \.execute[[:space:]]*\([\"\'].*%.*[\"\'][[:space:]]*%.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execute[ \t\r\n\v\f]*\([\"\'].*%.*[\"\'][ \t\r\n\v\f]*%.*\)
+- id: graudit-python-security-113
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 4
+    original_pattern: autoescape[[:space:]]*=[[:space:]]*[Ff][Aa][Ll][Ss][Ee]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: autoescape[ \t\r\n\v\f]*=[ \t\r\n\v\f]*[Ff][Aa][Ll][Ss][Ee]
+- id: graudit-python-security-114
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 5
+    original_pattern: '[Vv][Ee][Rr][Ii][Ff][Yy]_([Ee][Xx][Pp]|[Ss][Ii][Gg][Nn][Aa][Tt][Uu][Rr][Ee])[^:]*:.?False'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Vv][Ee][Rr][Ii][Ff][Yy]_([Ee][Xx][Pp]|[Ss][Ii][Gg][Nn][Aa][Tt][Uu][Rr][Ee])[^:]*:.?False'
+- id: graudit-python-security-115
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 6
+    original_pattern: '[Aa]lgorithms?[[:space:]]*=[[:space:]]*\[?[[:space:]]*["'']none["'']'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa]lgorithms?[ \t\r\n\v\f]*=[ \t\r\n\v\f]*\[?[ \t\r\n\v\f]*["'']none["'']'
+- id: graudit-python-security-116
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 7
+    original_pattern: \.insert(_one|_many)?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.insert(_one|_many)?[ \t\r\n\v\f]*\(
+- id: graudit-python-security-117
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 8
+    original_pattern: \.find(_one|_many)?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.find(_one|_many)?[ \t\r\n\v\f]*\(
+- id: graudit-python-security-118
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 9
+    original_pattern: \.replace(_one|_many)?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.replace(_one|_many)?[ \t\r\n\v\f]*\(
+- id: graudit-python-security-119
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 10
+    original_pattern: \.drop_database[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.drop_database[ \t\r\n\v\f]*\(
+- id: graudit-python-security-120
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 11
+    original_pattern: \.create_index[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_index[ \t\r\n\v\f]*\(
+- id: graudit-python-security-121
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 12
+    original_pattern: \.remove[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.remove[ \t\r\n\v\f]*\(
+- id: graudit-python-security-122
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 13
+    original_pattern: access[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: access[ \t\r\n\v\f]*\(
+- id: graudit-python-security-123
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 14
+    original_pattern: assert[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: assert[ \t\r\n\v\f]*\(
+- id: graudit-python-security-124
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 15
+    original_pattern: mkfifo
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mkfifo
+- id: graudit-python-security-125
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 16
+    original_pattern: pathconf
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: pathconf
+- id: graudit-python-security-126
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 17
+    original_pattern: listdir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: listdir
+- id: graudit-python-security-127
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 18
+    original_pattern: open[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: open[ \t\r\n\v\f]*\(
+- id: graudit-python-security-128
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 19
+    original_pattern: lstat
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: lstat
+- id: graudit-python-security-129
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 20
+    original_pattern: stat[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: stat[ \t\r\n\v\f]*\(
+- id: graudit-python-security-130
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 21
+    original_pattern: chmod[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chmod[ \t\r\n\v\f]*\(
+- id: graudit-python-security-131
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 22
+    original_pattern: chown[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: chown[ \t\r\n\v\f]*\(
+- id: graudit-python-security-132
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 23
+    original_pattern: rename[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: rename[ \t\r\n\v\f]*\(
+- id: graudit-python-security-133
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 24
+    original_pattern: mkdir[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: mkdir[ \t\r\n\v\f]*\(
+- id: graudit-python-security-134
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 25
+    original_pattern: rmdir
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: rmdir
+- id: graudit-python-security-135
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 26
+    original_pattern: remove[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: remove[ \t\r\n\v\f]*\(
+- id: graudit-python-security-136
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 27
+    original_pattern: \.unlink[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.unlink[ \t\r\n\v\f]*\(
+- id: graudit-python-security-137
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 28
+    original_pattern: link[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: link[ \t\r\n\v\f]*\(
+- id: graudit-python-security-138
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 29
+    original_pattern: execv[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execv[ \t\r\n\v\f]*\(
+- id: graudit-python-security-139
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 30
+    original_pattern: execve[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execve[ \t\r\n\v\f]*\(
+- id: graudit-python-security-140
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 31
+    original_pattern: execl[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execl[ \t\r\n\v\f]*\(
+- id: graudit-python-security-141
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 32
+    original_pattern: execlp[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execlp[ \t\r\n\v\f]*\(
+- id: graudit-python-security-142
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 33
+    original_pattern: execle[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execle[ \t\r\n\v\f]*\(
+- id: graudit-python-security-143
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 34
+    original_pattern: execvp[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execvp[ \t\r\n\v\f]*\(
+- id: graudit-python-security-144
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 35
+    original_pattern: \.system[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.system[ \t\r\n\v\f]*\(.*\)
+- id: graudit-python-security-145
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 36
+    original_pattern: '[Pp]open[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Pp]open[ \t\r\n\v\f]*\('
+- id: graudit-python-security-146
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 37
+    original_pattern: openpty[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: openpty[ \t\r\n\v\f]*\(
+- id: graudit-python-security-147
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 38
+    original_pattern: '[Pp][Ii][Pp][Ee][[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Pp][Ii][Pp][Ee][ \t\r\n\v\f]*\('
+- id: graudit-python-security-148
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 39
+    original_pattern: pipes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: pipes
+- id: graudit-python-security-149
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 40
+    original_pattern: exec[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(
+- id: graudit-python-security-150
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 41
+    original_pattern: spawn
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: spawn
+- id: graudit-python-security-151
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 42
+    original_pattern: shell
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shell
+- id: graudit-python-security-152
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 43
+    original_pattern: subprocess
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: subprocess
+- id: graudit-python-security-153
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 44
+    original_pattern: execfile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execfile
+- id: graudit-python-security-154
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 45
+    original_pattern: eval[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(
+- id: graudit-python-security-155
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 46
+    original_pattern: input[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: input[ \t\r\n\v\f]*\(
+- id: graudit-python-security-156
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 47
+    original_pattern: compile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: compile
+- id: graudit-python-security-157
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 48
+    original_pattern: tmpfile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: tmpfile
+- id: graudit-python-security-158
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 49
+    original_pattern: tmpnam
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: tmpnam
+- id: graudit-python-security-159
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 50
+    original_pattern: getlogin
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getlogin
+- id: graudit-python-security-160
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 51
+    original_pattern: ttyname
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ttyname
+- id: graudit-python-security-161
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 52
+    original_pattern: raw_input
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: raw_input
+- id: graudit-python-security-162
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 53
+    original_pattern: read[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: read[ \t\r\n\v\f]*\(
+- id: graudit-python-security-163
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 54
+    original_pattern: recvfrom
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: recvfrom
+- id: graudit-python-security-164
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 55
+    original_pattern: recv
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: recv
+- id: graudit-python-security-165
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 56
+    original_pattern: signal
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: signal
+- id: graudit-python-security-166
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 57
+    original_pattern: fork[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fork[ \t\r\n\v\f]*\(
+- id: graudit-python-security-167
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 58
+    original_pattern: '[Bb]astion'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Bb]astion'
+- id: graudit-python-security-168
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 59
+    original_pattern: '[Rr][Ee]xec'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Rr][Ee]xec'
+- id: graudit-python-security-169
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 60
+    original_pattern: r_eval
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: r_eval
+- id: graudit-python-security-170
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 61
+    original_pattern: r_execfile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: r_execfile
+- id: graudit-python-security-171
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 62
+    original_pattern: r_exec
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: r_exec
+- id: graudit-python-security-172
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 63
+    original_pattern: '[[:space:]]+commands'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]+commands'
+- id: graudit-python-security-173
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 64
+    original_pattern: '[[:space:]]+input'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]+input'
+- id: graudit-python-security-174
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 65
+    original_pattern: pickle
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: pickle
+- id: graudit-python-security-175
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 66
+    original_pattern: c[Pp]ickle
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: c[Pp]ickle
+- id: graudit-python-security-176
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 67
+    original_pattern: shell[[:space:]]*=[[:space:]]*[Ff]alse
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shell[ \t\r\n\v\f]*=[ \t\r\n\v\f]*[Ff]alse
+- id: graudit-python-security-177
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 68
+    original_pattern: Cookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Cookie
+- id: graudit-python-security-178
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 69
+    original_pattern: SmartCookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SmartCookie
+- id: graudit-python-security-179
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 70
+    original_pattern: SerialParser
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SerialParser
+- id: graudit-python-security-180
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 71
+    original_pattern: multiprocessing
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: multiprocessing
+- id: graudit-python-security-181
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 72
+    original_pattern: shelve
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shelve
+- id: graudit-python-security-182
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 74
+    original_pattern: tarfile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: tarfile
+- id: graudit-python-security-183
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 75
+    original_pattern: zipfile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: zipfile
+- id: graudit-python-security-184
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 76
+    original_pattern: '[[:space:]]+ast'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]+ast'
+- id: graudit-python-security-185
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 77
+    original_pattern: '[[:space:]]+parser'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]+parser'
+- id: graudit-python-security-186
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 78
+    original_pattern: '[[:space:]]+compiler'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]+compiler'
+- id: graudit-python-security-187
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 79
+    original_pattern: yaml
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: yaml
+- id: graudit-python-security-188
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 80
+    original_pattern: urllib3.disable_warnings
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: urllib3.disable_warnings
+- id: graudit-python-security-189
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 81
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=[[:space:]]*\{\}'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\{\}'
+- id: graudit-python-security-190
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 82
+    original_pattern: '[Aa][Nn][Dd][[:space:]]+.*=[[:space:]]*\{\}'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa][Nn][Dd][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\{\}'
+- id: graudit-python-security-191
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 83
+    original_pattern: \.filter[[:space:]]*\([[:space:]]*text[[:space:]]*\([^\)]+%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.filter[ \t\r\n\v\f]*\([ \t\r\n\v\f]*text[ \t\r\n\v\f]*\([^\)]+%s
+- id: graudit-python-security-192
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 84
+    original_pattern: \.create_function[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_function[ \t\r\n\v\f]*\(
+- id: graudit-python-security-193
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 85
+    original_pattern: \.create_aggregate[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_aggregate[ \t\r\n\v\f]*\(
+- id: graudit-python-security-194
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 86
+    original_pattern: \.create_collation[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_collation[ \t\r\n\v\f]*\(
+- id: graudit-python-security-195
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 87
+    original_pattern: \.enable_load_extension[[:space:]]*\([[:space:]]*True
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.enable_load_extension[ \t\r\n\v\f]*\([ \t\r\n\v\f]*True
+- id: graudit-python-security-196
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 88
+    original_pattern: \.execute(many|script)?[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execute(many|script)?[ \t\r\n\v\f]*\(
+- id: graudit-python-security-197
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 89
+    original_pattern: \.iterdump[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.iterdump[ \t\r\n\v\f]*\(
+- id: graudit-python-security-198
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 90
+    original_pattern: \.load_extension[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.load_extension[ \t\r\n\v\f]*\(
+- id: graudit-python-security-199
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 91
+    original_pattern: \.set_authorizer[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.set_authorizer[ \t\r\n\v\f]*\(
+- id: graudit-python-security-200
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 92
+    original_pattern: \.set_progress_handler[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.set_progress_handler[ \t\r\n\v\f]*\(
+- id: graudit-python-security-201
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 93
+    original_pattern: \.startswith\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...startswith(...)'
+- id: graudit-python-security-202
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python.db
+    original_line: 94
+    original_pattern: \.urlopen\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...urlopen(...)'

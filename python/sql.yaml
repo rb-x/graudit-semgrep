@@ -1,0 +1,169 @@
+rules:
+- id: graudit-sql-sqli-2539
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 1
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=[[:space:]]*\{\}'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\{\}'
+- id: graudit-sql-sqli-2540
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 2
+    original_pattern: '[Aa][Nn][Dd][[:space:]]+.*=[[:space:]]*\{\}'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa][Nn][Dd][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\{\}'
+- id: graudit-sql-sqli-2541
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 3
+    original_pattern: \.filter[[:space:]]*\([[:space:]]*text[[:space:]]*\([^\)]+%s
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.filter[ \t\r\n\v\f]*\([ \t\r\n\v\f]*text[ \t\r\n\v\f]*\([^\)]+%s
+- id: graudit-sql-sqli-2542
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 4
+    original_pattern: \.create_function[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_function[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2543
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 5
+    original_pattern: \.create_aggregate[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_aggregate[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2544
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 6
+    original_pattern: \.create_collation[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_collation[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2545
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 7
+    original_pattern: \.enable_load_extension[[:space:]]*\([[:space:]]*True
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.enable_load_extension[ \t\r\n\v\f]*\([ \t\r\n\v\f]*True
+- id: graudit-sql-sqli-2546
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 8
+    original_pattern: \.execute(many|script)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execute(many|script)?[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2547
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 9
+    original_pattern: \.iterdump[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.iterdump[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2548
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 10
+    original_pattern: \.load_extension[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.load_extension[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2549
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 11
+    original_pattern: \.set_authorizer[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.set_authorizer[ \t\r\n\v\f]*\(
+- id: graudit-sql-sqli-2550
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/sql.db
+    original_line: 12
+    original_pattern: \.set_progress_handler[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.set_progress_handler[ \t\r\n\v\f]*\(

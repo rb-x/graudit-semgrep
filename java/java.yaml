@@ -1,0 +1,687 @@
+rules:
+- id: graudit-java-security-2860
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 1
+    original_pattern: AccessController
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: AccessController
+- id: graudit-java-security-2861
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 2
+    original_pattern: addHeader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: addHeader
+- id: graudit-java-security-2862
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 3
+    original_pattern: CallableStatement
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CallableStatement
+- id: graudit-java-security-2863
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 4
+    original_pattern: Cipher
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Cipher
+- id: graudit-java-security-2864
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 5
+    original_pattern: controller
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: controller
+- id: graudit-java-security-2865
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 6
+    original_pattern: createRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: createRequest
+- id: graudit-java-security-2866
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 7
+    original_pattern: doPrivileged
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: doPrivileged
+- id: graudit-java-security-2867
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 8
+    original_pattern: exec[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(
+- id: graudit-java-sqli-2868
+  message: Potential SQL injection vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 9
+    original_pattern: executeQuery[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeQuery[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2869
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 10
+    original_pattern: executeUpdate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: executeUpdate
+- id: graudit-java-security-2870
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 11
+    original_pattern: \.getHeader[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getHeader[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2871
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 12
+    original_pattern: \.getParameter[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getParameter[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2872
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 13
+    original_pattern: \.getProperty[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getProperty[ \t\r\n\v\f]*\(
+- id: graudit-java-sqli-2873
+  message: Potential SQL injection vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 14
+    original_pattern: \.getQueryString[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getQueryString[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2874
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 15
+    original_pattern: \.getSession[[:space:]]\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getSession[ \t\r\n\v\f]\(
+- id: graudit-java-security-2875
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 16
+    original_pattern: \.getRequestedSessionId[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getRequestedSessionId[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2876
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 17
+    original_pattern: \.getServerName[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getServerName[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2877
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 18
+    original_pattern: HTTPCookie
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HTTPCookie
+- id: graudit-java-security-2878
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 19
+    original_pattern: HttpServletRequest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HttpServletRequest
+- id: graudit-java-security-2879
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 20
+    original_pattern: HttpServletResponse
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HttpServletResponse
+- id: graudit-java-security-2880
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 21
+    original_pattern: HttpsURLConnection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: HttpsURLConnection
+- id: graudit-java-security-2881
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 22
+    original_pattern: invalidate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: invalidate
+- id: graudit-java-security-2882
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 23
+    original_pattern: IS_SUPPORTING_EXTERNAL_ENTITIES
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: IS_SUPPORTING_EXTERNAL_ENTITIES
+- id: graudit-java-security-2883
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 24
+    original_pattern: KeyManagerFactory
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: KeyManagerFactory
+- id: graudit-java-security-2884
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 25
+    original_pattern: PreparedStatement
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: PreparedStatement
+- id: graudit-java-security-2885
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 26
+    original_pattern: \.PathParam[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.PathParam[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2886
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 27
+    original_pattern: SecurityException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityException
+- id: graudit-java-security-2887
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 28
+    original_pattern: SecurityManager
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecurityManager
+- id: graudit-java-security-2888
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 29
+    original_pattern: sendRedirect
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sendRedirect
+- id: graudit-java-security-2889
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 30
+    original_pattern: setAllowFileAccess
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setAllowFileAccess
+- id: graudit-java-security-2890
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 31
+    original_pattern: setHeader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setHeader
+- id: graudit-java-security-2891
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 32
+    original_pattern: setJavaScriptEnabled
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setJavaScriptEnabled
+- id: graudit-java-security-2892
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 33
+    original_pattern: setPluginState
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setPluginState
+- id: graudit-java-security-2893
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 34
+    original_pattern: setStatus
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: setStatus
+- id: graudit-java-ssl-2894
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 35
+    original_pattern: SSLContext
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: SSLContext
+- id: graudit-java-ssl-2895
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 36
+    original_pattern: SSLSocketFactory
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: SSLSocketFactory
+- id: graudit-java-security-2896
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 37
+    original_pattern: Statement
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Statement
+- id: graudit-java-security-2897
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 38
+    original_pattern: SUPPORT_DTD
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SUPPORT_DTD
+- id: graudit-java-security-2898
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 39
+    original_pattern: suppressAccessChecks
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: suppressAccessChecks
+- id: graudit-java-security-2899
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 40
+    original_pattern: TrustManager
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: TrustManager
+- id: graudit-java-security-2900
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 41
+    original_pattern: XMLReader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: XMLReader
+- id: graudit-java-security-2901
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 42
+    original_pattern: ObjectInputStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ObjectInputStream
+- id: graudit-java-security-2902
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 43
+    original_pattern: readObject[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: readObject[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2903
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 44
+    original_pattern: resolveClass[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: resolveClass[ \t\r\n\v\f]*\(
+- id: graudit-java-security-2904
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 45
+    original_pattern: \.createValueExpression[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.createValueExpression[ \t\r\n\v\f]*\(
+- id: graudit-java-xss-2905
+  message: Potential cross-site scripting vulnerability detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 46
+    original_pattern: printStackTrace[[:space:]]\(
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: printStackTrace[ \t\r\n\v\f]\(
+- id: graudit-java-security-2906
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 47
+    original_pattern: SecretKeySpec
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SecretKeySpec
+- id: graudit-java-security-2907
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 48
+    original_pattern: \.csrf\(\)\.disable\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...csrf(...)'
+- id: graudit-java-security-2908
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/java.db
+    original_line: 49
+    original_pattern: new[[:space:]]+URL[[:space:]]*\(.*\)\.(open(Stream|Connection)|getContent)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]+URL[ \t\r\n\v\f]*\(.*\)\.(open(Stream|Connection)|getContent)

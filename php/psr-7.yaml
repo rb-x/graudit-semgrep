@@ -1,0 +1,547 @@
+rules:
+- id: graudit-psr-7-security-2969
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 2
+    original_pattern: (::|\-\>)getAttribute[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getAttribute[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2970
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 3
+    original_pattern: (::|\-\>)getAttributes[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getAttributes[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2971
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 4
+    original_pattern: (::|\-\>)getAuthority[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getAuthority[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2972
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 5
+    original_pattern: (::|\-\>)getBody[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getBody[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2973
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 6
+    original_pattern: (::|\-\>)getClientFilename[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getClientFilename[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2974
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 7
+    original_pattern: (::|\-\>)getClientMediaType[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getClientMediaType[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2975
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 8
+    original_pattern: (::|\-\>)getCookieParams[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getCookieParams[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2976
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 9
+    original_pattern: (::|\-\>)getHeaderLine[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getHeaderLine[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2977
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 10
+    original_pattern: (::|\-\>)getHeader[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getHeader[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2978
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 11
+    original_pattern: (::|\-\>)getHeaders[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getHeaders[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2979
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 12
+    original_pattern: (::|\-\>)getHost[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getHost[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2980
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 13
+    original_pattern: (::|\-\>)getMethod[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getMethod[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2981
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 14
+    original_pattern: (::|\-\>)getParsedBody[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getParsedBody[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2982
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 15
+    original_pattern: (::|\-\>)getPath[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getPath[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-sqli-2983
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 16
+    original_pattern: (::|\-\>)getQueryParams[[:space:]]*\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getQueryParams[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-sqli-2984
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 17
+    original_pattern: (::|\-\>)getQuery[[:space:]]*\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getQuery[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2985
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 18
+    original_pattern: (::|\-\>)getRequestTarget[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getRequestTarget[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2986
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 19
+    original_pattern: (::|\-\>)getScheme[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getScheme[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2987
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 20
+    original_pattern: (::|\-\>)getServerParams[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getServerParams[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2988
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 21
+    original_pattern: (::|\-\>)getUploadedFiles[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getUploadedFiles[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2989
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 22
+    original_pattern: (::|\-\>)getUri[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getUri[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2990
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 23
+    original_pattern: (::|\-\>)getUserInfo[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)getUserInfo[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2991
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 24
+    original_pattern: (::|\-\>)hasHeader[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)hasHeader[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2992
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 25
+    original_pattern: (::|\-\>)moveTo[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)moveTo[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2993
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 26
+    original_pattern: (::|\-\>)withAddedHeader[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withAddedHeader[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2994
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 27
+    original_pattern: (::|\-\>)withAttribute[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withAttribute[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2995
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 28
+    original_pattern: (::|\-\>)withBody[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withBody[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2996
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 29
+    original_pattern: (::|\-\>)withCookieParams[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withCookieParams[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2997
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 30
+    original_pattern: (::|\-\>)withHeader[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withHeader[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2998
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 31
+    original_pattern: (::|\-\>)withHost[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withHost[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-2999
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 32
+    original_pattern: (::|\-\>)withMethod[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withMethod[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-3000
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 33
+    original_pattern: (::|\-\>)withParsedBody[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withParsedBody[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-3001
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 34
+    original_pattern: (::|\-\>)withPath[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withPath[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-sqli-3002
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 35
+    original_pattern: (::|\-\>)withQueryParams[[:space:]]*\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withQueryParams[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-sqli-3003
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 36
+    original_pattern: (::|\-\>)withQuery[[:space:]]*\(.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withQuery[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-3004
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 37
+    original_pattern: (::|\-\>)withRequestTarget[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withRequestTarget[ \t\r\n\v\f]*\(
+- id: graudit-psr-7-security-3005
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 38
+    original_pattern: (::|\-\>)withUploadedFiles[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withUploadedFiles[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-3006
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 39
+    original_pattern: (::|\-\>)withUri[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withUri[ \t\r\n\v\f]*\(.*
+- id: graudit-psr-7-security-3007
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/psr-7.db
+    original_line: 40
+    original_pattern: (::|\-\>)withUserInfo[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (::|\-\>)withUserInfo[ \t\r\n\v\f]*\(.*

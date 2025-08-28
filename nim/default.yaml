@@ -1,0 +1,57 @@
+rules:
+- id: graudit-default-security-2426
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/default.db
+    original_line: 1
+    original_pattern: asm[[:space:]]+['"]['"]['"]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: asm[ \t\r\n\v\f]+['"]['"]['"]
+- id: graudit-default-security-2427
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/default.db
+    original_line: 2
+    original_pattern: unsafeAddr([[:space:]]+|[[:space:]]*\()
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unsafeAddr([ \t\r\n\v\f]+|[ \t\r\n\v\f]*\()
+- id: graudit-default-security-2428
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/default.db
+    original_line: 3
+    original_pattern: addr[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: addr[ \t\r\n\v\f]*\(
+- id: graudit-default-security-2429
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/default.db
+    original_line: 4
+    original_pattern: fmt[[:space:]]*\([[:space:]]*['"][Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*\{[a-zA-Z0-9]+\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fmt[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*\{[a-zA-Z0-9]+\]

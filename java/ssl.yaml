@@ -1,0 +1,113 @@
+rules:
+- id: graudit-ssl-ssl-2839
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 1
+    original_pattern: A[Ll][Ll][Oo][Ww]_?A[Ll][Ll]_?H[Oo][Ss][Tt][Nn][Aa][Mm][Ee]_?V[Ee][Rr][Ii][Ff][Ii][Ee][Rr]
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: A[Ll][Ll][Oo][Ww]_?A[Ll][Ll]_?H[Oo][Ss][Tt][Nn][Aa][Mm][Ee]_?V[Ee][Rr][Ii][Ff][Ii][Ee][Rr]
+- id: graudit-ssl-ssl-2840
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 2
+    original_pattern: SSLSocketFactory
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: SSLSocketFactory
+- id: graudit-ssl-ssl-2841
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 3
+    original_pattern: is[Tt]rusted
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: is[Tt]rusted
+- id: graudit-ssl-ssl-2842
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 4
+    original_pattern: trustmanager
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: trustmanager
+- id: graudit-ssl-ssl-2843
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 5
+    original_pattern: checkClientTrusted[[:space:]]*\(
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: checkClientTrusted[ \t\r\n\v\f]*\(
+- id: graudit-ssl-ssl-2844
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 6
+    original_pattern: checkServerTrusted[[:space:]]*\(
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: checkServerTrusted[ \t\r\n\v\f]*\(
+- id: graudit-ssl-ssl-2845
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 7
+    original_pattern: getAcceptedIssuers[[:space:]]*\(
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: getAcceptedIssuers[ \t\r\n\v\f]*\(
+- id: graudit-ssl-ssl-2846
+  message: SSL/TLS security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/ssl.db
+    original_line: 8
+    original_pattern: public[[:space:]]+boolean[[:space:]]+verify
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: public[ \t\r\n\v\f]+boolean[ \t\r\n\v\f]+verify

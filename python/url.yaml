@@ -1,0 +1,15 @@
+rules:
+- id: graudit-url-security-2529
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/url.db
+    original_line: 1
+    original_pattern: \.urlopen\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...urlopen(...)'

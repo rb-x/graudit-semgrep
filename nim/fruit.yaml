@@ -1,0 +1,43 @@
+rules:
+- id: graudit-fruit-security-2430
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/fruit.db
+    original_line: 1
+    original_pattern: asm[[:space:]]+[\'\"].*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: asm[ \t\r\n\v\f]+[\'\"].*
+- id: graudit-fruit-security-2431
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/fruit.db
+    original_line: 2
+    original_pattern: unsafeAddr
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unsafeAddr
+- id: graudit-fruit-security-2432
+  message: Security issue detected in nim code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/nim/fruit.db
+    original_line: 3
+    original_pattern: execShellCmd[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execShellCmd[ \t\r\n\v\f]*\(

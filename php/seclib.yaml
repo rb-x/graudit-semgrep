@@ -1,0 +1,43 @@
+rules:
+- id: graudit-seclib-security-3223
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/seclib.db
+    original_line: 1
+    original_pattern: \-\>setPassword[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \-\>setPassword[ \t\r\n\v\f]*\(
+- id: graudit-seclib-security-3224
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/seclib.db
+    original_line: 2
+    original_pattern: \-\>loadKey[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \-\>loadKey[ \t\r\n\v\f]*\(
+- id: graudit-seclib-security-3225
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/seclib.db
+    original_line: 3
+    original_pattern: \-\>login[[:space:]]*\([^\,]+\,[^\,]+\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \-\>login[ \t\r\n\v\f]*\([^\,]+\,[^\,]+\)

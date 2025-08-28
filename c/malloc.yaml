@@ -1,0 +1,15 @@
+rules:
+- id: graudit-malloc-security-3745
+  message: Security issue detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/c/malloc.db
+    original_line: 1
+    original_pattern: malloc[[:space:]]*\(strlen[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: malloc[ \t\r\n\v\f]*\(strlen[ \t\r\n\v\f]*\(.*\)

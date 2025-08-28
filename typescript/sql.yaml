@@ -1,0 +1,71 @@
+rules:
+- id: graudit-sql-sqli-2755
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/sql.db
+    original_line: 1
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*[\'\"][[:space:]]*\+.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*[\'\"][ \t\r\n\v\f]*\+.*
+- id: graudit-sql-sqli-2756
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/sql.db
+    original_line: 2
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*\+.*'
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*\+.*'
+- id: graudit-sql-sqli-2757
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/sql.db
+    original_line: 3
+    original_pattern: (LIKE|like)[[:space:]]+[^\;]+\+.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[^\;]+\+.*
+- id: graudit-sql-sqli-2758
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/sql.db
+    original_line: 4
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\+.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\+.*
+- id: graudit-sql-sqli-2759
+  message: Potential SQL injection vulnerability detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/sql.db
+    original_line: 5
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9]+,[[:space:]]*.*)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9]+,[ \t\r\n\v\f]*.*)

@@ -1,0 +1,673 @@
+rules:
+- id: graudit-ruby-security-1693
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 1
+    original_pattern: (Marshal|[Yy][Aa][Mm][Ll])\.load[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (Marshal|[Yy][Aa][Mm][Ll])\.load[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1694
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 2
+    original_pattern: \.instance_eval.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.instance_eval.*
+- id: graudit-ruby-rce-1695
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 3
+    original_pattern: eval([[:space:]]*\(|[[:space:]]+[^\(])
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[^\(])
+- id: graudit-ruby-security-1696
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 4
+    original_pattern: spawn([[:space:]]*\(|[[:space:]]+[^\(])
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: spawn([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[^\(])
+- id: graudit-ruby-rce-1697
+  message: Potential remote code execution vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 5
+    original_pattern: system([[:space:]]*\(|[[:space:]]+").*\#\{[^\}]+\}
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: system([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+").*\#\{[^\}]+\}
+- id: graudit-ruby-security-1698
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 6
+    original_pattern: system[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1699
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 7
+    original_pattern: \.open[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.open[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1700
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 8
+    original_pattern: \.(public_)?send[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(public_)?send[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1701
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 9
+    original_pattern: '`.*#\{[^`]+`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*#\{[^`]+`'
+- id: graudit-ruby-security-1702
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 10
+    original_pattern: File\.(read|new|open|delete)[[:space:]]*\([^\)]+\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: File\.(read|new|open|delete)[ \t\r\n\v\f]*\([^\)]+\)
+- id: graudit-ruby-security-1703
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 11
+    original_pattern: send_file([[:space:]]*\(|[[:space:]]+[^\(])
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: send_file([ \t\r\n\v\f]*\(|[ \t\r\n\v\f]+[^\(])
+- id: graudit-ruby-security-1704
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 12
+    original_pattern: ^[[:space:]]*`[^`]*#\{[^\}]+\}.*`
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*`[^`]*#\{[^\}]+\}.*`
+- id: graudit-ruby-security-1705
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 13
+    original_pattern: '[=\(][[:space:]]*`[^`]*#\{[^\}]+.*\}'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[=\(][ \t\r\n\v\f]*`[^`]*#\{[^\}]+.*\}'
+- id: graudit-ruby-security-1706
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 14
+    original_pattern: render[[:space:]]+:?(text|plain):?.*#\{[Pp][Aa][Rr][Aa][Mm][^\}]*\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+:?(text|plain):?.*#\{[Pp][Aa][Rr][Aa][Mm][^\}]*\}
+- id: graudit-ruby-security-1707
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 15
+    original_pattern: File\.(read|new|open|delete|write)[[:space:]]*\("[^"]*\#\{[^\}]+[^\)]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: File\.(read|new|open|delete|write)[ \t\r\n\v\f]*\("[^"]*\#\{[^\}]+[^\)]*\)
+- id: graudit-ruby-security-1708
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 16
+    original_pattern: '[''"(: ][Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*#\{[^\}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[''"(: ][Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*#\{[^\}]+'
+- id: graudit-ruby-security-1709
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 17
+    original_pattern: (WHERE|where)[[:space:]]+.*=[[:space:]]*['"]*#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*['"]*#\{[^\}]+
+- id: graudit-ruby-security-1710
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 18
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*\+[[:space:]]*#\{[^\}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*\+[ \t\r\n\v\f]*#\{[^\}]+'
+- id: graudit-ruby-security-1711
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 19
+    original_pattern: (LIKE|like)[[:space:]]+.*#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*#\{[^\}]+
+- id: graudit-ruby-security-1712
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 20
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\+[[:space:]]*#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\+[ \t\r\n\v\f]*#\{[^\}]+
+- id: graudit-ruby-security-1713
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 21
+    original_pattern: '[''" ](LIMIT|limit)[[:space:]]+.*#\{[^\}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[''" ](LIMIT|limit)[ \t\r\n\v\f]+.*#\{[^\}]+'
+- id: graudit-ruby-security-1714
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 22
+    original_pattern: '[Jj][Ww][Tt]\.decode[[:space:]]+.*,[[:space:]]*false[[:space:]]*,[[:space:]]*\{'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt]\.decode[ \t\r\n\v\f]+.*,[ \t\r\n\v\f]*false[ \t\r\n\v\f]*,[ \t\r\n\v\f]*\{'
+- id: graudit-ruby-security-1715
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 23
+    original_pattern: '[Jj][Ww][Tt]\.encode[[:space:]]+.*,[[:space:]]*nil[[:space:]]*,[[:space:]]*["'']none["'']'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt]\.encode[ \t\r\n\v\f]+.*,[ \t\r\n\v\f]*nil[ \t\r\n\v\f]*,[ \t\r\n\v\f]*["'']none["'']'
+- id: graudit-ruby-security-1716
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 25
+    original_pattern: _send_[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: _send_[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1717
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 26
+    original_pattern: __send__[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: __send__[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1718
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 27
+    original_pattern: system[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1719
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 28
+    original_pattern: open[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: open[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1720
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 29
+    original_pattern: send[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: send[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1721
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 30
+    original_pattern: public_send[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: public_send[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1722
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 31
+    original_pattern: eval[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1723
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 32
+    original_pattern: exec[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1724
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 33
+    original_pattern: syscall[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: syscall[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1725
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 35
+    original_pattern: File\.new[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: File\.new[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1726
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 36
+    original_pattern: fork[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fork[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1727
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 37
+    original_pattern: write[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: write[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1728
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 38
+    original_pattern: execve[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execve[ \t\r\n\v\f]*\(
+- id: graudit-ruby-security-1729
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 40
+    original_pattern: params\[:[a-zA-Z0-9_]+\]\.constantize
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: params\[:[a-zA-Z0-9_]+\]\.constantize
+- id: graudit-ruby-security-1730
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 41
+    original_pattern: new[[:space:]]*\(params\[:[a-zA-Z0-9_]+\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]*\(params\[:[a-zA-Z0-9_]+\]
+- id: graudit-ruby-security-1731
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 42
+    original_pattern: \.((destroy|delete|update|find)_(all|by)(_name|_sql)?|(re)?where|having|not)[[:space:]]*\([[:space:]]*["'].*\#\{
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.((destroy|delete|update|find)_(all|by)(_name|_sql)?|(re)?where|having|not)[ \t\r\n\v\f]*\([ \t\r\n\v\f]*["'].*\#\{
+- id: graudit-ruby-security-1732
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 43
+    original_pattern: '\.(from|group)[[:space:]]*\([^:\)]+:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.(from|group)[ \t\r\n\v\f]*\([^:\)]+:'
+- id: graudit-ruby-security-1733
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 44
+    original_pattern: '\.(calculate|average|count|maximum|minimum|sum|join|lock|(re)?select)[[:space:]]*\(.*\[:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.(calculate|average|count|maximum|minimum|sum|join|lock|(re)?select)[ \t\r\n\v\f]*\(.*\[:'
+- id: graudit-ruby-security-1734
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 45
+    original_pattern: '\.exists\?.*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.exists\?.*:'
+- id: graudit-ruby-security-1735
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 46
+    original_pattern: '\.find_(or_(create|initialize)_)?by!?.*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.find_(or_(create|initialize)_)?by!?.*:'
+- id: graudit-ruby-sqli-1736
+  message: Potential SQL injection vulnerability detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 47
+    original_pattern: I18n.t[[:space:]]*\(['"][^'"]+['"][[:space:]]*,[[:space:]]*query:[[:space:]]*@.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: I18n.t[ \t\r\n\v\f]*\(['"][^'"]+['"][ \t\r\n\v\f]*,[ \t\r\n\v\f]*query:[ \t\r\n\v\f]*@.*
+- id: graudit-ruby-security-1737
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 48
+    original_pattern: render[[:space:]]+:?(text|plain):?.*#\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+:?(text|plain):?.*#\{[^\}]+\}
+- id: graudit-ruby-security-1738
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 49
+    original_pattern: render[[:space:]]+[^:]+:.*\#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+[^:]+:.*\#\{[^\}]+
+- id: graudit-ruby-security-1739
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 50
+    original_pattern: render.*params?\[
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: render.*params?\[
+- id: graudit-ruby-security-1740
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby.db
+    original_line: 51
+    original_pattern: <%=[[:space:]]*[Pp][Aa][Rr][Aa][Mm]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=[ \t\r\n\v\f]*[Pp][Aa][Rr][Aa][Mm]

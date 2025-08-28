@@ -1,0 +1,142 @@
+rules:
+- id: graudit-scala-security-932
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 1
+    original_pattern: scala.util.Random
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: scala.util.Random
+- id: graudit-scala-security-933
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 2
+    original_pattern: Random\.nextInt
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Random\.nextInt
+- id: graudit-scala-security-934
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 3
+    original_pattern: .*\=.*\!\!
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .*\=.*\!\!
+- id: graudit-scala-security-935
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 4
+    original_pattern: '[a-z0-9A-Z]\.\!'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[a-z0-9A-Z]\.\!'
+- id: graudit-scala-security-936
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 5
+    original_pattern: Source\.fromFile[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Source\.fromFile[ \t\r\n\v\f]*\(
+- id: graudit-scala-security-937
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 6
+    original_pattern: Source\.fromFile[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Source\.fromFile[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-scala-security-938
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 7
+    original_pattern: sql\".*\#\$.*\"\.as\[.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sql\".*\#\$.*\"\.as\[.*
+- id: graudit-scala-security-939
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 8
+    original_pattern: SQL[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SQL[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-scala-jwt-940
+  message: Potential JWT security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 9
+    original_pattern: Jwt(Argonaut|Circe|Json(4s)?|Upickle)?\.((en|de)code(Raw|Json)?(All)?|validate|isValid)[[:space:]]*\([^,]+,[[:space:]]*["'][^'"]*["']
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Jwt(Argonaut|Circe|Json(4s)?|Upickle)?\.((en|de)code(Raw|Json)?(All)?|validate|isValid)[ \t\r\n\v\f]*\([^,]+,[
+      \t\r\n\v\f]*["'][^'"]*["']
+- id: graudit-scala-security-941
+  message: Security issue detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala.db
+    original_line: 10
+    original_pattern: Algorithm\.HMAC256[[:space:]]*\([[:space:]]*['"][^'"]*['"]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Algorithm\.HMAC256[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"]

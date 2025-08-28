@@ -1,0 +1,323 @@
+rules:
+- id: graudit-streams-security-3157
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 1
+    original_pattern: unserialize[[:space:]]*\(.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unserialize[ \t\r\n\v\f]*\(.*\$.*
+- id: graudit-streams-security-3158
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 2
+    original_pattern: file_exists[[:space:]]*\(\"?\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file_exists[ \t\r\n\v\f]*\(\"?\$.*
+- id: graudit-streams-security-3159
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 3
+    original_pattern: is_dir[[:space:]]*\(\"?\$
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: is_dir[ \t\r\n\v\f]*\(\"?\$
+- id: graudit-streams-security-3160
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 4
+    original_pattern: md5_file[[:space:]]*\(\"?\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: md5_file[ \t\r\n\v\f]*\(\"?\$.*
+- id: graudit-streams-security-3161
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 5
+    original_pattern: filemtime[[:space:]]*\(\"?\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: filemtime[ \t\r\n\v\f]*\(\"?\$.*
+- id: graudit-streams-security-3162
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 6
+    original_pattern: filesize[[:space:]]*\(\"?\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: filesize[ \t\r\n\v\f]*\(\"?\$.*
+- id: graudit-streams-security-3163
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 7
+    original_pattern: file_get_contents[[:space:]]*\(.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file_get_contents[ \t\r\n\v\f]*\(.*\$.*
+- id: graudit-streams-security-3164
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 8
+    original_pattern: fopen[[:space:]]*\(.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fopen[ \t\r\n\v\f]*\(.*\$.*
+- id: graudit-streams-security-3165
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 9
+    original_pattern: file[[:space:]]*\(.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file[ \t\r\n\v\f]*\(.*\$.*
+- id: graudit-streams-security-3166
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 10
+    original_pattern: file_(get|put)_contents[[:space:]]*\(.*\$
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file_(get|put)_contents[ \t\r\n\v\f]*\(.*\$
+- id: graudit-streams-security-3167
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 11
+    original_pattern: fread[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fread[ \t\r\n\v\f]*\(
+- id: graudit-streams-security-3168
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 12
+    original_pattern: fwrite[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fwrite[ \t\r\n\v\f]*\(
+- id: graudit-streams-security-3169
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 13
+    original_pattern: scandir[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: scandir[ \t\r\n\v\f]*\(.*
+- id: graudit-streams-security-3170
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 14
+    original_pattern: php://stdin
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://stdin
+- id: graudit-streams-security-3171
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 15
+    original_pattern: php://stdout
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://stdout
+- id: graudit-streams-security-3172
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 16
+    original_pattern: php://stderr
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://stderr
+- id: graudit-streams-security-3173
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 17
+    original_pattern: php://output
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://output
+- id: graudit-streams-security-3174
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 18
+    original_pattern: php://input
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://input
+- id: graudit-streams-security-3175
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 19
+    original_pattern: php://filter
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://filter
+- id: graudit-streams-security-3176
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 20
+    original_pattern: php://memory
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://memory
+- id: graudit-streams-security-3177
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 21
+    original_pattern: php://temp
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: php://temp
+- id: graudit-streams-security-3178
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 22
+    original_pattern: phar://.*\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: phar://.*\$.*
+- id: graudit-streams-security-3179
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/streams.db
+    original_line: 23
+    original_pattern: expect://
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: expect://

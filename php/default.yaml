@@ -1,0 +1,253 @@
+rules:
+- id: graudit-default-security-3011
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 2
+    original_pattern: exec[[:space:]]*\([^;\)]*\$[\(\{]?[_a-zA-Z0-9][^\)]*\)[[:space:]]*[\);]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\([^;\)]*\$[\(\{]?[_a-zA-Z0-9][^\)]*\)[ \t\r\n\v\f]*[\);]
+- id: graudit-default-security-3012
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 3
+    original_pattern: passthru[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: passthru(...)
+- id: graudit-default-security-3013
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 4
+    original_pattern: popen[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: popen(...)
+- id: graudit-default-security-3014
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 5
+    original_pattern: shell_exec[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: shell_exec(...)
+- id: graudit-default-security-3015
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 6
+    original_pattern: system[[:space:]]*\([^;]*\$[^\)]+\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\([^;]*\$[^\)]+\)
+- id: graudit-default-security-3016
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 7
+    original_pattern: call_user_func[[:space:]]*\(.?.?\$.*,.?\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: call_user_func[ \t\r\n\v\f]*\(.?.?\$.*,.?\$.*
+- id: graudit-default-security-3017
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 8
+    original_pattern: '[= (]`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[= (]`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`'
+- id: graudit-default-security-3018
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 9
+    original_pattern: ^`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^`[^`]*\$[\(\{]?[_a-zA-Z0-9][^`]*`
+- id: graudit-default-xss-3019
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 12
+    original_pattern: echo.*\$_.*\[.*\]
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: echo.*\$_.*\[.*\]
+- id: graudit-default-security-3020
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 13
+    original_pattern: eval[[:space:]]*\(.*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: eval(...)
+- id: graudit-default-sqli-3021
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 15
+    original_pattern: (mysql.?_|pg_|sqlsrv_|::)query[[:space:]]*\(.*\$.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (mysql.?_|pg_|sqlsrv_|::)query[ \t\r\n\v\f]*\(.*\$.*\)
+- id: graudit-default-security-3022
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 16
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*=.*\$[^; ]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*=.*\$[^; ]+'
+- id: graudit-default-security-3023
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 17
+    original_pattern: ([Ww][Hh][Ee][Rr][Ee]|[Aa][Nn][Dd]|[Oo][Rr])[[:space:]]+.*[[:space:]]+[Ll][Ii][Kk][Ee][[:space:]]+.*\$
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ([Ww][Hh][Ee][Rr][Ee]|[Aa][Nn][Dd]|[Oo][Rr])[ \t\r\n\v\f]+.*[ \t\r\n\v\f]+[Ll][Ii][Kk][Ee][ \t\r\n\v\f]+.*\$
+- id: graudit-default-security-3024
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 18
+    original_pattern: VALUES[[:space:]]*\([^\)]*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: VALUES[ \t\r\n\v\f]*\([^\)]*\$.*\)
+- id: graudit-default-security-3025
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 19
+    original_pattern: ^[[:space:]]*(include|include_once|require|require_once)[[:space:]]*\([^\;\}\{]*\$.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*(include|include_once|require|require_once)[ \t\r\n\v\f]*\([^\;\}\{]*\$.*\)
+- id: graudit-default-xss-3026
+  message: Potential cross-site scripting vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 20
+    original_pattern: print.*param[[:space:]]*\(.*\);
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print.*param[ \t\r\n\v\f]*\(.*\);
+- id: graudit-default-security-3027
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 21
+    original_pattern: extract[[:space:]]*\(\$_(GET|POST|REQUEST|COOKIE|SERVER)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: extract[ \t\r\n\v\f]*\(\$_(GET|POST|REQUEST|COOKIE|SERVER)
+- id: graudit-default-security-3028
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/default.db
+    original_line: 22
+    original_pattern: new[[:space:]]+\$_(GET|REQUEST|POST|COOKIE).*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]+\$_(GET|REQUEST|POST|COOKIE).*\(

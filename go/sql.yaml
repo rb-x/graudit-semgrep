@@ -1,0 +1,57 @@
+rules:
+- id: graudit-sql-sqli-2391
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/sql.db
+    original_line: 1
+    original_pattern: \.Raw[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Raw[ \t\r\n\v\f]*\(.*\)
+- id: graudit-sql-sqli-2392
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/sql.db
+    original_line: 2
+    original_pattern: \.Exec[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Exec[ \t\r\n\v\f]*\(.*\)
+- id: graudit-sql-sqli-2393
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/sql.db
+    original_line: 3
+    original_pattern: \.ExecContext[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.ExecContext[ \t\r\n\v\f]*\(.*\)
+- id: graudit-sql-sqli-2394
+  message: Potential SQL injection vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/sql.db
+    original_line: 4
+    original_pattern: \.Query(Row(Context)?)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Query(Row(Context)?)?[ \t\r\n\v\f]*\(

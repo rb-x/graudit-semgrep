@@ -1,0 +1,15 @@
+rules:
+- id: graudit-cookie-security-2608
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/cookie.db
+    original_line: 1
+    original_pattern: (document|\$)\.cookie[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (document|\$)\.cookie[ \t\r\n\v\f]*\(

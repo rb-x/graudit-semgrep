@@ -1,0 +1,365 @@
+rules:
+- id: graudit-exceptions-security-2772
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 2
+    original_pattern: AccessControlException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: AccessControlException
+- id: graudit-exceptions-security-2773
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 3
+    original_pattern: BindException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: BindException
+- id: graudit-exceptions-security-2774
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 4
+    original_pattern: ConcurrentModificationException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ConcurrentModificationException
+- id: graudit-exceptions-security-2775
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 5
+    original_pattern: DigestException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: DigestException
+- id: graudit-exceptions-security-2776
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 6
+    original_pattern: FileNotFoundException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FileNotFoundException
+- id: graudit-exceptions-security-2777
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 7
+    original_pattern: GeneralSecurityException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: GeneralSecurityException
+- id: graudit-exceptions-security-2778
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 8
+    original_pattern: InsufficientResourcesException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: InsufficientResourcesException
+- id: graudit-exceptions-security-2779
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 9
+    original_pattern: InvalidAlgorithmParameterException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: InvalidAlgorithmParameterException
+- id: graudit-exceptions-security-2780
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 10
+    original_pattern: InvalidKeyException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: InvalidKeyException
+- id: graudit-exceptions-security-2781
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 11
+    original_pattern: InvalidParameterException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: InvalidParameterException
+- id: graudit-exceptions-security-2782
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 12
+    original_pattern: JarException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: JarException
+- id: graudit-exceptions-security-2783
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 13
+    original_pattern: KeyException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: KeyException
+- id: graudit-exceptions-security-2784
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 14
+    original_pattern: KeyManagementException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: KeyManagementException
+- id: graudit-exceptions-security-2785
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 15
+    original_pattern: KeyStoreException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: KeyStoreException
+- id: graudit-exceptions-security-2786
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 16
+    original_pattern: NoSuchAlgorithmException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NoSuchAlgorithmException
+- id: graudit-exceptions-security-2787
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 17
+    original_pattern: NoSuchProviderException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NoSuchProviderException
+- id: graudit-exceptions-security-2788
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 18
+    original_pattern: NotOwnerException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NotOwnerException
+- id: graudit-exceptions-security-2789
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 19
+    original_pattern: NullPointerException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: NullPointerException
+- id: graudit-exceptions-security-2790
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 20
+    original_pattern: OutOfMemoryError
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: OutOfMemoryError
+- id: graudit-exceptions-security-2791
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 21
+    original_pattern: PriviledgedActionException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: PriviledgedActionException
+- id: graudit-exceptions-security-2792
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 22
+    original_pattern: ProviderException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ProviderException
+- id: graudit-exceptions-security-2793
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 23
+    original_pattern: SignatureException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SignatureException
+- id: graudit-exceptions-security-2794
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 24
+    original_pattern: SQLException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SQLException
+- id: graudit-exceptions-security-2795
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 25
+    original_pattern: StackOverflowError
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: StackOverflowError
+- id: graudit-exceptions-security-2796
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 26
+    original_pattern: UnrecoverableEntryException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: UnrecoverableEntryException
+- id: graudit-exceptions-security-2797
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/exceptions.db
+    original_line: 27
+    original_pattern: UnrecoverableKeyException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: UnrecoverableKeyException

@@ -1,0 +1,15 @@
+rules:
+- id: graudit-angular-security-2760
+  message: Security issue detected in typescript code
+  severity: ERROR
+  languages:
+  - typescript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/typescript/angular.db
+    original_line: 1
+    original_pattern: bypassSecurityTrustHtml[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: bypassSecurityTrustHtml[ \t\r\n\v\f]*\(

@@ -1,0 +1,43 @@
+rules:
+- id: graudit-fruit-security-3394
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/fruit.db
+    original_line: 1
+    original_pattern: Source\.fromFile[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Source\.fromFile[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-security-3395
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/fruit.db
+    original_line: 2
+    original_pattern: sql\".*\#\$.*\"\.as\[.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sql\".*\#\$.*\"\.as\[.*
+- id: graudit-fruit-security-3396
+  message: Security issue detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/fruit.db
+    original_line: 3
+    original_pattern: SQL[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SQL[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+

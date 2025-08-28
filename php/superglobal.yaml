@@ -1,0 +1,407 @@
+rules:
+- id: graudit-superglobal-security-3044
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 2
+    original_pattern: getenv[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: getenv(...)
+- id: graudit-superglobal-security-3045
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 3
+    original_pattern: apache_getenv[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: apache_getenv(...)
+- id: graudit-superglobal-security-3046
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 4
+    original_pattern: putenv[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: putenv(...)
+- id: graudit-superglobal-security-3047
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 5
+    original_pattern: apache_setenv[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: apache_setenv(...)
+- id: graudit-superglobal-security-3048
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 6
+    original_pattern: getallheaders[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: getallheaders(...)
+- id: graudit-superglobal-security-3049
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 7
+    original_pattern: apache_request_headers[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: apache_request_headers(...)
+- id: graudit-superglobal-security-3050
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 8
+    original_pattern: apache_response_headers[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: apache_response_headers(...)
+- id: graudit-superglobal-security-3051
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 9
+    original_pattern: \$_ENV\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_ENV\[.*\]
+- id: graudit-superglobal-security-3052
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 10
+    original_pattern: \$_GET\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_GET\[.*\]
+- id: graudit-superglobal-security-3053
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 11
+    original_pattern: \$_POST\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_POST\[.*\]
+- id: graudit-superglobal-security-3054
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 12
+    original_pattern: \$_COOKIE\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_COOKIE\[.*\]
+- id: graudit-superglobal-security-3055
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 13
+    original_pattern: \$_REQUEST\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_REQUEST\[.*\]
+- id: graudit-superglobal-security-3056
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 14
+    original_pattern: \$_FILES\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_FILES\[.*\]
+- id: graudit-superglobal-security-3057
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 15
+    original_pattern: \$_SERVER\[.*\]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$_SERVER\[.*\]
+- id: graudit-superglobal-security-3058
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 16
+    original_pattern: \$PHPSELF
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$PHPSELF
+- id: graudit-superglobal-security-3059
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 17
+    original_pattern: \$HTTP_GET_VARS
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$HTTP_GET_VARS
+- id: graudit-superglobal-security-3060
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 18
+    original_pattern: \$http_get_vars
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$http_get_vars
+- id: graudit-superglobal-security-3061
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 19
+    original_pattern: \$HTTP_POST_VARS
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$HTTP_POST_VARS
+- id: graudit-superglobal-security-3062
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 20
+    original_pattern: \$http_post_vars
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$http_post_vars
+- id: graudit-superglobal-security-3063
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 21
+    original_pattern: \$HTTP_ENV_VARS
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$HTTP_ENV_VARS
+- id: graudit-superglobal-security-3064
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 22
+    original_pattern: \$http_env_vars
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$http_env_vars
+- id: graudit-superglobal-security-3065
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 23
+    original_pattern: \$HTTP_RAW_POST_DATA
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$HTTP_RAW_POST_DATA
+- id: graudit-superglobal-security-3066
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 24
+    original_pattern: \$http_raw_post_data
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$http_raw_post_data
+- id: graudit-superglobal-security-3067
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 25
+    original_pattern: \$HTTP_POST_FILES
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$HTTP_POST_FILES
+- id: graudit-superglobal-security-3068
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 26
+    original_pattern: \$http_post_files
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$http_post_files
+- id: graudit-superglobal-security-3069
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 27
+    original_pattern: import_request_variables[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: import_request_variables[ \t\r\n\v\f]*\(
+- id: graudit-superglobal-security-3070
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 28
+    original_pattern: PHP_AUTH_USER
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: PHP_AUTH_USER
+- id: graudit-superglobal-security-3071
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 29
+    original_pattern: PHP_AUTH_PW
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: PHP_AUTH_PW
+- id: graudit-superglobal-security-3072
+  message: Security issue detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/php/superglobal.db
+    original_line: 31
+    original_pattern: \$\$.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \$\$.*

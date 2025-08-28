@@ -1,0 +1,1906 @@
+rules:
+- id: graudit-fruit-security-1373
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 1
+    original_pattern: intent\.setData[[:space:]]*\([[:space:]]*Uri\.parse[[:space:]]*\([^\]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: intent\\.setData\[\[:space:\]\]\*\\(\[\[:space:\]\]\*Uri\\.parse\[\[:space:\]\]\*\\(\[\^\\]\*\\)
+- id: graudit-fruit-security-1374
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 2
+    original_pattern: set(Intent|Result)[[:space:]]*\([^\,]+\,[[:space:]]*([_a-zA-Z0-9\.\(\)]+\.)?getIntent[[:space:]]*\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set(Intent|Result)[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*([_a-zA-Z0-9\.\(\)]+\.)?getIntent[ \t\r\n\v\f]*\(\)
+- id: graudit-fruit-security-1375
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 3
+    original_pattern: loadUrl[[:space:]]*\(.*getIntent\(\)\.getStringExtra
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: loadUrl[ \t\r\n\v\f]*\(.*getIntent\(\)\.getStringExtra
+- id: graudit-fruit-sqli-1376
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 4
+    original_pattern: \.rawQuery[[:space:]]*\([^\"\']+\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.rawQuery[ \t\r\n\v\f]*\([^\"\']+\)
+- id: graudit-fruit-sqli-1377
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 5
+    original_pattern: \.rawQuery[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.rawQuery[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-xss-1378
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 6
+    original_pattern: printf[[:space:]]*\([[:space:]]*[^\,\'\"]+[[:space:]]*\)[[:space:]]*\;
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: printf[ \t\r\n\v\f]*\([ \t\r\n\v\f]*[^\,\'\"]+[ \t\r\n\v\f]*\)[ \t\r\n\v\f]*\;
+- id: graudit-fruit-xss-1379
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 7
+    original_pattern: sprintf[[:space:]]*\([^\,]+,[^\,]+\%s
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: sprintf[ \t\r\n\v\f]*\([^\,]+,[^\,]+\%s
+- id: graudit-fruit-security-1380
+  message: Security issue detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 8
+    original_pattern: .?scanf[[:space:]]*\([^\,]+\%s[^\,]+\,[^\,]+\)\;
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .?scanf[ \t\r\n\v\f]*\([^\,]+\%s[^\,]+\,[^\,]+\)\;
+- id: graudit-fruit-security-1381
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 9
+    original_pattern: strnc(py|at)[[:space:]]*\([^\,]+\,[[:space:]]*[^\,]+\,[[:space:]]*sizeof\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strnc(py|at)[ \t\r\n\v\f]*\([^\,]+\,[ \t\r\n\v\f]*[^\,]+\,[ \t\r\n\v\f]*sizeof\(
+- id: graudit-fruit-security-1382
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 10
+    original_pattern: memcpy[[:space:]]*\([^\,]+\,[^\,]+\,[[:space:]]*sizeof\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: memcpy[ \t\r\n\v\f]*\([^\,]+\,[^\,]+\,[ \t\r\n\v\f]*sizeof\(
+- id: graudit-fruit-security-1383
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 11
+    original_pattern: '[[:space:]]gets[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[ \t\r\n\v\f]gets[ \t\r\n\v\f]*\('
+- id: graudit-fruit-security-1384
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 12
+    original_pattern: ^[[:space:]]*gets[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*gets[ \t\r\n\v\f]*\(
+- id: graudit-fruit-security-1385
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 13
+    original_pattern: exec(ve|l|lp|le|v)[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec(ve|l|lp|le|v)[ \t\r\n\v\f]*\(
+- id: graudit-fruit-security-1386
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 14
+    original_pattern: system[[:space:]]*\(.+\)\;
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(.+\)\;
+- id: graudit-fruit-security-1387
+  message: Security issue detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 15
+    original_pattern: malloc[[:space:]]*\(.*strlen[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: malloc[ \t\r\n\v\f]*\(.*strlen[ \t\r\n\v\f]*\(
+- id: graudit-fruit-xss-1388
+  message: Potential cross-site scripting vulnerability detected in c code
+  severity: ERROR
+  languages:
+  - c
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 16
+    original_pattern: (strn?c(at|py)|memcpy|sn?printf|scanf)[[:space:]]*\(.*(arg|getenv)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: (strn?c(at|py)|memcpy|sn?printf|scanf)[ \t\r\n\v\f]*\(.*(arg|getenv)
+- id: graudit-fruit-security-1389
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 17
+    original_pattern: strnc(at|py)[[:space:]]*\([^,]+,[^,]+,[[:space:]]*strlen[[:space:]]*\([^\)]+\)[[:space:]]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: strnc(at|py)[ \t\r\n\v\f]*\([^,]+,[^,]+,[ \t\r\n\v\f]*strlen[ \t\r\n\v\f]*\([^\)]+\)[ \t\r\n\v\f]*\)
+- id: graudit-fruit-security-1390
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 18
+    original_pattern: <%=[[:space:]]*[Rr]equest\.[Qq]uery[Ss]tring\[.*%>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=[ \t\r\n\v\f]*[Rr]equest\.[Qq]uery[Ss]tring\[.*%>
+- id: graudit-fruit-security-1391
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 20
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*[\''\"][[:space:]]*\+[[:space:]]*[Rr]equest\..*'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*[\''\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[Rr]equest\..*'
+- id: graudit-fruit-security-1392
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 21
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*[\'\"][[:space:]]*\+[[:space:]]*[Rr]equest\..*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[Rr]equest\..*
+- id: graudit-fruit-security-1393
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 22
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*\+[[:space:]]*[Rr]equest\..*'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*\+[ \t\r\n\v\f]*[Rr]equest\..*'
+- id: graudit-fruit-security-1394
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 23
+    original_pattern: (LIKE|like)[[:space:]]+[^\;]+\+[[:space:]]*[Rr]equest\..*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[^\;]+\+[ \t\r\n\v\f]*[Rr]equest\..*
+- id: graudit-fruit-security-1395
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 24
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\+[[:space:]]*[Rr]equest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\+[ \t\r\n\v\f]*[Rr]equest
+- id: graudit-fruit-security-1396
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 25
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9]+,[[:space:]]*[Rr]equest\..*|[Rr]request\..*)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9]+,[ \t\r\n\v\f]*[Rr]equest\..*|[Rr]request\..*)
+- id: graudit-fruit-security-1397
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 26
+    original_pattern: Process.Start[[:space:]]*\(.*\+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Process.Start[ \t\r\n\v\f]*\(.*\+
+- id: graudit-fruit-security-1398
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 27
+    original_pattern: \.Arguments[[:space:]]*=([^;\)]*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+|[^;\)]*[^\'\"]+[[:space:]]*\+[[:space:]]*[\'\"])
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Arguments[ \t\r\n\v\f]*=([^;\)]*[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+|[^;\)]*[^\'\"]+[ \t\r\n\v\f]*\+[
+      \t\r\n\v\f]*[\'\"])
+- id: graudit-fruit-security-1399
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 28
+    original_pattern: \.SelectNodes[[:space:]]*\(.*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.SelectNodes[ \t\r\n\v\f]*\(.*[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-security-1400
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 29
+    original_pattern: ReadAllBytes[[:space:]]*\(.*[Rr]equest
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ReadAllBytes[ \t\r\n\v\f]*\(.*[Rr]equest
+- id: graudit-fruit-sqli-1401
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 30
+    original_pattern: \.Write(String)?[[:space:]]*\(.*URL\.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Write(String)?[ \t\r\n\v\f]*\(.*URL\.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-xss-1402
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 31
+    original_pattern: \.Println[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Println[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-1403
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 32
+    original_pattern: \.Raw[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Raw[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-1404
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 33
+    original_pattern: \.Query(Row)?(Context)?[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Query(Row)?(Context)?[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-1405
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 34
+    original_pattern: \.Exec(Context)?[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Exec(Context)?[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-sqli-1406
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 35
+    original_pattern: \.Open[[:space:]]*\(.*URL.Query[[:space:]]*\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open[ \t\r\n\v\f]*\(.*URL.Query[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-1407
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 36
+    original_pattern: SELECT[[:space:]]+.*%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SELECT[ \t\r\n\v\f]+.*%s
+- id: graudit-fruit-security-1408
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 37
+    original_pattern: \.Where[[:space:]]*\(.*%s
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Where[ \t\r\n\v\f]*\(.*%s
+- id: graudit-fruit-security-1409
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 38
+    original_pattern: response.sendRedirect[[:space:]]*\(.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: response.sendRedirect[ \t\r\n\v\f]*\(.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram).*\)
+- id: graudit-fruit-xss-1410
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 39
+    original_pattern: out\.print(ln)?.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram)
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: out\.print(ln)?.*([Rr]eq(uest)?|\.[Gg]et[Pp]aram)
+- id: graudit-fruit-security-1411
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 40
+    original_pattern: <%=([Rr]equest|\.[Gg]et[Pp]aram)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%=([Rr]equest|\.[Gg]et[Pp]aram)
+- id: graudit-fruit-security-1412
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 41
+    original_pattern: \.exec[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.exec[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+.*
+- id: graudit-fruit-sqli-1413
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 42
+    original_pattern: (execute|create|new)Query[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (execute|create|new)Query[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-sqli-1414
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 43
+    original_pattern: queryforObject[[:space:]]*\(.*[\"\'][[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: queryforObject[ \t\r\n\v\f]*\(.*[\"\'][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-security-1415
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 44
+    original_pattern: eval[[:space:]]*\([^\)\;\"]*([Rr]eq(uest)?[\.\)]|\.[Gg]et[Pp]aram[[:space:]]*[\[\(]).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\)\;\"]*([Rr]eq(uest)?[\.\)]|\.[Gg]et[Pp]aram[ \t\r\n\v\f]*[\[\(]).*\)
+- id: graudit-fruit-security-1416
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 45
+    original_pattern: \.getDocument[[:space:]]*\([^\)\;]+([Rr]eq(uest)?|\.g[Gg]et[Pp]aram).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.getDocument[ \t\r\n\v\f]*\([^\)\;]+([Rr]eq(uest)?|\.g[Gg]et[Pp]aram).*\)
+- id: graudit-fruit-security-1417
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 46
+    original_pattern: (WHERE|where)[[:space:]]+[^;]+=[[:space:]]*[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+[^;]+=[ \t\r\n\v\f]*[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']+
+- id: graudit-fruit-security-1418
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 47
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=[[:space:]]*[\''\"][\''\"]?[[:space:]]*\+[[:space:]]*[^\"\'']'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*[\''\"][\''\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\'']'
+- id: graudit-fruit-security-1419
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 48
+    original_pattern: (LIKE|like)[[:space:]]+[\'\"A-Za-z0-9%]+[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+[\'\"A-Za-z0-9%]+[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']
+- id: graudit-fruit-security-1420
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 49
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']
+- id: graudit-fruit-security-1421
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 50
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9,]+)?[;:space:]]*[\'\"][\'\"]?[[:space:]]*\+[[:space:]]*[^\"\']
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9,]+)?[;:space:]]*[\'\"][\'\"]?[ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\"\']
+- id: graudit-fruit-sqli-1422
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 51
+    original_pattern: \.query\([^\);]*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: '...query(...)'
+- id: graudit-fruit-security-1423
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 52
+    original_pattern: eval[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-sqli-1424
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 53
+    original_pattern: eval[[:space:]]*\(.*[Rr]eq(quest)?\.(query|body|param)?
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(.*[Rr]eq(quest)?\.(query|body|param)?
+- id: graudit-fruit-security-1425
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 54
+    original_pattern: <%-[[:space:]]+.*%>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%-[ \t\r\n\v\f]+.*%>
+- id: graudit-fruit-security-1426
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 55
+    original_pattern: \.(spawn|exec)(File)?(Sync)?\([^\);]*([\'\"] *\+|\$\{)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(spawn|exec)(File)?(Sync)?\([^\);]*([\'\"] *\+|\$\{)
+- id: graudit-fruit-security-1427
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 56
+    original_pattern: set(Interval|Timeout)[[:space:]]*\([^,\}\)]*[Rr]eq(quest)?\.[A-Za-z0-9]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set(Interval|Timeout)[ \t\r\n\v\f]*\([^,\}\)]*[Rr]eq(quest)?\.[A-Za-z0-9]+
+- id: graudit-fruit-security-1428
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 57
+    original_pattern: \.SafeString[[:space:]]*\([^\)]*[\"'][[:space:]]*\+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.SafeString[ \t\r\n\v\f]*\([^\)]*[\"'][ \t\r\n\v\f]*\+
+- id: graudit-fruit-security-1429
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 58
+    original_pattern: asm[[:space:]]+[\'\"].*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: asm[ \t\r\n\v\f]+[\'\"].*
+- id: graudit-fruit-security-1430
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 59
+    original_pattern: unsafeAddr
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unsafeAddr
+- id: graudit-fruit-security-1431
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 60
+    original_pattern: execShellCmd[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: execShellCmd[ \t\r\n\v\f]*\(
+- id: graudit-fruit-security-1432
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 62
+    original_pattern: exec[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-fruit-security-1433
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 63
+    original_pattern: exec[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-fruit-security-1434
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 64
+    original_pattern: system[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-fruit-security-1435
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 65
+    original_pattern: system[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-fruit-security-1436
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 66
+    original_pattern: '`.*\$ARGV.*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$ARGV.*`'
+- id: graudit-fruit-security-1437
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 67
+    original_pattern: '`.*\$.*->param[[:space:]]*\(.*\).*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`.*\$.*->param[ \t\r\n\v\f]*\(.*\).*`'
+- id: graudit-fruit-security-1438
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 68
+    original_pattern: eval[[:space:]]*\(?.*\$ARGV.*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(?.*\$ARGV.*\)?
+- id: graudit-fruit-security-1439
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 69
+    original_pattern: eval[[:space:]]*\(?.*\$.*->param[[:space:]]*\(.*\).*\)?
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(?.*\$.*->param[ \t\r\n\v\f]*\(.*\).*\)?
+- id: graudit-fruit-security-1440
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 70
+    original_pattern: use[[:space:]]+.*\$ARGV.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: use[ \t\r\n\v\f]+.*\$ARGV.*
+- id: graudit-fruit-security-1441
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 71
+    original_pattern: use[[:space:]]+.*\$.*->param[[:space:]]*\(.*\).*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: use[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\).*
+- id: graudit-fruit-security-1442
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 72
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-1443
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 73
+    original_pattern: (LIKE|like)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-1444
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 74
+    original_pattern: (ORDER BY|order by)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER BY|order by)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-1445
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 75
+    original_pattern: (LIMIT|limit)[[:space:]]+.*\$.*->param[[:space:]]*\(.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*\$.*->param[ \t\r\n\v\f]*\(.*\)
+- id: graudit-fruit-security-1446
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 76
+    original_pattern: escapeshellcmd[[:space:]]*\([^\)]*escapeshellarg[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: escapeshellcmd[ \t\r\n\v\f]*\([^\)]*escapeshellarg[ \t\r\n\v\f]*\(.*
+- id: graudit-fruit-security-1447
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 77
+    original_pattern: escapeshellarg[[:space:]]*\([^\)]*escapeshellcmd[[:space:]]*\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: escapeshellarg[ \t\r\n\v\f]*\([^\)]*escapeshellcmd[ \t\r\n\v\f]*\(.*
+- id: graudit-fruit-security-1448
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 78
+    original_pattern: '[\''\"][[:space:]]*\.[[:space:]]*escapeshellcmd[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\"][ \t\r\n\v\f]*\.[ \t\r\n\v\f]*escapeshellcmd[ \t\r\n\v\f]*\('
+- id: graudit-fruit-xss-1449
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 79
+    original_pattern: echo[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: echo[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-fruit-xss-1450
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 80
+    original_pattern: print[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-fruit-xss-1451
+  message: Potential cross-site scripting vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 81
+    original_pattern: print_r([[:space:]]+|[[:space:]]*\().*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+    vulnerability_type: xss
+    confidence: LOW
+  patterns:
+  - pattern-regex: print_r([ \t\r\n\v\f]+|[ \t\r\n\v\f]*\().*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*
+- id: graudit-fruit-security-1452
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 82
+    original_pattern: \<\?\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \<\?\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-1453
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 83
+    original_pattern: \<\%\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \<\%\=\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-1454
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 84
+    original_pattern: exec[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: exec[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1455
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 85
+    original_pattern: system[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1456
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 86
+    original_pattern: popen[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: popen[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1457
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 87
+    original_pattern: proc_open[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: proc_open[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1458
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 88
+    original_pattern: pcntl_exec[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: pcntl_exec[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1459
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 89
+    original_pattern: shell_exec[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: shell_exec[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1460
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 90
+    original_pattern: passthru[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: passthru[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1461
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 91
+    original_pattern: '`[^`]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^`]*`'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '`[^`]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^`]*`'
+- id: graudit-fruit-security-1462
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 92
+    original_pattern: eval[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1463
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 93
+    original_pattern: header[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: header[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1464
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 94
+    original_pattern: include[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: include[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1465
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 95
+    original_pattern: include_once[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: include_once[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1466
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 96
+    original_pattern: require[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1467
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 97
+    original_pattern: require_once[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require_once[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1468
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 98
+    original_pattern: fopen[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fopen[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1469
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 99
+    original_pattern: readfile[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: readfile[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1470
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 100
+    original_pattern: file_(get|put)_contents[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file_(get|put)_contents[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1471
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 101
+    original_pattern: (is_dir|file_exists|unlink)[[:space:]]*\(\"?\$(_ENV|_GET|_POST|_COOKE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (is_dir|file_exists|unlink)[ \t\r\n\v\f]*\(\"?\$(_ENV|_GET|_POST|_COOKE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1472
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 102
+    original_pattern: show_source[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: show_source[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1473
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 103
+    original_pattern: preg_replace[[:space:]]*\([\'"](.).*\1[igsu]*e
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preg_replace[ \t\r\n\v\f]*\([\'"](.).*\1[igsu]*e
+- id: graudit-fruit-security-1474
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 104
+    original_pattern: highlight_file[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: highlight_file[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1475
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 105
+    original_pattern: file[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: file[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1476
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 106
+    original_pattern: unserialize[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: unserialize[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-1477
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 107
+    original_pattern: mysql_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mysql_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-1478
+  message: Potential SQL injection vulnerability detected in php code
+  severity: ERROR
+  languages:
+  - php
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 108
+    original_pattern: mysqli_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mysqli_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-1479
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 109
+    original_pattern: mssql_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: mssql_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-security-1480
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 110
+    original_pattern: oci_parse[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: oci_parse[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-1481
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 111
+    original_pattern: pg_query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: pg_query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-1482
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 112
+    original_pattern: \->query[[:space:]]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \->query[ \t\r\n\v\f]*\(.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http).*\)
+- id: graudit-fruit-sqli-1483
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 113
+    original_pattern: \->query[[:space:]]*\(.*['"][[:space:]]*\.[[:space:]]*\$.*
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \->query[ \t\r\n\v\f]*\(.*['"][ \t\r\n\v\f]*\.[ \t\r\n\v\f]*\$.*
+- id: graudit-fruit-security-1484
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 114
+    original_pattern: (WHERE|where)[[:space:]]+.*=.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^; ]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)[^; ]+
+- id: graudit-fruit-security-1485
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 115
+    original_pattern: (LIKE|like)[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-1486
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 116
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-1487
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 117
+    original_pattern: (LIMIT|limit)[[:space:]]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+.*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-1488
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 118
+    original_pattern: VALUES[[:space:]]*\([^\)]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: VALUES[ \t\r\n\v\f]*\([^\)]*\$(_ENV|_GET|_POST|_COOKIE|_REQUEST|_SERVER|HTTP|http)
+- id: graudit-fruit-security-1489
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 119
+    original_pattern: \.execute[[:space:]]*\([\"\'].*%.*[\"\'][[:space:]]*%.*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.execute[ \t\r\n\v\f]*\([\"\'].*%.*[\"\'][ \t\r\n\v\f]*%.*\)
+- id: graudit-fruit-security-1490
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 120
+    original_pattern: ^[[:space:]]*`[^`]*#\{[^\}]+\}.*`
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ^[ \t\r\n\v\f]*`[^`]*#\{[^\}]+\}.*`
+- id: graudit-fruit-security-1491
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 121
+    original_pattern: '[=\(][[:space:]]*`[^`]*#\{[^\}]+.*\}'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[=\(][ \t\r\n\v\f]*`[^`]*#\{[^\}]+.*\}'
+- id: graudit-fruit-security-1492
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 122
+    original_pattern: render[[:space:]]+:?(text|plain):?.*#\{[Pp][Aa][Rr][Aa][Mm][^\}]*\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: render[ \t\r\n\v\f]+:?(text|plain):?.*#\{[Pp][Aa][Rr][Aa][Mm][^\}]*\}
+- id: graudit-fruit-security-1493
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 123
+    original_pattern: File\.(read|new|open|delete|write)[[:space:]]*\("[^"]*\#\{[^\}]+[^\)]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: File\.(read|new|open|delete|write)[ \t\r\n\v\f]*\("[^"]*\#\{[^\}]+[^\)]*\)
+- id: graudit-fruit-security-1494
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 124
+    original_pattern: '[''"(: ][Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+.*#\{[^\}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[''"(: ][Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+.*#\{[^\}]+'
+- id: graudit-fruit-security-1495
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 125
+    original_pattern: (WHERE|where)[[:space:]]+.*=[[:space:]]*['"]*#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*['"]*#\{[^\}]+
+- id: graudit-fruit-security-1496
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 126
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=.*\+[[:space:]]*#\{[^\}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=.*\+[ \t\r\n\v\f]*#\{[^\}]+'
+- id: graudit-fruit-security-1497
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 127
+    original_pattern: (LIKE|like)[[:space:]]+.*#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+.*#\{[^\}]+
+- id: graudit-fruit-security-1498
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 128
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\+[[:space:]]*#\{[^\}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\+[ \t\r\n\v\f]*#\{[^\}]+
+- id: graudit-fruit-security-1499
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 129
+    original_pattern: '[''" ](LIMIT|limit)[[:space:]]+.*#\{[^\}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[''" ](LIMIT|limit)[ \t\r\n\v\f]+.*#\{[^\}]+'
+- id: graudit-fruit-security-1500
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 130
+    original_pattern: Source\.fromFile[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Source\.fromFile[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-security-1501
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 131
+    original_pattern: sql\".*\#\$.*\"\.as\[.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: sql\".*\#\$.*\"\.as\[.*
+- id: graudit-fruit-security-1502
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 132
+    original_pattern: SQL[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SQL[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-security-1503
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 133
+    original_pattern: (WHERE|where)[[:space:]]+[^\;:\)]+(=|[Ii][[Nn][[:space:]]+[\+\"\(]).*\$\{
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (WHERE|where)[ \t\r\n\v\f]+[^\;:\)]+(=|[Ii][[Nn][ \t\r\n\v\f]+[\+\"\(]).*\$\{
+- id: graudit-fruit-security-1504
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 134
+    original_pattern: '[\''\" ]+AND[[:space:]]+.*=[[:space:]]?\$\{[^\}]+\}'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[\''\" ]+AND[ \t\r\n\v\f]+.*=[ \t\r\n\v\f]?\$\{[^\}]+\}'
+- id: graudit-fruit-security-1505
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 135
+    original_pattern: (LIKE|like)[[:space:]]+(['"][^\'\"]*)?\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIKE|like)[ \t\r\n\v\f]+(['"][^\'\"]*)?\$\{[^\}]+\}
+- id: graudit-fruit-security-1506
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 136
+    original_pattern: (ORDER[[:space:]]+BY|order[[:space:]]+by)[[:space:]]+.*\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (ORDER[ \t\r\n\v\f]+BY|order[ \t\r\n\v\f]+by)[ \t\r\n\v\f]+.*\$\{[^\}]+\}
+- id: graudit-fruit-security-1507
+  message: Security issue detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 137
+    original_pattern: (LIMIT|limit)[[:space:]]+([0-9 ]+,? ?)?\$\{[^\}]+\}
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (LIMIT|limit)[ \t\r\n\v\f]+([0-9 ]+,? ?)?\$\{[^\}]+\}
+- id: graudit-fruit-sqli-1508
+  message: Potential SQL injection vulnerability detected in generic code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/fruit.db
+    original_line: 138
+    original_pattern: (spawn|execFile|\.exec)(Sync)?[[:space:]]\(.*(\$\{[^\}]+\}|\.query|\.param)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: (spawn|execFile|\.exec)(Sync)?[ \t\r\n\v\f]\(.*(\$\{[^\}]+\}|\.query|\.param)

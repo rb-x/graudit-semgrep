@@ -1,0 +1,169 @@
+rules:
+- id: graudit-crypto-crypto-3242
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 2
+    original_pattern: RNGCryptoServiceProvider
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: RNGCryptoServiceProvider
+- id: graudit-crypto-crypto-3243
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 3
+    original_pattern: SHA
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: SHA
+- id: graudit-crypto-crypto-3244
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 4
+    original_pattern: MD5
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: MD5
+- id: graudit-crypto-crypto-3245
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 5
+    original_pattern: base64
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: base64
+- id: graudit-crypto-crypto-3246
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 6
+    original_pattern: xor
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: xor
+- id: graudit-crypto-crypto-3247
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 7
+    original_pattern: (\.DES|TripleDES| DES)
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: (\.DES|TripleDES| DES)
+- id: graudit-crypto-crypto-3248
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 8
+    original_pattern: RC2
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: RC2
+- id: graudit-crypto-crypto-3249
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 9
+    original_pattern: System.Random
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Random
+- id: graudit-crypto-crypto-3250
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 10
+    original_pattern: Random
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: Random
+- id: graudit-crypto-crypto-3251
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 11
+    original_pattern: System.Security.Cryptography
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: System.Security.Cryptography
+- id: graudit-crypto-crypto-3252
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 12
+    original_pattern: PBEParameterSpec
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: PBEParameterSpec
+- id: graudit-crypto-crypto-3253
+  message: Weak cryptographic function usage detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/crypto.db
+    original_line: 13
+    original_pattern: PasswordDeriveBytes
+    vulnerability_type: crypto
+    confidence: LOW
+  patterns:
+  - pattern-regex: PasswordDeriveBytes

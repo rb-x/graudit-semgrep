@@ -1,0 +1,141 @@
+rules:
+- id: graudit-actionscript-security-054
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 1
+    original_pattern: allowDomain
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: allowDomain
+- id: graudit-actionscript-security-055
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 2
+    original_pattern: allowInsecureDomain
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: allowInsecureDomain
+- id: graudit-actionscript-security-056
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 3
+    original_pattern: ExternalInterface
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ExternalInterface
+- id: graudit-actionscript-security-057
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 4
+    original_pattern: fscommand
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: fscommand
+- id: graudit-actionscript-security-058
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 5
+    original_pattern: getURL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: getURL
+- id: graudit-actionscript-security-059
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 6
+    original_pattern: htmlText
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: htmlText
+- id: graudit-actionscript-security-060
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 7
+    original_pattern: loadBytes
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: loadBytes
+- id: graudit-actionscript-security-061
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 8
+    original_pattern: loadPolicyFile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: loadPolicyFile
+- id: graudit-actionscript-security-062
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 9
+    original_pattern: LocalConnection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: LocalConnection
+- id: graudit-actionscript-security-063
+  message: Security issue detected in actionscript code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/actionscript.db
+    original_line: 10
+    original_pattern: navigateToURL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: navigateToURL

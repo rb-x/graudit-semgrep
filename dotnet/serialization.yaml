@@ -1,0 +1,127 @@
+rules:
+- id: graudit-serialization-security-3254
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 3
+    original_pattern: Serialization
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Serialization
+- id: graudit-serialization-security-3255
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 4
+    original_pattern: SerializationFormatter
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SerializationFormatter
+- id: graudit-serialization-security-3256
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 5
+    original_pattern: Serializable
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Serializable
+- id: graudit-serialization-security-3257
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 6
+    original_pattern: SerializeObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SerializeObject
+- id: graudit-serialization-security-3258
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 7
+    original_pattern: SerializationBinder
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SerializationBinder
+- id: graudit-serialization-security-3259
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 8
+    original_pattern: JsonSerializer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: JsonSerializer
+- id: graudit-serialization-security-3260
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 9
+    original_pattern: JsonSerializerSettings
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: JsonSerializerSettings
+- id: graudit-serialization-security-3261
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 10
+    original_pattern: DeserializeObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: DeserializeObject
+- id: graudit-serialization-security-3262
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/serialization.db
+    original_line: 11
+    original_pattern: ISerializable
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ISerializable

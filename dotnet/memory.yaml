@@ -1,0 +1,127 @@
+rules:
+- id: graudit-memory-security-3310
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 3
+    original_pattern: MemoryStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: MemoryStream
+- id: graudit-memory-security-3311
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 4
+    original_pattern: .Write
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .Write
+- id: graudit-memory-security-3312
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 5
+    original_pattern: .Read
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .Read
+- id: graudit-memory-security-3313
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 6
+    original_pattern: .WriteByte
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .WriteByte
+- id: graudit-memory-security-3314
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 7
+    original_pattern: .WriteTo
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .WriteTo
+- id: graudit-memory-security-3315
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 8
+    original_pattern: .WriteAsync
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .WriteAsync
+- id: graudit-memory-security-3316
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 9
+    original_pattern: .Flush
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .Flush
+- id: graudit-memory-security-3317
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 10
+    original_pattern: .Finalize
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .Finalize
+- id: graudit-memory-security-3318
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/memory.db
+    original_line: 11
+    original_pattern: .CopyTo
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: .CopyTo

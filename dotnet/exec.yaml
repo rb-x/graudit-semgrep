@@ -1,0 +1,85 @@
+rules:
+- id: graudit-exec-rce-3378
+  message: Potential remote code execution vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/exec.db
+    original_line: 1
+    original_pattern: System\.Diagnostics\.Process\.Start\(.*
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: System\.Diagnostics\.Process\.Start\(.*
+- id: graudit-exec-rce-3379
+  message: Potential remote code execution vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/exec.db
+    original_line: 2
+    original_pattern: new[[:space:]]+(System\.Diagnostic\.)?Process(StartInfo)?[[:space:]]*\(.*
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]+(System\.Diagnostic\.)?Process(StartInfo)?[ \t\r\n\v\f]*\(.*
+- id: graudit-exec-rce-3380
+  message: Potential remote code execution vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/exec.db
+    original_line: 3
+    original_pattern: \.Start[[:space:]]\(.*
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Start[ \t\r\n\v\f]\(.*
+- id: graudit-exec-rce-3381
+  message: Potential remote code execution vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/exec.db
+    original_line: 5
+    original_pattern: new[[:space:]]+Cli[[:space:]]*\(.*
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: new[ \t\r\n\v\f]+Cli[ \t\r\n\v\f]*\(.*
+- id: graudit-exec-rce-3382
+  message: Potential remote code execution vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/exec.db
+    original_line: 7
+    original_pattern: \.Shell[[:space:]]*\(.*
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Shell[ \t\r\n\v\f]*\(.*
+- id: graudit-exec-rce-3383
+  message: Potential remote code execution vulnerability detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/exec.db
+    original_line: 8
+    original_pattern: \.Invoke[[:space:]]*\([^\)]+\)
+    vulnerability_type: rce
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Invoke[ \t\r\n\v\f]*\([^\)]+\)

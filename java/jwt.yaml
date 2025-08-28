@@ -1,0 +1,29 @@
+rules:
+- id: graudit-jwt-jwt-2803
+  message: Potential JWT security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jwt.db
+    original_line: 1
+    original_pattern: Algorithm\.HMAC256[[:space:]]*\([[:space:]]*"[^"]*"
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Algorithm\.HMAC256[ \t\r\n\v\f]*\([ \t\r\n\v\f]*"[^"]*"
+- id: graudit-jwt-jwt-2804
+  message: Potential JWT security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/java/jwt.db
+    original_line: 2
+    original_pattern: Algorithm\.none[[:space:]]*\([[:space:]]*\)
+    vulnerability_type: jwt
+    confidence: LOW
+  patterns:
+  - pattern-regex: Algorithm\.none[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\)

@@ -1,0 +1,99 @@
+rules:
+- id: graudit-fruit-sqli-2674
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 1
+    original_pattern: \.query\([^\);]*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...query(...)'
+- id: graudit-fruit-security-2675
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 2
+    original_pattern: eval[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-fruit-sqli-2676
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 3
+    original_pattern: eval[[:space:]]*\(.*[Rr]eq(quest)?\.(query|body|param)?
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(.*[Rr]eq(quest)?\.(query|body|param)?
+- id: graudit-fruit-security-2677
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 4
+    original_pattern: <%-[[:space:]]+.*%>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%-[ \t\r\n\v\f]+.*%>
+- id: graudit-fruit-security-2678
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 5
+    original_pattern: \.(spawn|exec)(File)?(Sync)?\([^\);]*([\'\"] *\+|\$\{)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(spawn|exec)(File)?(Sync)?\([^\);]*([\'\"] *\+|\$\{)
+- id: graudit-fruit-security-2679
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 6
+    original_pattern: set(Interval|Timeout)[[:space:]]*\([^,\}\)]*[Rr]eq(quest)?\.[A-Za-z0-9]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set(Interval|Timeout)[ \t\r\n\v\f]*\([^,\}\)]*[Rr]eq(quest)?\.[A-Za-z0-9]+
+- id: graudit-fruit-security-2680
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js/fruit.db
+    original_line: 7
+    original_pattern: \.SafeString[[:space:]]*\([^\)]*[\"'][[:space:]]*\+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.SafeString[ \t\r\n\v\f]*\([^\)]*[\"'][ \t\r\n\v\f]*\+

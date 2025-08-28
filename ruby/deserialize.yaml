@@ -1,0 +1,15 @@
+rules:
+- id: graudit-deserialize-deserialize-3782
+  message: Security issue detected in ruby code
+  severity: ERROR
+  languages:
+  - ruby
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/ruby/deserialize.db
+    original_line: 1
+    original_pattern: (Marshal|[Yy][Aa][Mm][Ll])\.load[[:space:]]*\(
+    vulnerability_type: deserialize
+    confidence: LOW
+  patterns:
+  - pattern-regex: (Marshal|[Yy][Aa][Mm][Ll])\.load[ \t\r\n\v\f]*\(

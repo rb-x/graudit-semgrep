@@ -1,0 +1,15 @@
+rules:
+- id: graudit-file-lfi-3391
+  message: Potential local file inclusion vulnerability detected in scala code
+  severity: ERROR
+  languages:
+  - scala
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/scala/file.db
+    original_line: 1
+    original_pattern: Source\.fromFile[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: Source\.fromFile[ \t\r\n\v\f]*\(

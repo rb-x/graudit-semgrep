@@ -1,0 +1,99 @@
+rules:
+- id: graudit-file-lfi-2382
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 1
+    original_pattern: \.Clean[[:space:]]*\(.*\)
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Clean[ \t\r\n\v\f]*\(.*\)
+- id: graudit-file-lfi-2383
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 2
+    original_pattern: \.Open[[:space:]]*\(.*\)
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Open[ \t\r\n\v\f]*\(.*\)
+- id: graudit-file-lfi-2384
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 3
+    original_pattern: \.Read[[:space:]]*\(.*\)
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Read[ \t\r\n\v\f]*\(.*\)
+- id: graudit-file-lfi-2385
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 4
+    original_pattern: \.TempFile[[:space:]]*\(.*\)
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.TempFile[ \t\r\n\v\f]*\(.*\)
+- id: graudit-file-lfi-2386
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 5
+    original_pattern: os\.Remove[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: os\.Remove[ \t\r\n\v\f]*\(
+- id: graudit-file-lfi-2387
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 6
+    original_pattern: io\.Copy[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: io\.Copy[ \t\r\n\v\f]*\(
+- id: graudit-file-lfi-2388
+  message: Potential local file inclusion vulnerability detected in go code
+  severity: ERROR
+  languages:
+  - go
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/go/file.db
+    original_line: 7
+    original_pattern: \.Chmod[[:space:]]*\(
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.Chmod[ \t\r\n\v\f]*\(

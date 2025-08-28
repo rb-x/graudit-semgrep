@@ -1,0 +1,1065 @@
+rules:
+- id: graudit-js-security-1872
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 1
+    original_pattern: (document|\$)\.cookie[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (document|\$)\.cookie[ \t\r\n\v\f]*\(
+- id: graudit-js-security-1873
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 2
+    original_pattern: '[Mm][Dd]5[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Mm][Dd]5[ \t\r\n\v\f]*\('
+- id: graudit-js-security-1874
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 3
+    original_pattern: '[Ss][Hh][Aa]1[[:space:]]*\('
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Hh][Aa]1[ \t\r\n\v\f]*\('
+- id: graudit-js-security-1875
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 4
+    original_pattern: createHash[[:space:]]*\([[:space:]]*['"]([Ss][Hh][Aa][1]?|[Mm][Dd][5])['"]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: createHash[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"]([Ss][Hh][Aa][1]?|[Mm][Dd][5])['"]
+- id: graudit-js-security-1876
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 5
+    original_pattern: \.write[[:space:]]*\([^;]+\.location\.href
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.write[ \t\r\n\v\f]*\([^;]+\.location\.href
+- id: graudit-js-security-1877
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 6
+    original_pattern: nodeIntegration
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: nodeIntegration
+- id: graudit-js-security-1878
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 7
+    original_pattern: nodeIntegrationInWorker
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: nodeIntegrationInWorker
+- id: graudit-js-security-1879
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 8
+    original_pattern: nodeIntegrationInSubFrames
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: nodeIntegrationInSubFrames
+- id: graudit-js-security-1880
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 9
+    original_pattern: preload
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: preload
+- id: graudit-js-security-1881
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 10
+    original_pattern: devTools
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: devTools
+- id: graudit-js-security-1882
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 11
+    original_pattern: BrowserWindow.webContents.openDevTools[[:space:]]*\(\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: BrowserWindow.webContents.openDevTools[ \t\r\n\v\f]*\(\)
+- id: graudit-js-security-1883
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 12
+    original_pattern: webSecurity
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: webSecurity
+- id: graudit-js-security-1884
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 13
+    original_pattern: allowRunningInsecureContent
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: allowRunningInsecureContent
+- id: graudit-js-security-1885
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 14
+    original_pattern: contextIsolation
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: contextIsolation
+- id: graudit-js-security-1886
+  message: Security issue detected in java code
+  severity: ERROR
+  languages:
+  - java
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 15
+    original_pattern: worldSafeExecuteJavaScript
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: worldSafeExecuteJavaScript
+- id: graudit-js-security-1887
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 16
+    original_pattern: additionalArguments
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: additionalArguments
+- id: graudit-js-security-1888
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 17
+    original_pattern: enableWebSQL
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: enableWebSQL
+- id: graudit-js-security-1889
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 18
+    original_pattern: openExternal[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: openExternal[ \t\r\n\v\f]*\(
+- id: graudit-js-security-1890
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 19
+    original_pattern: ELECTRON_RUN_AS_NODE
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ELECTRON_RUN_AS_NODE
+- id: graudit-js-sqli-1891
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 20
+    original_pattern: \.query\([^\);]*[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...query(...)'
+- id: graudit-js-security-1892
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 21
+    original_pattern: eval[[:space:]]*\([^\)\;]+[\'\"][[:space:]]*\+[[:space:]]*[^\'\"]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\([^\)\;]+[\'\"][ \t\r\n\v\f]*\+[ \t\r\n\v\f]*[^\'\"]+
+- id: graudit-js-sqli-1893
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 22
+    original_pattern: eval[[:space:]]*\(.*[Rr]eq(quest)?\.(query|body|param)?
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(.*[Rr]eq(quest)?\.(query|body|param)?
+- id: graudit-js-security-1894
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 23
+    original_pattern: <%-[[:space:]]+.*%>
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <%-[ \t\r\n\v\f]+.*%>
+- id: graudit-js-security-1895
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 24
+    original_pattern: \.(spawn|exec)(File)?(Sync)?\([^\);]*([\'\"] *\+|\$\{)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(spawn|exec)(File)?(Sync)?\([^\);]*([\'\"] *\+|\$\{)
+- id: graudit-js-security-1896
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 25
+    original_pattern: set(Interval|Timeout)[[:space:]]*\([^,\}\)]*[Rr]eq(quest)?\.[A-Za-z0-9]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: set(Interval|Timeout)[ \t\r\n\v\f]*\([^,\}\)]*[Rr]eq(quest)?\.[A-Za-z0-9]+
+- id: graudit-js-security-1897
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 26
+    original_pattern: \.SafeString[[:space:]]*\([^\)]*[\"'][[:space:]]*\+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.SafeString[ \t\r\n\v\f]*\([^\)]*[\"'][ \t\r\n\v\f]*\+
+- id: graudit-js-security-1898
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 27
+    original_pattern: eval[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: eval[ \t\r\n\v\f]*\(
+- id: graudit-js-security-1899
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 28
+    original_pattern: dangerouslySetInnerHTML
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: dangerouslySetInnerHTML
+- id: graudit-js-security-1900
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 29
+    original_pattern: trustAsHtml
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: trustAsHtml
+- id: graudit-js-ssl-1901
+  message: SSL/TLS security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 30
+    original_pattern: NODE_TLS_REJECT_UNAUTHORIZED
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: NODE_TLS_REJECT_UNAUTHORIZED
+- id: graudit-js-security-1902
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 31
+    original_pattern: rejectUnauthorized
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: rejectUnauthorized
+- id: graudit-js-security-1903
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 32
+    original_pattern: insecure
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: insecure
+- id: graudit-js-ssl-1904
+  message: SSL/TLS security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 33
+    original_pattern: strictSSL
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: strictSSL
+- id: graudit-js-security-1905
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 34
+    original_pattern: clientPemCrtSignedBySelfSignedRootCaBuffer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: clientPemCrtSignedBySelfSignedRootCaBuffer
+- id: graudit-js-security-1906
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 35
+    original_pattern: require[[:space:]]*\([^))+[Yy][Aa][Mm][Ll].?\)\.load\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: require[ \t\r\n\v\f]*\([^))+[Yy][Aa][Mm][Ll].?\)\.load\(
+- id: graudit-js-security-1907
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 36
+    original_pattern: '[Jj][Ww][Tt][[:space:]]*\([[:space:]]*\{.*,[[:space:]]*secret[[:space:]]*:[[:space:]]*"[^"]*"'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Jj][Ww][Tt][ \t\r\n\v\f]*\([ \t\r\n\v\f]*\{.*,[ \t\r\n\v\f]*secret[ \t\r\n\v\f]*:[ \t\r\n\v\f]*"[^"]*"'
+- id: graudit-js-ssl-1908
+  message: SSL/TLS security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 37
+    original_pattern: \.verify[[:space:]]*\(.*\{[[:space:]]*algorithms[[:space:]]*:[[:space:]]*\[[^]]*["']none["']
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.verify[ \t\r\n\v\f]*\(.*\{[ \t\r\n\v\f]*algorithms[ \t\r\n\v\f]*:[ \t\r\n\v\f]*\[[^]]*["']none["']
+- id: graudit-js-ssl-1909
+  message: SSL/TLS security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 38
+    original_pattern: \.verify[[:space:]]*\([^,]+,[^\.]+\.None[[:space:]]*\)
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.verify[ \t\r\n\v\f]*\([^,]+,[^\.]+\.None[ \t\r\n\v\f]*\)
+- id: graudit-js-ssl-1910
+  message: SSL/TLS security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 39
+    original_pattern: \.(verify|sign)[[:space:]]*\([^,]+,[[:space:]]*['"][^'"]*['"][[:space:]]*,
+    vulnerability_type: ssl
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.(verify|sign)[ \t\r\n\v\f]*\([^,]+,[ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*,
+- id: graudit-js-security-1911
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 40
+    original_pattern: \.asKey[[:space:]]*\([[:space:]]*['"][^'"]*['"][[:space:]]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.asKey[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*\)
+- id: graudit-js-security-1912
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 41
+    original_pattern: '\.sign[[:space:]]*\([[:space:]]*\{[^\}]*password[[:space:]]*:'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '\.sign[ \t\r\n\v\f]*\([ \t\r\n\v\f]*\{[^\}]*password[ \t\r\n\v\f]*:'
+- id: graudit-js-security-1913
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 42
+    original_pattern: \.sign[[:space:]]*\([[:space:]]*['"][^'"]*['"][[:space:]]*\)
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.sign[ \t\r\n\v\f]*\([ \t\r\n\v\f]*['"][^'"]*['"][ \t\r\n\v\f]*\)
+- id: graudit-js-security-1914
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 43
+    original_pattern: \.IncomingForm\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...IncomingForm(...)'
+- id: graudit-js-security-1915
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 44
+    original_pattern: \.parse\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...parse(...)'
+- id: graudit-js-security-1916
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 45
+    original_pattern: \.readFile\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...readFile(...)'
+- id: graudit-js-security-1917
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 46
+    original_pattern: \.appendFile\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...appendFile(...)'
+- id: graudit-js-security-1918
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 47
+    original_pattern: \.writeFile\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...writeFile(...)'
+- id: graudit-js-security-1919
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 48
+    original_pattern: \.open\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...open(...)'
+- id: graudit-js-security-1920
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 49
+    original_pattern: \.unlink\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...unlink(...)'
+- id: graudit-js-security-1921
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 50
+    original_pattern: \.rename\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...rename(...)'
+- id: graudit-js-security-1922
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 51
+    original_pattern: \.createReadStream\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createReadStream(...)'
+- id: graudit-js-security-1923
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 52
+    original_pattern: \.createServer\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createServer(...)'
+- id: graudit-js-security-1924
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 53
+    original_pattern: \.createTransport\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createTransport(...)'
+- id: graudit-js-security-1925
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 54
+    original_pattern: \.sendMail\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...sendMail(...)'
+- id: graudit-js-security-1926
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 56
+    original_pattern: \.connect\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...connect(...)'
+- id: graudit-js-security-1927
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 57
+    original_pattern: \.createCollection\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createCollection(...)'
+- id: graudit-js-security-1928
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 58
+    original_pattern: \.aggregate\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...aggregate(...)'
+- id: graudit-js-security-1929
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 59
+    original_pattern: \.find(One)?\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.find(One)?\(.*
+- id: graudit-js-security-1930
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 60
+    original_pattern: \.insert(One|Many)?\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.insert(One|Many)?\(.*
+- id: graudit-js-security-1931
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 61
+    original_pattern: \.delete(One|Many)?\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.delete(One|Many)?\(.*
+- id: graudit-js-security-1932
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 62
+    original_pattern: \.update(One|Many)?\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.update(One|Many)?\(.*
+- id: graudit-js-security-1933
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 63
+    original_pattern: \.drop\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...drop(...)'
+- id: graudit-js-security-1934
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 65
+    original_pattern: \.createConnection\(.*
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern: '...createConnection(...)'
+- id: graudit-js-sqli-1935
+  message: Potential SQL injection vulnerability detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 66
+    original_pattern: \.query\(.*\)
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern: '...query(...)'
+- id: graudit-js-security-1936
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 67
+    original_pattern: '[Ss][Ee][Ll][Ee][Cc][Tt][[:space:]]+\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ss][Ee][Ll][Ee][Cc][Tt][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-js-security-1937
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 68
+    original_pattern: '[Ff][Rr][Oo][Mm][[:space:]]+\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ff][Rr][Oo][Mm][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-js-security-1938
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 69
+    original_pattern: '[Ii][Nn][Ss][Ee][Rr][Tt][[:space:]]+[Ii][Nn][Tt][Oo][[:space:]]+\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ii][Nn][Ss][Ee][Rr][Tt][ \t\r\n\v\f]+[Ii][Nn][Tt][Oo][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-js-security-1939
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 70
+    original_pattern: (UPDATE|update).+\${[^}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (UPDATE|update).+\${[^}]+
+- id: graudit-js-security-1940
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 71
+    original_pattern: '[Ll][Ii][Mm][Ii][Tt][[:space:]]+\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ll][Ii][Mm][Ii][Tt][ \t\r\n\v\f]+\${[^}]+'
+- id: graudit-js-security-1941
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 72
+    original_pattern: '[Ww][Hh][Ee][Rr][Ee][[:space:]]+.*\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ww][Hh][Ee][Rr][Ee][ \t\r\n\v\f]+.*\${[^}]+'
+- id: graudit-js-security-1942
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 73
+    original_pattern: '[Aa][Nn][Dd][[:space:]]+.*=[[:space:]]*\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Aa][Nn][Dd][ \t\r\n\v\f]+.*=[ \t\r\n\v\f]*\${[^}]+'
+- id: graudit-js-security-1943
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 74
+    original_pattern: '[Ll][Ii][Kk][Ee][[:space:]]+[''"]*\${[^}]+'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ll][Ii][Kk][Ee][ \t\r\n\v\f]+[''"]*\${[^}]+'
+- id: graudit-js-security-1944
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 75
+    original_pattern: (group|GROUP|order|ORDER)[[:space:]]+[Bb][Yy][[:space:]]+\${[^}]+
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: (group|GROUP|order|ORDER)[ \t\r\n\v\f]+[Bb][Yy][ \t\r\n\v\f]+\${[^}]+
+- id: graudit-js-security-1945
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 76
+    original_pattern: renderToString[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: renderToString[ \t\r\n\v\f]*\(
+- id: graudit-js-security-1946
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 77
+    original_pattern: to_html[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: to_html[ \t\r\n\v\f]*\(
+- id: graudit-js-security-1947
+  message: Security issue detected in javascript code
+  severity: ERROR
+  languages:
+  - javascript
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/js.db
+    original_line: 78
+    original_pattern: \.render[[:space:]]*\(
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.render[ \t\r\n\v\f]*\(

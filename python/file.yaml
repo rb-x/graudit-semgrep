@@ -1,0 +1,15 @@
+rules:
+- id: graudit-file-lfi-2530
+  message: Potential local file inclusion vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/file.db
+    original_line: 1
+    original_pattern: \.NamedTemporaryFile\(.*\)
+    vulnerability_type: lfi
+    confidence: LOW
+  patterns:
+  - pattern: '...NamedTemporaryFile(...)'

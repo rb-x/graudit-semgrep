@@ -1,0 +1,71 @@
+rules:
+- id: graudit-error-security-3302
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/error.db
+    original_line: 2
+    original_pattern: catch[[:space:]]*{
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: catch[ \t\r\n\v\f]*{
+- id: graudit-error-security-3303
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/error.db
+    original_line: 3
+    original_pattern: Finally
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Finally
+- id: graudit-error-security-3304
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/error.db
+    original_line: 4
+    original_pattern: trace enabled
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: trace enabled
+- id: graudit-error-security-3305
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/error.db
+    original_line: 5
+    original_pattern: customErrors mode
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: customErrors mode
+- id: graudit-error-security-3306
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/error.db
+    original_line: 6
+    original_pattern: <trace[[:space:]]+enabled[[:space:]]*=['"][Tt][Rr][Uu][Ee]['"]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: <trace[ \t\r\n\v\f]+enabled[ \t\r\n\v\f]*=['"][Tt][Rr][Uu][Ee]['"]

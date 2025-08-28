@@ -1,0 +1,729 @@
+rules:
+- id: graudit-base-sqli-2554
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 1
+    original_pattern: Request\.QueryString
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.QueryString
+- id: graudit-base-security-2555
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 2
+    original_pattern: Request\.Cookies
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.Cookies
+- id: graudit-base-security-2556
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 3
+    original_pattern: Request\.Certificate
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.Certificate
+- id: graudit-base-security-2557
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 4
+    original_pattern: Request\.ServerVariables
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.ServerVariables
+- id: graudit-base-security-2558
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 5
+    original_pattern: Request\.IsSecureConnection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.IsSecureConnection
+- id: graudit-base-security-2559
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 6
+    original_pattern: Request\.Form
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.Form
+- id: graudit-base-security-2560
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 7
+    original_pattern: Replace
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Replace
+- id: graudit-base-security-2561
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 8
+    original_pattern: Request\.Write
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Request\.Write
+- id: graudit-base-security-2562
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 9
+    original_pattern: Response\.Write
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Response\.Write
+- id: graudit-base-sqli-2563
+  message: Potential SQL injection vulnerability detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 10
+    original_pattern: Response\.Write[[:space:]]*\(.*\.QueryString[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: Response\.Write[ \t\r\n\v\f]*\(.*\.QueryString[ \t\r\n\v\f]*\(
+- id: graudit-base-security-2564
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 11
+    original_pattern: FileSystemObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FileSystemObject
+- id: graudit-base-security-2565
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 12
+    original_pattern: Scripting\.FileSystemObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject
+- id: graudit-base-security-2566
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 13
+    original_pattern: System\.FileSystemInfo
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System\.FileSystemInfo
+- id: graudit-base-security-2567
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 14
+    original_pattern: My\.Computer\.Registry
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: My\.Computer\.Registry
+- id: graudit-base-security-2568
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 15
+    original_pattern: System\.IO
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System\.IO
+- id: graudit-base-security-2569
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 16
+    original_pattern: StreamReader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: StreamReader
+- id: graudit-base-security-2570
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 17
+    original_pattern: FileInputStream
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: FileInputStream
+- id: graudit-base-security-2571
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 18
+    original_pattern: GetTempFileName
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: GetTempFileName
+- id: graudit-base-security-2572
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 19
+    original_pattern: System\.Security\.AccessControl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: System\.Security\.AccessControl
+- id: graudit-base-security-2573
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 20
+    original_pattern: Microsoft\.Win32\.RegistryKey
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Microsoft\.Win32\.RegistryKey
+- id: graudit-base-security-2574
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 21
+    original_pattern: AddFileSecurity
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: AddFileSecurity
+- id: graudit-base-security-2575
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 22
+    original_pattern: AddDirectorySecurity
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: AddDirectorySecurity
+- id: graudit-base-security-2576
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 23
+    original_pattern: DiscretionaryAcl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: DiscretionaryAcl
+- id: graudit-base-security-2577
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 24
+    original_pattern: SetAccessControl
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SetAccessControl
+- id: graudit-base-security-2578
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 25
+    original_pattern: SqlError
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlError
+- id: graudit-base-security-2579
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 26
+    original_pattern: SqlException
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: SqlException
+- id: graudit-base-security-2580
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 27
+    original_pattern: Server\.Execute
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server\.Execute
+- id: graudit-base-security-2581
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 28
+    original_pattern: Server\.Transfer
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server\.Transfer
+- id: graudit-base-security-2582
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 29
+    original_pattern: '[Ee]val'
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: '[Ee]val'
+- id: graudit-base-security-2583
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 30
+    original_pattern: Execute
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Execute
+- id: graudit-base-security-2584
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 31
+    original_pattern: Executeglobal
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Executeglobal
+- id: graudit-base-security-2585
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 32
+    original_pattern: Wscript\.Shell
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Wscript\.Shell
+- id: graudit-base-security-2586
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 33
+    original_pattern: Response\.Write
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Response\.Write
+- id: graudit-base-security-2587
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 34
+    original_pattern: Response\.AddHeader
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Response\.AddHeader
+- id: graudit-base-security-2588
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 35
+    original_pattern: Response\.Redirect
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Response\.Redirect
+- id: graudit-base-security-2589
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 36
+    original_pattern: Scripting\.FileSystemObject\.OpenTextFile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.OpenTextFile
+- id: graudit-base-security-2590
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 37
+    original_pattern: Scripting\.FileSystemObject\.DeleteFile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.DeleteFile
+- id: graudit-base-security-2591
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 38
+    original_pattern: GetObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: GetObject
+- id: graudit-base-security-2592
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 39
+    original_pattern: LoadPicture
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: LoadPicture
+- id: graudit-base-security-2593
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 40
+    original_pattern: Scripting\.FileSystemObject\.Write
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.Write
+- id: graudit-base-security-2594
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 41
+    original_pattern: Scripting\.FileSystemObject\.WriteLine
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.WriteLine
+- id: graudit-base-security-2595
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 42
+    original_pattern: Scripting\.FileSystemObject\.GetFolder
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.GetFolder
+- id: graudit-base-security-2596
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 43
+    original_pattern: Scripting\.FileSystemObject\.OpenTextFile
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.OpenTextFile
+- id: graudit-base-security-2597
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 44
+    original_pattern: Scripting\.FileSystemObject\.Folder\.Add
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.Folder\.Add
+- id: graudit-base-security-2598
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 45
+    original_pattern: Scripting\.FileSystemObject\.DeleteFolder
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.DeleteFolder
+- id: graudit-base-security-2599
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 46
+    original_pattern: Server\.Createobject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Server\.Createobject
+- id: graudit-base-security-2600
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 47
+    original_pattern: CreateObject
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CreateObject
+- id: graudit-base-security-2601
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 48
+    original_pattern: Scripting\.FileSystemObject\.BuildPath
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: Scripting\.FileSystemObject\.BuildPath
+- id: graudit-base-security-2602
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 49
+    original_pattern: CDONTS
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: CDONTS
+- id: graudit-base-security-2603
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 50
+    original_pattern: ADODB\.Connection
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ADODB\.Connection
+- id: graudit-base-security-2604
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 51
+    original_pattern: ADODB\.[Rr]ecordset
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ADODB\.[Rr]ecordset
+- id: graudit-base-security-2605
+  message: Security issue detected in asp code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/asp/base.db
+    original_line: 52
+    original_pattern: ADODB\.Command
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: ADODB\.Command

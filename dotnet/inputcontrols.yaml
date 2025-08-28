@@ -1,0 +1,127 @@
+rules:
+- id: graudit-inputcontrols-security-3263
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 2
+    original_pattern: system.web.ui.htmlcontrols.htmlinputhidden
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.htmlcontrols.htmlinputhidden
+- id: graudit-inputcontrols-security-3264
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 3
+    original_pattern: system.web.ui.webcontrols.hiddenfield
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.hiddenfield
+- id: graudit-inputcontrols-security-3265
+  message: Security issue detected in perl code
+  severity: ERROR
+  languages:
+  - regex
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 4
+    original_pattern: system.web.ui.webcontrols.hyperlink
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.hyperlink
+- id: graudit-inputcontrols-security-3266
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 5
+    original_pattern: system.web.ui.webcontrols.textbox
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.textbox
+- id: graudit-inputcontrols-security-3267
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 6
+    original_pattern: system.web.ui.webcontrols.label
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.label
+- id: graudit-inputcontrols-security-3268
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 7
+    original_pattern: system.web.ui.webcontrols.linkbutton
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.linkbutton
+- id: graudit-inputcontrols-security-3269
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 8
+    original_pattern: system.web.ui.webcontrols.listbox
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.listbox
+- id: graudit-inputcontrols-security-3270
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 9
+    original_pattern: system.web.ui.webcontrols.checkboxlist
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.checkboxlist
+- id: graudit-inputcontrols-security-3271
+  message: Security issue detected in dotnet code
+  severity: ERROR
+  languages:
+  - csharp
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/dotnet/inputcontrols.db
+    original_line: 10
+    original_pattern: system.web.ui.webcontrols.dropdownlist
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: system.web.ui.webcontrols.dropdownlist

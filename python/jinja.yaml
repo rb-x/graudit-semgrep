@@ -1,0 +1,15 @@
+rules:
+- id: graudit-jinja-security-2553
+  message: Security issue detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/jinja.db
+    original_line: 1
+    original_pattern: autoescape[[:space:]]*=[[:space:]]*[Ff][Aa][Ll][Ss][Ee]
+    vulnerability_type: security
+    confidence: LOW
+  patterns:
+  - pattern-regex: autoescape[ \t\r\n\v\f]*=[ \t\r\n\v\f]*[Ff][Aa][Ll][Ss][Ee]

@@ -1,0 +1,85 @@
+rules:
+- id: graudit-nosql-sqli-2533
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/nosql.db
+    original_line: 1
+    original_pattern: \.insert(_one|_many)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.insert(_one|_many)?[ \t\r\n\v\f]*\(
+- id: graudit-nosql-sqli-2534
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/nosql.db
+    original_line: 2
+    original_pattern: \.find(_one|_many)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.find(_one|_many)?[ \t\r\n\v\f]*\(
+- id: graudit-nosql-sqli-2535
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/nosql.db
+    original_line: 3
+    original_pattern: \.replace(_one|_many)?[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.replace(_one|_many)?[ \t\r\n\v\f]*\(
+- id: graudit-nosql-sqli-2536
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/nosql.db
+    original_line: 4
+    original_pattern: \.drop_database[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.drop_database[ \t\r\n\v\f]*\(
+- id: graudit-nosql-sqli-2537
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/nosql.db
+    original_line: 5
+    original_pattern: \.create_index[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.create_index[ \t\r\n\v\f]*\(
+- id: graudit-nosql-sqli-2538
+  message: Potential SQL injection vulnerability detected in python code
+  severity: ERROR
+  languages:
+  - python
+  metadata:
+    source: graudit
+    original_file: graudit/signatures/python/nosql.db
+    original_line: 6
+    original_pattern: \.remove[[:space:]]*\(
+    vulnerability_type: sqli
+    confidence: LOW
+  patterns:
+  - pattern-regex: \.remove[ \t\r\n\v\f]*\(
